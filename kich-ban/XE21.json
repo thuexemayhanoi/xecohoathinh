@@ -1,0 +1,385 @@
+{
+  "episode": "XE21",
+  "title": "Đảo chạy trốn khách du lịch",
+  "theme": "Biển đảo",
+  "place": "Bến phà",
+  "rule": "Đảo sợ tiếng máy vì tưởng khách mang tông đơ đến cắt cây.",
+  "duration_sec": 160,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 256,
+    "estimated_speech_sec": 98.5,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Đảo tóc dừa",
+    "Thuyền trưởng"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Hòn đảo kia... vừa nhấc chân chạy kìa!",
+      "action": "Từ bến phà, hòn đảo xanh nhấc hai 'chân' đá lên, lùi dần ra xa khi thấy đoàn xe của Tú.",
+      "camera": "Toàn cảnh đảo lùi xa",
+      "bg": "Bến phà",
+      "props": [],
+      "sfx": "Đá lăn ì ầm, sóng vỗ",
+      "fx": "Đảo nhấc chân chạy",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 11,
+      "speaker": "Thuyền trưởng",
+      "text": "Đảo này nhát lắm cháu ơi. Thấy đoàn xe là nó tưởng người ta mang tông đơ tới cắt cây.",
+      "action": "Thuyền trưởng chống tay nhìn đảo, lắc đầu; tán dừa trên đảo rung lên như tóc bị gió thổi.",
+      "camera": "Trung cảnh bến phà",
+      "bg": "Bến phà",
+      "props": [
+        "Còi phà"
+      ],
+      "sfx": "Còi phà trầm",
+      "fx": "Tán dừa rung như tóc",
+      "characters": [
+        "Thuyền trưởng",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 11,
+      "end": 20,
+      "speaker": "Tú",
+      "text": "Tụi cháu chỉ đi phượt thôi mà! Đảo ơi, đừng chạy nữa!",
+      "action": "Tú vẫy tay gọi; đảo ngoái 'đầu' lại nhìn, rồi chạy nhanh hơn, sóng bắn tung tóe.",
+      "camera": "Máy lia theo đảo",
+      "bg": "Mặt biển",
+      "props": [],
+      "sfx": "Sóng bắn, nhạc rượt đuổi vui",
+      "fx": "Vệt sóng sau chân đảo",
+      "characters": [
+        "Tú",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 20,
+      "end": 30,
+      "speaker": "Na",
+      "text": "Nó sợ tiếng máy. Mỗi lần phà nổ máy cập gần là nó lại lùi ra xa.",
+      "action": "Phà nổ máy tiến tới, đảo lập tức lùi xa thêm một đoạn, giữ đúng khoảng cách.",
+      "camera": "Toàn cảnh phà và đảo",
+      "bg": "Mặt biển",
+      "props": [
+        "Phà"
+      ],
+      "sfx": "Máy phà nổ ầm ầm",
+      "fx": "Khoảng cách không đổi",
+      "characters": [
+        "Na",
+        "Thuyền trưởng",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 30,
+      "end": 39,
+      "speaker": "Bắp",
+      "text": "Đảo chạy nhanh vậy, bánh của mình nguội hết rồi nè!",
+      "action": "Bắp ôm hộp bánh trên phà, nhìn đảo chạy mà thở dài; bụng kêu ọc ọc.",
+      "camera": "Cận Bắp ôm bánh",
+      "bg": "Trên phà",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Bụng kêu, sóng vỗ mạn phà",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 39,
+      "end": 49,
+      "speaker": "Tú",
+      "text": "Thuyền trưởng ơi, tắt máy đi! Mình trôi nhẹ tới thôi, đừng làm đảo sợ.",
+      "action": "Tú ra hiệu tắt máy; phà im lặng trôi, đảo dừng lại, nghiêng đầu tò mò nhìn đoàn.",
+      "camera": "Toàn cảnh phà trôi im lặng",
+      "bg": "Mặt biển",
+      "props": [
+        "Phà tắt máy"
+      ],
+      "sfx": "Máy tắt dần, chỉ còn sóng",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Thuyền trưởng",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 49,
+      "end": 58,
+      "speaker": "Na",
+      "text": "Nhìn tán dừa của nó kìa, rối tung như tóc chưa chải cả năm.",
+      "action": "Cận tán dừa rối xù trên đầu đảo; đảo đưa 'tay' đá lên gãi đầu ngượng ngùng.",
+      "camera": "Cận tán dừa rối",
+      "bg": "Mặt biển gần đảo",
+      "props": [
+        "Tán dừa rối"
+      ],
+      "sfx": "Lá dừa xào xạc",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 58,
+      "end": 68,
+      "speaker": "Tú",
+      "text": "Đảo ơi, mình không cắt cây đâu! Mình chải tóc cho đảo nhé?",
+      "action": "Tú giơ chiếc lược lớn mượn của thuyền trưởng, chải nhẹ tán dừa; đảo nhắm mắt lim dim thích thú.",
+      "camera": "Trung cảnh chải dừa",
+      "bg": "Sát đảo",
+      "props": [
+        "Lược lớn"
+      ],
+      "sfx": "Lá dừa kêu rì rào dễ chịu",
+      "fx": "Tán dừa mượt dần",
+      "characters": [
+        "Tú",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 68,
+      "end": 77,
+      "speaker": "Thuyền trưởng",
+      "text": "Trời đất, ba mươi năm lái phà, lần đầu thấy đảo chịu đứng yên cho chải tóc.",
+      "action": "Thuyền trưởng dụi mắt; phà cập sát đảo, đoàn xe lần lượt lăn bánh lên bờ cát.",
+      "camera": "Toàn cảnh cập đảo",
+      "bg": "Bờ đảo",
+      "props": [
+        "Phà",
+        "xe tay ga"
+      ],
+      "sfx": "Sóng vỗ bờ, máy xe nổ nhẹ",
+      "fx": "—",
+      "characters": [
+        "Thuyền trưởng",
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 77,
+      "end": 87,
+      "speaker": "Na",
+      "text": "Thấy chưa, đảo không ghét khách. Nó chỉ sợ bị cắt tóc thôi.",
+      "action": "Na vỗ nhẹ vào thân cây dừa; đảo rung tán lá như cười, chim bay ra hót líu lo.",
+      "camera": "Trung cảnh trên đảo",
+      "bg": "Trên đảo",
+      "props": [
+        "Cây dừa"
+      ],
+      "sfx": "Chim hót, lá xào xạc",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Tú",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 87,
+      "end": 96,
+      "speaker": "Bắp",
+      "text": "Đảo ngoan vậy thì mình mời đảo ăn bánh nè!",
+      "action": "Bắp đặt hộp bánh dưới gốc dừa; một trái dừa rơi xuống cạnh hộp bánh như quà đáp lễ.",
+      "camera": "Cận hộp bánh và trái dừa",
+      "bg": "Trên đảo",
+      "props": [
+        "Hộp bánh",
+        "trái dừa"
+      ],
+      "sfx": "Dừa rơi bộp",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 96,
+      "end": 106,
+      "speaker": "Tú",
+      "text": "Chải xong rồi! Tóc đảo mượt mà, đẹp trai nhất vùng biển luôn!",
+      "action": "Tú vuốt tán dừa lần cuối, giơ gương cho đảo soi; đảo ngắm mình trong mặt biển, gật gù hài lòng.",
+      "camera": "Trung cảnh đảo soi gương biển",
+      "bg": "Trên đảo",
+      "props": [
+        "Gương của Tú"
+      ],
+      "sfx": "Sóng nhẹ, nhạc vui",
+      "fx": "Mặt biển phản chiếu tán dừa mượt",
+      "characters": [
+        "Tú",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 106,
+      "end": 115,
+      "speaker": "Na",
+      "text": "Khoan, nó đang quay bên kia lại kìa. Hình như còn muốn gì nữa.",
+      "action": "Đảo chậm rãi xoay người, đưa phía tán dừa còn rối bên kia về phía Tú, cúi đầu chờ đợi.",
+      "camera": "Toàn cảnh đảo xoay người",
+      "bg": "Trên đảo",
+      "props": [
+        "Tán dừa rối bên kia"
+      ],
+      "sfx": "Đá lăn ì ầm chậm",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Tú",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 115,
+      "end": 125,
+      "speaker": "Tú",
+      "text": "Muốn tết hai bím luôn hả? Được, đảo tóc dừa phải có hai bím mới xinh!",
+      "action": "Tú và Na cùng tết hai bím lá dừa hai bên đầu đảo; Bắp cài hoa biển lên bím tóc.",
+      "camera": "Trung cảnh tết bím",
+      "bg": "Trên đảo",
+      "props": [
+        "Lá dừa",
+        "hoa biển"
+      ],
+      "sfx": "Lá xào xạc, tiếng cười",
+      "fx": "Hai bím dừa đung đưa",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 125,
+      "end": 134,
+      "speaker": "Bắp",
+      "text": "Đảo có hai bím tóc rồi, giờ đảo là đảo xinh nhất biển, mình tặng thêm cái bánh nè!",
+      "action": "Bắp đặt bánh lên phiến đá cạnh đảo; sóng nhẹ đưa bánh trôi vòng vòng như đảo đang ngắm quà.",
+      "camera": "Cận bánh trên đá",
+      "bg": "Trên đảo",
+      "props": [
+        "Bánh của Bắp"
+      ],
+      "sfx": "Sóng vỗ nhẹ",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 134,
+      "end": 143,
+      "speaker": "Na",
+      "text": "Nhớ nhé Tú, lần sau gặp đảo nhát, tắt máy trước, chải tóc sau, đừng rồ ga dọa nó.",
+      "action": "Na ghi vào sổ tay phượt; Tú gật đầu, thuyền trưởng cũng ghi theo vào sổ của mình.",
+      "camera": "Cận hai cuốn sổ tay",
+      "bg": "Trên phà",
+      "props": [
+        "Sổ tay phượt"
+      ],
+      "sfx": "Bút ghi sột soạt",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Tú",
+        "Thuyền trưởng"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 143,
+      "end": 152,
+      "speaker": "Thuyền trưởng",
+      "text": "Từ nay phà cập đảo, nhớ mang lược theo nhé các cháu!",
+      "action": "Thuyền trưởng ghi vào sổ tay 'mang lược'; đảo vẫy hai bím tóc chào đoàn phà rời bến.",
+      "camera": "Toàn cảnh phà rời đảo",
+      "bg": "Mặt biển",
+      "props": [
+        "Sổ tay thuyền trưởng"
+      ],
+      "sfx": "Còi phà chào",
+      "fx": "Hai bím dừa vẫy theo gió",
+      "characters": [
+        "Thuyền trưởng",
+        "Đảo tóc dừa"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 152,
+      "end": 160,
+      "speaker": "Tú",
+      "text": "Đi phượt nhớ nhé: gặp đảo nhát, đừng nổ máy, hãy chải tóc!",
+      "action": "Tú đội mũ, xe trên mũ kêu bip; đảo nhún nhảy hai bím tóc tiễn đoàn trong nắng chiều.",
+      "camera": "Toàn cảnh kết tập",
+      "bg": "Mặt biển chiều",
+      "props": [
+        "Mũ xe"
+      ],
+      "sfx": "Còi bip, sóng vỗ, nhạc kết",
+      "fx": "Nắng chiều vàng trên biển",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "Đảo tóc dừa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "episode": "XE12",
+  "title": "Đường tắt dài nhất thế giới",
+  "theme": "Phượt đèo",
+  "place": "Ngã ba",
+  "rule": "Ai hỏi “Sắp tới chưa?” thì đường mọc thêm một cây số.",
+  "duration_sec": 165,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 270,
+    "estimated_speech_sec": 103.8,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Vẹt",
+    "Bác dẫn đường"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ kìa! Biển 'đường tắt' đang dài ra trước mắt mình!",
+      "action": "Tú vừa chỉ biển đường tắt, tấm biển tự kéo dài thêm một đoạn, mũi tên vươn xa dần.",
+      "camera": "Cận biển đường tắt kéo dài",
+      "bg": "Ngã ba đường đèo",
+      "props": [
+        "Biển đường tắt co giãn"
+      ],
+      "sfx": "Tiếng gỗ kéo kẽo kẹt",
+      "fx": "Biển dài ra từng khúc",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 12,
+      "speaker": "Bác dẫn đường",
+      "text": "Đường tắt này lạ lắm cháu ơi. Hỏi 'sắp tới chưa' là nó mọc thêm một cây số.",
+      "action": "Bác dẫn đường chống gậy, chỉ con đường đất uốn lượn dài hun hút sau biển.",
+      "camera": "Toàn cảnh ngã ba",
+      "bg": "Ngã ba đường đèo",
+      "props": [
+        "Gậy",
+        "biển đường tắt"
+      ],
+      "sfx": "Gió đèo, chim kêu",
+      "fx": "Đường uốn dài vô tận",
+      "characters": [
+        "Tú",
+        "Bác dẫn đường",
+        "Na"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 12,
+      "end": 21,
+      "speaker": "Tú",
+      "text": "Thật hả bác? Vậy cả đoàn nghe đây: cấm hỏi câu đó, ai hỏi là đi bộ!",
+      "action": "Tú quay lại dặn đoàn; Bắp đang ăn bánh gật đầu lia lịa, miệng đầy bánh.",
+      "camera": "Trung cảnh Tú dặn đoàn",
+      "bg": "Ngã ba đường đèo",
+      "props": [
+        "Bánh của Bắp"
+      ],
+      "sfx": "Nhạc quyết tâm",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 21,
+      "end": 31,
+      "speaker": "Na",
+      "text": "Xuất phát thôi. Đường tắt mà không ai hỏi thì chắc ngắn lắm.",
+      "action": "Đoàn xe lăn bánh vào đường tắt, cây hai bên vun vút, Tú đắc ý huýt sáo.",
+      "camera": "Máy bám theo đoàn xe",
+      "bg": "Đường tắt",
+      "props": [
+        "Xe tay ga"
+      ],
+      "sfx": "Máy nổ đều, huýt sáo",
+      "fx": "Vệt tốc độ nhẹ",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 31,
+      "end": 39,
+      "speaker": "Bắp",
+      "text": "Đi nãy giờ rồi... ủa, mình sắp tới chưa vậy?",
+      "action": "Bắp ăn hết bánh, buột miệng hỏi; con đường phía trước lập tức mọc thêm một khúc cua dài.",
+      "camera": "Cận Bắp, lia ra đường mọc thêm",
+      "bg": "Đường tắt",
+      "props": [
+        "Vỏ bánh rỗng"
+      ],
+      "sfx": "Tiếng đường mọc 'rầm rầm'",
+      "fx": "Khúc cua mới mọc ra",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 39,
+      "end": 48,
+      "speaker": "Tú",
+      "text": "Bắp! Đã dặn là không được hỏi mà! Đường dài thêm một cây số rồi kìa!",
+      "action": "Tú thắng xe quay lại; biển cây số bên đường nhảy số tăng lên.",
+      "camera": "Trung cảnh đoàn dừng xe",
+      "bg": "Đường tắt",
+      "props": [
+        "Biển cây số"
+      ],
+      "sfx": "Phanh két",
+      "fx": "Số trên biển nhảy tăng",
+      "characters": [
+        "Tú",
+        "Bắp",
+        "Na"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 48,
+      "end": 56,
+      "speaker": "Na",
+      "text": "Thôi, từ giờ ai cũng im lặng. Muốn nói thì giơ tay, không hỏi han gì hết.",
+      "action": "Na phát cho mỗi người một tấm thẻ im lặng; cả đoàn gật đầu, Bắp ngậm thêm cái bánh cho chắc.",
+      "camera": "Cận thẻ im lặng",
+      "bg": "Đường tắt",
+      "props": [
+        "Thẻ im lặng",
+        "bánh"
+      ],
+      "sfx": "Sột soạt, nhạc lén lút",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 56,
+      "end": 65,
+      "speaker": "Bộ đàm",
+      "text": "Sắp tới chưa? Sắp tới chưa? Nghe rõ trả lời!",
+      "action": "Bộ đàm trong giỏ xe bỗng phát tiếng hỏi đều đều; đường lại mọc thêm khúc nữa sau mỗi câu.",
+      "camera": "Cận bộ đàm trong giỏ",
+      "bg": "Đường tắt",
+      "props": [
+        "Bộ đàm",
+        "giỏ xe"
+      ],
+      "sfx": "Tiếng bộ đàm rè rè",
+      "fx": "Đường mọc thêm từng khúc",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 65,
+      "end": 73,
+      "speaker": "Tú",
+      "text": "Ai đang hỏi vậy trời? Tắt bộ đàm đi, tắt ngay!",
+      "action": "Tú chồm tới tắt bộ đàm nhưng tiếng hỏi vẫn vang từ trong giỏ, đường dài thêm mãi.",
+      "camera": "Trung cảnh Tú loay hoay",
+      "bg": "Đường tắt",
+      "props": [
+        "Bộ đàm"
+      ],
+      "sfx": "Rè rè liên tục",
+      "fx": "Khúc cua mọc chồng nhau",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 73,
+      "end": 82,
+      "speaker": "Na",
+      "text": "Không phải bộ đàm hỏng. Có ai đó trong giỏ xe đang bắt chước tiếng bộ đàm.",
+      "action": "Na mở giỏ xe: một con vẹt xanh thò đầu ra, nghiêng đầu hỏi lại đúng giọng bộ đàm.",
+      "camera": "Cận giỏ xe mở ra",
+      "bg": "Đường tắt",
+      "props": [
+        "Giỏ xe",
+        "vẹt"
+      ],
+      "sfx": "Vẹt kêu 'sắp tới chưa'",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Vẹt",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 82,
+      "end": 90,
+      "speaker": "Vẹt",
+      "text": "Sắp tới chưa? Sắp tới chưa?",
+      "action": "Vẹt vỗ cánh đắc ý, mỗi câu hỏi làm đường phía trước dài thêm một đoạn, biển cây số nhảy liên tục.",
+      "camera": "Cận vẹt, lia đường dài ra",
+      "bg": "Đường tắt",
+      "props": [
+        "Biển cây số"
+      ],
+      "sfx": "Vẹt kêu, đường rầm rầm",
+      "fx": "Số cây số tăng vù vù",
+      "characters": [
+        "Vẹt",
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 90,
+      "end": 99,
+      "speaker": "Tú",
+      "text": "Trời ơi, con vẹt này học câu đó ở đâu vậy? Dạy nó câu khác mau!",
+      "action": "Tú ôm đầu; Bắp chìa bánh dỗ vẹt, vẹt chỉ ngó bánh rồi hỏi tiếp.",
+      "camera": "Trung cảnh hài",
+      "bg": "Đường tắt",
+      "props": [
+        "Bánh của Bắp"
+      ],
+      "sfx": "Nhạc rối ren vui",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Bắp",
+        "Vẹt",
+        "Na"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 99,
+      "end": 108,
+      "speaker": "Na",
+      "text": "Đường mọc vì câu hỏi. Vậy dạy nó nói câu ngược lại: 'Tới rồi!'",
+      "action": "Na giơ bánh trước mặt vẹt, nói chậm rãi từng chữ; vẹt nghiêng đầu lắng nghe.",
+      "camera": "Cận Na dạy vẹt",
+      "bg": "Đường tắt",
+      "props": [
+        "Bánh",
+        "giỏ xe"
+      ],
+      "sfx": "Giọng Na chậm rõ",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Vẹt"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 108,
+      "end": 116,
+      "speaker": "Vẹt",
+      "text": "Tới... rồi! Tới rồi!",
+      "action": "Vẹt kêu vang; con đường phía trước co ngắn lại từng khúc, đích đến hiện ra ngay sau khúc cua.",
+      "camera": "Toàn cảnh đường co lại",
+      "bg": "Đường tắt",
+      "props": [],
+      "sfx": "Đường co 'vù vù', nhạc bừng sáng",
+      "fx": "Đường rút ngắn như thước dây",
+      "characters": [
+        "Vẹt",
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 116,
+      "end": 125,
+      "speaker": "Tú",
+      "text": "Tới rồi thật này! Na giỏi quá, vẹt giỏi quá, đường tắt hết dài rồi!",
+      "action": "Đoàn xe phóng qua khúc cua cuối, tới điểm hẹn; bác dẫn đường đã ngồi chờ uống trà từ bao giờ.",
+      "camera": "Toàn cảnh đích đến",
+      "bg": "Điểm hẹn cuối đường tắt",
+      "props": [
+        "Bàn trà của bác"
+      ],
+      "sfx": "Ga xe, tiếng reo",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "Bác dẫn đường",
+        "Vẹt"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 125,
+      "end": 133,
+      "speaker": "Bác dẫn đường",
+      "text": "Đường tắt này chỉ ngắn với người biết cách nói thôi, các cháu ạ.",
+      "action": "Bác rót trà mời đoàn; vẹt đậu trên biển đường tắt, biển đã co lại bé xíu.",
+      "camera": "Trung cảnh uống trà",
+      "bg": "Điểm hẹn",
+      "props": [
+        "Ấm trà",
+        "biển đường tắt nhỏ"
+      ],
+      "sfx": "Rót trà, chim hót",
+      "fx": "—",
+      "characters": [
+        "Bác dẫn đường",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 133,
+      "end": 141,
+      "speaker": "Bắp",
+      "text": "Đi đường tắt mà dài vậy, bánh mình mang theo ăn hết sạch từ cây số thứ ba rồi!",
+      "action": "Bắp giơ vỏ bánh rỗng, bụng kêu ọc ọc; vẹt nghiêng đầu nhìn vỏ bánh như đồng cảm.",
+      "camera": "Cận Bắp và vỏ bánh",
+      "bg": "Đường tắt",
+      "props": [
+        "Vỏ bánh rỗng"
+      ],
+      "sfx": "Bụng kêu ọc ọc",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Vẹt"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 141,
+      "end": 149,
+      "speaker": "Na",
+      "text": "Ráng chút nữa thôi Bắp. Tới nơi mình ăn một bữa thật to, không ai hỏi gì hết.",
+      "action": "Na vỗ vai Bắp; cả đoàn cùng giơ thẻ im lặng lên như tuyên thệ, mặt nghiêm túc quá mức cần thiết.",
+      "camera": "Trung cảnh cả đoàn giơ thẻ",
+      "bg": "Đường tắt",
+      "props": [
+        "Thẻ im lặng"
+      ],
+      "sfx": "Nhạc tuyên thệ hài",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 19,
+      "start": 149,
+      "end": 158,
+      "speaker": "Vẹt",
+      "text": "Tới rồi! Chỉ đường đây! Ai cần chỉ đường không?",
+      "action": "Vẹt dựng một tấm biển nhỏ 'Dịch vụ chỉ đường' cạnh ngã ba, khách qua đường dừng lại nghe nó kêu.",
+      "camera": "Cận vẹt và biển dịch vụ",
+      "bg": "Ngã ba đường đèo",
+      "props": [
+        "Biển dịch vụ của vẹt"
+      ],
+      "sfx": "Vẹt kêu rộn ràng",
+      "fx": "—",
+      "characters": [
+        "Vẹt"
+      ]
+    },
+    {
+      "scene": 20,
+      "start": 158,
+      "end": 165,
+      "speaker": "Tú",
+      "text": "Từ nay ai hỏi 'sắp tới chưa', mình giới thiệu qua chỗ vẹt hết!",
+      "action": "Tú đội mũ, xe trên mũ kêu bip; vẹt kêu 'tới rồi' tiễn đoàn, cả nhóm cười lăn bánh đi.",
+      "camera": "Toàn cảnh kết tập",
+      "bg": "Ngã ba đường đèo",
+      "props": [
+        "Mũ xe",
+        "biển dịch vụ"
+      ],
+      "sfx": "Còi bip, vẹt kêu, nhạc kết",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "Vẹt"
+      ]
+    }
+  ]
+}

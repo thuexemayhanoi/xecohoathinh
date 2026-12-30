@@ -1,0 +1,63 @@
+{
+  "episode": "XE06",
+  "language": "vi",
+  "duration_sec": 164,
+  "title_options": [
+    "Khách thuê xe là một cái bóng | Xe Cộ Hoạt Hình XE06",
+    "Tú và chiếc xe trên mũ: Khách thuê xe là một cái bóng",
+    "Khách thuê xe là một cái bóng — Tú, Na và Bắp đi phượt kỳ ảo"
+  ],
+  "description": "Một cái bóng dúi tiền qua khe cửa. Xe thuê của bóng chỉ chạy trên vùng tối nối liền nhau. Tú cùng Na (và Bắp mê ăn) gỡ rối ra sao? Xem tập XE06 «Khách thuê xe là một cái bóng» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "khách thuê xe là một cái bóng",
+    "tiệm thuê xe",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "KHÁCH THUÊ XE LÀ MỘT CÁI BÓNG",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Xe thuê của bóng chỉ chạy trên vùng tối nối liền nhau.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2"
+    },
+    {
+      "time": "0:12",
+      "label": "Cảnh 3"
+    },
+    {
+      "time": "0:21",
+      "label": "Cảnh 4"
+    },
+    {
+      "time": "0:31",
+      "label": "Cảnh 5"
+    }
+  ],
+  "files": {
+    "mp4": "XE06.mp4",
+    "srt": "XE06.srt",
+    "thumbnail": "XE06.jpg",
+    "script_json": "kich-ban/XE06.json"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON mẫu cho lô ưu tiên; không bịa số liệu tìm kiếm/CTR"
+}

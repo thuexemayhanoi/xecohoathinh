@@ -1,0 +1,389 @@
+{
+  "episode": "XE41",
+  "title": "Lều một người chứa cả đoàn",
+  "theme": "Cắm trại",
+  "place": "Bãi trại",
+  "rule": "Lều nối với cốp sẽ rộng bằng số phòng đã đặt hụt trên đường.",
+  "duration_sec": 164,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 273,
+    "estimated_speech_sec": 105.0,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Lễ tân trong cốp",
+    "Khách cắm trại"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Một, hai, ba... mười hai người chui ra khỏi cốp xe mình kìa!",
+      "action": "Giữa bãi trại, cốp xe Tú mở toang, mười hai khách cắm trại lần lượt chui ra, vươn vai ngáp dài.",
+      "camera": "Toàn cảnh cốp xe và đoàn người",
+      "bg": "Bãi trại",
+      "props": [
+        "Cốp xe",
+        "lều một người"
+      ],
+      "sfx": "Cốp mở cộp, tiếng ngáp",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "khách cắm trại"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Lều của cậu nối với cốp xe. Nó rộng bằng số phòng mình đặt hụt trên đường đấy.",
+      "action": "Na chỉ chiếc lều một người bé xíu nối với cốp; bên trong vọng ra tiếng hành lang khách sạn rộng thênh thang.",
+      "camera": "Cận lều nối cốp",
+      "bg": "Bãi trại",
+      "props": [
+        "Lều một người",
+        "cốp xe"
+      ],
+      "sfx": "Tiếng vọng hành lang",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Tú",
+      "text": "Đặt hụt có mấy phòng thôi mà, sao lều thành khách sạn ba tầng luôn vậy?",
+      "action": "Tú thò đầu vào lều: bên trong là hành lang dài, cầu thang xoắn, đèn chùm sáng trưng.",
+      "camera": "Máy chui vào trong lều",
+      "bg": "Trong lều khách sạn",
+      "props": [
+        "Đèn chùm",
+        "cầu thang xoắn"
+      ],
+      "sfx": "Nhạc kỳ ảo",
+      "fx": "Không gian rộng bất ngờ",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 34,
+      "speaker": "Lễ tân trong cốp",
+      "text": "Chào quý khách! Phòng của đoàn ở tầng ba, thang máy bên tay trái ạ!",
+      "action": "Một lễ tân chui ra từ cốp, đeo nơ, cầm sổ phòng, chỉ tay về phía cầu thang trong lều.",
+      "camera": "Trung cảnh lễ tân",
+      "bg": "Trong lều khách sạn",
+      "props": [
+        "Sổ phòng",
+        "nơ lễ tân"
+      ],
+      "sfx": "Chuông lễ tân ting ting",
+      "fx": "—",
+      "characters": [
+        "Lễ tân trong cốp",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 34,
+      "end": 43,
+      "speaker": "Bắp",
+      "text": "Khách sạn trong cốp có buffet sáng không vậy? Mình đói rồi!",
+      "action": "Bắp xoa bụng nhìn quanh hành lang; mùi bánh nướng thoang thoảng từ một cánh cửa trong lều.",
+      "camera": "Cận Bắp xoa bụng",
+      "bg": "Hành lang trong lều",
+      "props": [
+        "Cửa phòng buffet"
+      ],
+      "sfx": "Bụng kêu, mùi bánh tưởng tượng",
+      "fx": "Làn khói thơm hình bánh",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 53,
+      "speaker": "Na",
+      "text": "Khoan ăn đã. Cả đoàn vào nhận phòng, nhớ đếm đủ người, đừng lạc trong này.",
+      "action": "Đoàn khách cắm trại ùa vào lều, tiếng bước chân vang qua ba tầng, ai cũng trầm trồ.",
+      "camera": "Toàn cảnh đoàn vào lều",
+      "bg": "Hành lang trong lều",
+      "props": [
+        "Hành lý cắm trại"
+      ],
+      "sfx": "Bước chân vang vọng",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "khách cắm trại",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 53,
+      "end": 62,
+      "speaker": "Khách cắm trại",
+      "text": "Tú ơi, phòng mình ở đâu? Hành lang này dài quá, đi mãi không hết!",
+      "action": "Giọng khách vọng từ xa trong hành lang; Tú quay vòng vòng không biết tiếng từ tầng nào.",
+      "camera": "Trung cảnh Tú quay vòng",
+      "bg": "Hành lang trong lều",
+      "props": [
+        "Cửa phòng san sát"
+      ],
+      "sfx": "Giọng vọng ba tầng",
+      "fx": "—",
+      "characters": [
+        "Khách cắm trại",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 62,
+      "end": 72,
+      "speaker": "Tú",
+      "text": "Mọi người ơi, tập trung ở cửa cốp! Đừng đi sâu vào nữa, lạc thật đấy!",
+      "action": "Tú hét gọi; tiếng đáp vọng lại từ ba tầng khác nhau, không ai tìm được đường về cửa.",
+      "camera": "Toàn cảnh hành lang rối",
+      "bg": "Hành lang trong lều",
+      "props": [
+        "Cửa phòng"
+      ],
+      "sfx": "Tiếng gọi vọng chồng nhau",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "khách cắm trại"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 72,
+      "end": 81,
+      "speaker": "Na",
+      "text": "Gọi không ăn thua. Hành lang vang quá, ai cũng nghe tiếng mà không biết hướng.",
+      "action": "Na áp tai vào tường nghe tiếng bước chân rối loạn khắp ba tầng.",
+      "camera": "Cận Na áp tai tường",
+      "bg": "Hành lang trong lều",
+      "props": [
+        "Tường hành lang"
+      ],
+      "sfx": "Bước chân rối loạn",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 81,
+      "end": 91,
+      "speaker": "Bắp",
+      "text": "Hay mình nướng bánh thơm lên, ai đói cũng tự tìm về bếp hết!",
+      "action": "Bắp giơ hộp bánh; mùi thơm bay dọc hành lang, vài cánh cửa hé mở, khách thò đầu ra ngửi.",
+      "camera": "Trung cảnh Bắp giơ bánh",
+      "bg": "Hành lang trong lều",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Mùi thơm tưởng tượng",
+      "fx": "Làn khói thơm dẫn đường",
+      "characters": [
+        "Bắp",
+        "khách cắm trại"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 91,
+      "end": 100,
+      "speaker": "Na",
+      "text": "Mùi bánh chỉ dẫn được vài người thôi. Dùng tiếng bíp tìm xe đi, ai cũng nghe rõ.",
+      "action": "Na cầm chìa khóa xe, bấm nút tìm xe; tiếng bíp vang từ cửa cốp, vọng khắp hành lang.",
+      "camera": "Cận chìa khóa bấm bíp",
+      "bg": "Hành lang trong lều",
+      "props": [
+        "Chìa khóa xe"
+      ],
+      "sfx": "Tiếng bíp tìm xe rõ ràng",
+      "fx": "Sóng âm bíp lan tỏa",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 100,
+      "end": 110,
+      "speaker": "Tú",
+      "text": "Nghe tiếng bíp chưa? Cứ lần theo tiếng bíp là về tới cửa cốp!",
+      "action": "Khách cắm trại từ ba tầng lần theo tiếng bíp, lần lượt chui ra khỏi cốp, đếm đủ mười hai người.",
+      "camera": "Toàn cảnh khách chui ra cốp",
+      "bg": "Bãi trại",
+      "props": [
+        "Cốp xe"
+      ],
+      "sfx": "Bíp bíp, tiếng reo nhẹ nhõm",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "khách cắm trại"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 110,
+      "end": 119,
+      "speaker": "Khách cắm trại",
+      "text": "Về được rồi! Lều một người mà chứa cả đoàn, đúng là kỳ diệu!",
+      "action": "Khách vươn vai hít thở khí trời bãi trại; Tú đóng cốp lại, lều xẹp xuống bé xíu như cũ.",
+      "camera": "Trung cảnh bãi trại",
+      "bg": "Bãi trại",
+      "props": [
+        "Lều xẹp",
+        "cốp xe"
+      ],
+      "sfx": "Cốp đóng cộp, gió trại",
+      "fx": "Lều thu nhỏ lại",
+      "characters": [
+        "Khách cắm trại",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 119,
+      "end": 129,
+      "speaker": "Lễ tân trong cốp",
+      "text": "Quý khách ơi, trả thẻ phòng giúp em với ạ!",
+      "action": "Lễ tân chạy theo từ trong lều ra, cầm khay đựng thẻ phòng, thở hổn hển nhưng vẫn cười chuyên nghiệp.",
+      "camera": "Trung cảnh lễ tân chạy theo",
+      "bg": "Bãi trại",
+      "props": [
+        "Khay thẻ phòng"
+      ],
+      "sfx": "Bước chân chạy, chuông ting",
+      "fx": "—",
+      "characters": [
+        "Lễ tân trong cốp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 129,
+      "end": 138,
+      "speaker": "Bắp",
+      "text": "Khách sạn trong cốp mà có phòng ăn sáng thì mình đặt phòng dài hạn luôn!",
+      "action": "Bắp ngó vào một cánh cửa trong hành lang, mùi bánh nướng bay ra làm Bắp nhắm mắt hít hà.",
+      "camera": "Cận Bắp hít mùi bánh",
+      "bg": "Hành lang trong lều",
+      "props": [
+        "Cửa phòng ăn"
+      ],
+      "sfx": "Mùi thơm tưởng tượng",
+      "fx": "Làn khói thơm hình bánh",
+      "characters": [
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 138,
+      "end": 147,
+      "speaker": "Na",
+      "text": "Đặt dài hạn thì nhớ mang chìa khóa tìm xe, không là lạc trong cốp cả tuần đó.",
+      "action": "Na giơ chìa khóa bấm bíp một cái; tiếng bíp vọng khắp hành lang, khách trong phòng đồng loạt thò đầu ra.",
+      "camera": "Trung cảnh hành lang thò đầu",
+      "bg": "Hành lang trong lều",
+      "props": [
+        "Chìa khóa xe"
+      ],
+      "sfx": "Bíp bíp vọng hành lang",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "khách cắm trại"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 147,
+      "end": 156,
+      "speaker": "Bắp",
+      "text": "Trả thẻ xong nhớ ghé buffet bãi trại của mình nha, bánh nướng tại chỗ luôn!",
+      "action": "Bắp dựng bếp dã ngoại nướng bánh; cả đoàn quây quần quanh lửa trại, mùi bánh thơm lừng.",
+      "camera": "Toàn cảnh lửa trại",
+      "bg": "Bãi trại chiều",
+      "props": [
+        "Bếp dã ngoại",
+        "bánh nướng"
+      ],
+      "sfx": "Lửa trại tí tách, tiếng cười",
+      "fx": "Khói bếp thơm",
+      "characters": [
+        "Bắp",
+        "Tú",
+        "Na",
+        "khách cắm trại"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 156,
+      "end": 164,
+      "speaker": "Tú",
+      "text": "Cắm trại nhớ nhé: lều càng bé, cốp càng to, nhớ mang chìa khóa tìm xe!",
+      "action": "Tú đội mũ, xe trên mũ kêu bíp đúng nhịp; cả đoàn cười, lửa trại bập bùng trong chiều xuống.",
+      "camera": "Toàn cảnh kết tập",
+      "bg": "Bãi trại chiều",
+      "props": [
+        "Mũ xe",
+        "lửa trại"
+      ],
+      "sfx": "Bíp bíp, nhạc kết",
+      "fx": "Nắng chiều trên bãi trại",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "khách cắm trại"
+      ]
+    }
+  ]
+}

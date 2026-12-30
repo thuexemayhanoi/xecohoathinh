@@ -1,0 +1,251 @@
+﻿Mã tập,Hạng mục kiểm,Kết quả,Bằng chứng,Lỗi / ghi chú
+XE01,Nhịp 0-3s có chuyện lạ,ĐẠT (tự kiểm kịch bản),"kich-ban/XE01.md cảnh 1 (0-3s): Tú nhấc mũ, xe con phóng thẳng ra cổng.",Chưa kiểm trên hình dựng
+XE01,2 rắc rối tăng + gỡ theo luật + chốt hài,ĐẠT (tự kiểm kịch bản),Luật: Xe trên mũ tự đi tìm đầu có kiểu tóc giống chủ. Gỡ: Tú vuốt lại chỏm tóc dựng quen thuộc. Chốt: Xe đáp lên cây chổi dựng cạnh Tú.,"Logic theo đề cương, đã cụ thể hoá thành cảnh"
+XE01,Thời lượng 150-175s,ĐẠT — 168s kế hoạch,"21 cảnh, 272 từ thoại, thoại ước tính ~104.6s (2,6 từ/giây)",Đo lại theo âm thanh thật khi thu giọng; căn khẩu hình + SRT
+XE01,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",ĐẠT (tự kiểm kịch bản),kich-ban/XE01.json speaker từng cảnh,Không dùng tên riêng 'Tí'
+XE01,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Chưa dựng phim,QA mục tiêu ≥8/10 khi có bản dựng; không ghi đạt trước
+XE02,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE02,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE02,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE02,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE02,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE03,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE03,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE03,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE03,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE03,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE04,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE04,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE04,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE04,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE04,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE05,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE05,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE05,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE05,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE05,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE06,Nhịp 0-3s có chuyện lạ,ĐẠT (tự kiểm kịch bản),kich-ban/XE06.md cảnh 1 (0-3s): Một cái bóng dúi tiền qua khe cửa.,Chưa kiểm trên hình dựng
+XE06,2 rắc rối tăng + gỡ theo luật + chốt hài,ĐẠT (tự kiểm kịch bản),Luật: Xe thuê của bóng chỉ chạy trên vùng tối nối liền nhau. Gỡ: Tú bung dãy ô cho khách chạy về quầy. Chốt: Khách trả bóng xe. Xe thật vẫn đang phơi nắng.,"Logic theo đề cương, đã cụ thể hoá thành cảnh"
+XE06,Thời lượng 150-175s,ĐẠT — 164s kế hoạch,"20 cảnh, 289 từ thoại, thoại ước tính ~111.2s (2,6 từ/giây)",Đo lại theo âm thanh thật khi thu giọng; căn khẩu hình + SRT
+XE06,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",ĐẠT (tự kiểm kịch bản),kich-ban/XE06.json speaker từng cảnh,Không dùng tên riêng 'Tí'
+XE06,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Chưa dựng phim,QA mục tiêu ≥8/10 khi có bản dựng; không ghi đạt trước
+XE07,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE07,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE07,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE07,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE07,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE08,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE08,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE08,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE08,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE08,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE09,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE09,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE09,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE09,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE09,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE10,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE10,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE10,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE10,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE10,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE11,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE11,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE11,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE11,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE11,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE12,Nhịp 0-3s có chuyện lạ,ĐẠT (tự kiểm kịch bản),kich-ban/XE12.md cảnh 1 (0-3s): Biển đường tắt dài ra ngay trước mắt.,Chưa kiểm trên hình dựng
+XE12,2 rắc rối tăng + gỡ theo luật + chốt hài,ĐẠT (tự kiểm kịch bản),Luật: Ai hỏi “Sắp tới chưa?” thì đường mọc thêm một cây số. Gỡ: Na tìm thấy con vẹt trong giỏ xe và dạy nó nói “Tới rồi!” Chốt: Đường hết dài. Con vẹt mở dịch vụ chỉ đường.,"Logic theo đề cương, đã cụ thể hoá thành cảnh"
+XE12,Thời lượng 150-175s,ĐẠT — 165s kế hoạch,"20 cảnh, 270 từ thoại, thoại ước tính ~103.8s (2,6 từ/giây)",Đo lại theo âm thanh thật khi thu giọng; căn khẩu hình + SRT
+XE12,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",ĐẠT (tự kiểm kịch bản),kich-ban/XE12.json speaker từng cảnh,Không dùng tên riêng 'Tí'
+XE12,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Chưa dựng phim,QA mục tiêu ≥8/10 khi có bản dựng; không ghi đạt trước
+XE13,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE13,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE13,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE13,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE13,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE14,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE14,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE14,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE14,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE14,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE15,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE15,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE15,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE15,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE15,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE16,Nhịp 0-3s có chuyện lạ,ĐẠT (tự kiểm kịch bản),kich-ban/XE16.md cảnh 1 (0-3s): Một đám mây giơ máy ảnh đuổi theo Tú.,Chưa kiểm trên hình dựng
+XE16,2 rắc rối tăng + gỡ theo luật + chốt hài,ĐẠT (tự kiểm kịch bản),"Luật: Mây cũng đi săn ảnh phượt thủ lúc bình minh. Gỡ: Tú hẹn chụp tập thể, xếp mây thành hai hàng để nắng lọt qua. Chốt: Ảnh rửa ra chỉ thấy mười cái mũ. Mây chụp từ trên xuống.","Logic theo đề cương, đã cụ thể hoá thành cảnh"
+XE16,Thời lượng 150-175s,ĐẠT — 162s kế hoạch,"19 cảnh, 260 từ thoại, thoại ước tính ~100.0s (2,6 từ/giây)",Đo lại theo âm thanh thật khi thu giọng; căn khẩu hình + SRT
+XE16,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",ĐẠT (tự kiểm kịch bản),kich-ban/XE16.json speaker từng cảnh,Không dùng tên riêng 'Tí'
+XE16,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Chưa dựng phim,QA mục tiêu ≥8/10 khi có bản dựng; không ghi đạt trước
+XE17,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE17,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE17,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE17,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE17,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE18,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE18,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE18,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE18,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE18,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE19,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE19,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE19,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE19,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE19,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE20,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE20,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE20,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE20,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE20,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE21,Nhịp 0-3s có chuyện lạ,ĐẠT (tự kiểm kịch bản),kich-ban/XE21.md cảnh 1 (0-3s): Hòn đảo nhấc chân chạy khi thấy đoàn xe.,Chưa kiểm trên hình dựng
+XE21,2 rắc rối tăng + gỡ theo luật + chốt hài,ĐẠT (tự kiểm kịch bản),"Luật: Đảo sợ tiếng máy vì tưởng khách mang tông đơ đến cắt cây. Gỡ: Tú tắt máy, giơ lược chải tán dừa rối cho đảo. Chốt: Đảo quay bên còn lại, xin tết hai bím.","Logic theo đề cương, đã cụ thể hoá thành cảnh"
+XE21,Thời lượng 150-175s,ĐẠT — 160s kế hoạch,"18 cảnh, 256 từ thoại, thoại ước tính ~98.5s (2,6 từ/giây)",Đo lại theo âm thanh thật khi thu giọng; căn khẩu hình + SRT
+XE21,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",ĐẠT (tự kiểm kịch bản),kich-ban/XE21.json speaker từng cảnh,Không dùng tên riêng 'Tí'
+XE21,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Chưa dựng phim,QA mục tiêu ≥8/10 khi có bản dựng; không ghi đạt trước
+XE22,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE22,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE22,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE22,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE22,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE23,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE23,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE23,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE23,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE23,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE24,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE24,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE24,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE24,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE24,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE25,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE25,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE25,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE25,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE25,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE26,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE26,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE26,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE26,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE26,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE27,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE27,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE27,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE27,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE27,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE28,Nhịp 0-3s có chuyện lạ,ĐẠT (tự kiểm kịch bản),kich-ban/XE28.md cảnh 1 (0-3s): Hai mươi Tú cùng chìa một bằng lái.,Chưa kiểm trên hình dựng
+XE28,2 rắc rối tăng + gỡ theo luật + chốt hài,ĐẠT (tự kiểm kịch bản),"Luật: Mỗi lần chọn đi sớm hơn, xe đưa thêm một Tú về cùng ngã tư. Gỡ: Na đổi lịch hẹn sang ngay ngã tư để các bản sao khỏi lên đường. Chốt: Một Tú vẫn đến muộn vì đứng nhầm ngã tư.","Logic theo đề cương, đã cụ thể hoá thành cảnh"
+XE28,Thời lượng 150-175s,ĐẠT — 163s kế hoạch,"18 cảnh, 270 từ thoại, thoại ước tính ~103.8s (2,6 từ/giây)",Đo lại theo âm thanh thật khi thu giọng; căn khẩu hình + SRT
+XE28,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",ĐẠT (tự kiểm kịch bản),kich-ban/XE28.json speaker từng cảnh,Không dùng tên riêng 'Tí'
+XE28,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Chưa dựng phim,QA mục tiêu ≥8/10 khi có bản dựng; không ghi đạt trước
+XE29,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE29,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE29,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE29,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE29,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE30,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE30,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE30,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE30,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE30,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE31,Nhịp 0-3s có chuyện lạ,ĐẠT (tự kiểm kịch bản),"kich-ban/XE31.md cảnh 1 (0-3s): Lỗ thủng bay khỏi lốp, dính vào mũ Tú.",Chưa kiểm trên hình dựng
+XE31,2 rắc rối tăng + gỡ theo luật + chốt hài,ĐẠT (tự kiểm kịch bản),Luật: Ở đây lỗ thủng có thể bóc ra như miếng dán. Gỡ: Na dán lỗ vào tường trạm làm cửa sổ ngắm sao. Chốt: Ông chủ thu tiền phòng có cửa sổ.,"Logic theo đề cương, đã cụ thể hoá thành cảnh"
+XE31,Thời lượng 150-175s,ĐẠT — 161s kế hoạch,"18 cảnh, 275 từ thoại, thoại ước tính ~105.8s (2,6 từ/giây)",Đo lại theo âm thanh thật khi thu giọng; căn khẩu hình + SRT
+XE31,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",ĐẠT (tự kiểm kịch bản),kich-ban/XE31.json speaker từng cảnh,Không dùng tên riêng 'Tí'
+XE31,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Chưa dựng phim,QA mục tiêu ≥8/10 khi có bản dựng; không ghi đạt trước
+XE32,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE32,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE32,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE32,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE32,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE33,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE33,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE33,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE33,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE33,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE34,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE34,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE34,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE34,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE34,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE35,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE35,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE35,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE35,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE35,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE36,Nhịp 0-3s có chuyện lạ,ĐẠT (tự kiểm kịch bản),kich-ban/XE36.md cảnh 1 (0-3s): Màn hình chỉ đường hiện một cái bụng đói.,Chưa kiểm trên hình dựng
+XE36,2 rắc rối tăng + gỡ theo luật + chốt hài,ĐẠT (tự kiểm kịch bản),"Luật: Bản đồ tự chọn đường theo món nó ngửi thấy. Gỡ: Na treo túi bánh ở xe dẫn đoàn để GPS bám theo. Chốt: Đến nơi, GPS chấm Tú một sao vì không mời ăn.","Logic theo đề cương, đã cụ thể hoá thành cảnh"
+XE36,Thời lượng 150-175s,ĐẠT — 162s kế hoạch,"18 cảnh, 269 từ thoại, thoại ước tính ~103.5s (2,6 từ/giây)",Đo lại theo âm thanh thật khi thu giọng; căn khẩu hình + SRT
+XE36,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",ĐẠT (tự kiểm kịch bản),kich-ban/XE36.json speaker từng cảnh,Không dùng tên riêng 'Tí'
+XE36,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Chưa dựng phim,QA mục tiêu ≥8/10 khi có bản dựng; không ghi đạt trước
+XE37,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE37,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE37,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE37,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE37,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE38,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE38,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE38,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE38,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE38,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE39,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE39,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE39,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE39,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE39,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE40,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE40,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE40,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE40,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE40,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE41,Nhịp 0-3s có chuyện lạ,ĐẠT (tự kiểm kịch bản),kich-ban/XE41.md cảnh 1 (0-3s): Mười hai người lần lượt chui ra khỏi cốp xe.,Chưa kiểm trên hình dựng
+XE41,2 rắc rối tăng + gỡ theo luật + chốt hài,ĐẠT (tự kiểm kịch bản),"Luật: Lều nối với cốp sẽ rộng bằng số phòng đã đặt hụt trên đường. Gỡ: Na bấm tìm xe, cả đoàn lần theo tiếng bíp về cửa cốp. Chốt: Một lễ tân chạy theo đòi trả thẻ phòng.","Logic theo đề cương, đã cụ thể hoá thành cảnh"
+XE41,Thời lượng 150-175s,ĐẠT — 164s kế hoạch,"18 cảnh, 273 từ thoại, thoại ước tính ~105.0s (2,6 từ/giây)",Đo lại theo âm thanh thật khi thu giọng; căn khẩu hình + SRT
+XE41,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",ĐẠT (tự kiểm kịch bản),kich-ban/XE41.json speaker từng cảnh,Không dùng tên riêng 'Tí'
+XE41,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Chưa dựng phim,QA mục tiêu ≥8/10 khi có bản dựng; không ghi đạt trước
+XE42,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE42,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE42,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE42,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE42,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE43,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE43,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE43,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE43,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE43,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE44,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE44,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE44,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE44,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE44,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE45,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE45,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE45,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE45,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE45,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE46,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE46,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE46,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE46,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE46,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE47,Nhịp 0-3s có chuyện lạ,ĐẠT (tự kiểm kịch bản),"kich-ban/XE47.md cảnh 1 (0-3s): Bánh trước đã qua biên giới, bánh sau bị giữ lại.",Chưa kiểm trên hình dựng
+XE47,2 rắc rối tăng + gỡ theo luật + chốt hài,ĐẠT (tự kiểm kịch bản),Luật: Mỗi bánh phải có ảnh chân dung trùng từng rãnh lốp. Gỡ: Na lăn bánh qua mực để chụp lại vân lốp. Chốt: Cán bộ chỉ lên mũ. “Hai cháu trên kia có giấy tờ chưa?”,"Logic theo đề cương, đã cụ thể hoá thành cảnh"
+XE47,Thời lượng 150-175s,ĐẠT — 160s kế hoạch,"18 cảnh, 266 từ thoại, thoại ước tính ~102.3s (2,6 từ/giây)",Đo lại theo âm thanh thật khi thu giọng; căn khẩu hình + SRT
+XE47,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",ĐẠT (tự kiểm kịch bản),kich-ban/XE47.json speaker từng cảnh,Không dùng tên riêng 'Tí'
+XE47,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Chưa dựng phim,QA mục tiêu ≥8/10 khi có bản dựng; không ghi đạt trước
+XE48,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE48,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE48,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE48,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE48,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE49,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE49,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE49,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE49,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE49,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE50,Nhịp 0-3s có chuyện lạ,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE50,2 rắc rối tăng + gỡ theo luật + chốt hài,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE50,Thời lượng 150-175s,CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE50,"Nhân vật/thoại: Tú chính, Na gỡ rối, Bắp mê ăn khi cần",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng
+XE50,"Dựng hình/âm thanh: mặt, tay chân, xe bám mũ, tiếp đất, phụ đề, khung đen, -14 LUFS",CHƯA KIỂM,Mới có đề cương trong 01_TAP,Kiểm sau khi viết kịch bản/dựng

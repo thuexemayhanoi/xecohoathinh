@@ -1,0 +1,371 @@
+{
+  "episode": "XE28",
+  "title": "Tắc đường vì chính mình",
+  "theme": "Du hành thời gian",
+  "place": "Ngã tư",
+  "rule": "Mỗi lần chọn đi sớm hơn, xe đưa thêm một Tú về cùng ngã tư.",
+  "duration_sec": 163,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 270,
+    "estimated_speech_sec": 103.8,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Người hẹn Tú"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Sao hai mươi người giống hệt mình cùng chìa một bằng lái vậy?!",
+      "action": "Giữa ngã tư, hai mươi Tú ngồi trên hai mươi chiếc xe giống hệt, cùng giơ bằng lái, nhìn nhau ngơ ngác.",
+      "camera": "Toàn cảnh ngã tư đông Tú",
+      "bg": "Ngã tư",
+      "props": [
+        "Bằng lái xe"
+      ],
+      "sfx": "Còi xe bip bip chồng nhau",
+      "fx": "—",
+      "characters": [
+        "Tú và các bản sao"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Cậu lại chọn đi sớm hơn nữa rồi đúng không? Mỗi lần vậy là thêm một Tú về cùng ngã tư này.",
+      "action": "Na đứng bên lề đếm các Tú; một Tú nữa vừa xuất hiện ở cuối hàng, vẫy tay chào.",
+      "camera": "Trung cảnh Na đếm",
+      "bg": "Ngã tư",
+      "props": [
+        "Lịch hẹn của Na"
+      ],
+      "sfx": "Tiếng 'bụp' xuất hiện",
+      "fx": "Bản sao mới hiện ra",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Tú",
+      "text": "Mình chỉ sợ muộn hẹn thôi mà! Đi sớm hơn thì phải tới sớm hơn chứ!",
+      "action": "Tú gốc gãi đầu; các bản sao đồng loạt gật đầu, chỏm tóc dựng lắc lư giống hệt nhau.",
+      "camera": "Cận hàng Tú gật đầu",
+      "bg": "Ngã tư",
+      "props": [],
+      "sfx": "Nhạc hài đồng thanh",
+      "fx": "Chỏm tóc lắc đồng loạt",
+      "characters": [
+        "Tú và các bản sao"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Người hẹn Tú",
+      "text": "Tú ơi, mình hẹn ở quán cà phê mà, sao cậu đứng cả đoàn ở ngã tư vậy?",
+      "action": "Người hẹn Tú gọi điện, giọng lo lắng; cả hai mươi Tú cùng nhấc điện thoại trả lời một lúc.",
+      "camera": "Cận điện thoại, lia hàng Tú",
+      "bg": "Ngã tư",
+      "props": [
+        "Điện thoại"
+      ],
+      "sfx": "Chuông điện thoại chồng nhau",
+      "fx": "—",
+      "characters": [
+        "Người hẹn Tú (qua điện thoại)",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 42,
+      "speaker": "Tú",
+      "text": "Đừng lo, mình sắp tới rồi! Ai đi trước thì người đó tới trước!",
+      "action": "Một bản sao Tú rồ ga định vượt lên; lập tức thêm một Tú nữa xuất hiện ngay trước mặt cậu ta.",
+      "camera": "Trung cảnh rồ ga",
+      "bg": "Ngã tư",
+      "props": [
+        "Xe tay ga"
+      ],
+      "sfx": "Ga xe, tiếng bụp",
+      "fx": "Bản sao mới chắn đường",
+      "characters": [
+        "Tú và các bản sao"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 52,
+      "speaker": "Na",
+      "text": "Thấy chưa? Ai cũng muốn đi trước để khỏi muộn, nên hàng xe chỉ dài thêm thôi.",
+      "action": "Hàng xe Tú kéo dài quanh ngã tư, đèn giao thông chuyển xanh đỏ mà không ai nhúc nhích.",
+      "camera": "Toàn cảnh hàng xe dài",
+      "bg": "Ngã tư",
+      "props": [
+        "Đèn giao thông"
+      ],
+      "sfx": "Còi xe, nhạc tắc đường",
+      "fx": "Hàng xe dài thêm",
+      "characters": [
+        "Na",
+        "Tú và các bản sao"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 52,
+      "end": 61,
+      "speaker": "Bắp",
+      "text": "Đông Tú vậy thì chia bánh sao cho đủ đây trời?",
+      "action": "Bắp ôm hộp bánh nhìn hai mươi Tú, đếm bánh rồi đếm Tú, mặt méo xệch.",
+      "camera": "Cận Bắp đếm bánh",
+      "bg": "Lề ngã tư",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Bụng kêu ọc ọc",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 61,
+      "end": 71,
+      "speaker": "Tú",
+      "text": "Mọi người bình tĩnh! Đếm một hai ba, cùng đi một lượt nào!",
+      "action": "Hai mươi Tú cùng rồ ga; thêm hai mươi Tú nữa xuất hiện, ngã tư chật cứng không còn lối.",
+      "camera": "Toàn cảnh ngã tư chật cứng",
+      "bg": "Ngã tư",
+      "props": [
+        "Xe tay ga"
+      ],
+      "sfx": "Ga xe đồng loạt",
+      "fx": "Bản sao nhân đôi",
+      "characters": [
+        "Tú và các bản sao"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 71,
+      "end": 80,
+      "speaker": "Na",
+      "text": "Không được. Càng cố đi sớm, càng thêm người. Phải đổi cách hẹn thôi.",
+      "action": "Na mở lịch hẹn, gạch địa điểm quán cà phê, viết lại địa điểm mới ngay tại ngã tư.",
+      "camera": "Cận lịch hẹn của Na",
+      "bg": "Lề ngã tư",
+      "props": [
+        "Lịch hẹn",
+        "bút"
+      ],
+      "sfx": "Bút gạch sột soạt",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 80,
+      "end": 90,
+      "speaker": "Na",
+      "text": "A lô, mình đổi lịch hẹn sang ngay ngã tư này nhé. Tới đây là gặp Tú luôn.",
+      "action": "Na gọi điện cho người hẹn; các bản sao Tú nghe thấy, đồng loạt tắt máy, thở phào.",
+      "camera": "Trung cảnh Na gọi điện",
+      "bg": "Ngã tư",
+      "props": [
+        "Điện thoại"
+      ],
+      "sfx": "Máy xe tắt dần",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Người hẹn Tú (qua điện thoại)"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 90,
+      "end": 99,
+      "speaker": "Người hẹn Tú",
+      "text": "Được luôn! Mình đang ở gần ngã tư, tới ngay đây!",
+      "action": "Người hẹn Tú chạy tới từ vỉa hè, nhìn thấy cả đoàn Tú thì đứng sững, dụi mắt ba lần.",
+      "camera": "Trung cảnh người hẹn tới",
+      "bg": "Ngã tư",
+      "props": [],
+      "sfx": "Bước chân chạy, nhạc ngơ ngác",
+      "fx": "—",
+      "characters": [
+        "Người hẹn Tú",
+        "Tú và các bản sao"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 99,
+      "end": 109,
+      "speaker": "Tú",
+      "text": "Tới rồi nè! Không ai phải đi đâu nữa, hẹn ngay tại đây luôn!",
+      "action": "Các bản sao Tú lần lượt biến mất trong tiếng bụp nhẹ, chỉ còn một Tú gốc đứng cười toe.",
+      "camera": "Toàn cảnh bản sao tan dần",
+      "bg": "Ngã tư",
+      "props": [],
+      "sfx": "Tiếng bụp nhẹ liên tiếp",
+      "fx": "Bản sao tan như khói",
+      "characters": [
+        "Tú",
+        "Na",
+        "Người hẹn Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 109,
+      "end": 118,
+      "speaker": "Bắp",
+      "text": "May quá, còn một Tú thôi, bánh chia đủ rồi!",
+      "action": "Bắp mở hộp bánh chia cho mọi người; ai cũng có phần, Bắp cười tít mắt.",
+      "camera": "Cận hộp bánh chia đều",
+      "bg": "Lề ngã tư",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Tiếng cười, bánh sột soạt",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Tú",
+        "Na",
+        "Người hẹn Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 118,
+      "end": 128,
+      "speaker": "Na",
+      "text": "Nhớ nhé: sợ muộn mà cứ đi sớm hơn mãi thì chỉ tắc đường vì chính mình thôi.",
+      "action": "Na ghi vào lịch hẹn dòng chữ lớn; Tú gật đầu, đội mũ, xe trên mũ kêu bip đồng tình.",
+      "camera": "Cận lịch hẹn",
+      "bg": "Ngã tư",
+      "props": [
+        "Lịch hẹn",
+        "mũ xe"
+      ],
+      "sfx": "Còi bip, bút ghi",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 128,
+      "end": 137,
+      "speaker": "Bắp",
+      "text": "Hai mươi Tú mà cùng đói thì một hộp bánh của mình thành chuyện lớn luôn đó!",
+      "action": "Bắp ôm chặt hộp bánh, lùi dần ra xa hàng Tú; các bản sao đồng loạt nhìn hộp bánh nuốt nước miếng.",
+      "camera": "Trung cảnh Bắp ôm bánh lùi xa",
+      "bg": "Lề ngã tư",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Tiếng nuốt nước miếng đồng thanh",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Tú và các bản sao"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 137,
+      "end": 146,
+      "speaker": "Na",
+      "text": "Bắp yên tâm, giải quyết xong vụ hẹn hò là bánh vẫn còn nguyên cho cậu.",
+      "action": "Na vỗ vai Bắp; Bắp thở phào, nhưng vẫn ôm hộp bánh như ôm kho báu quốc gia.",
+      "camera": "Cận Bắp thở phào",
+      "bg": "Lề ngã tư",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Nhạc nhẹ nhõm hài",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 146,
+      "end": 155,
+      "speaker": "Tú",
+      "text": "Khoan, còn một Tú nữa đang chạy tới kìa. Cậu ấy đi đâu vậy?",
+      "action": "Ở xa, một Tú cuối cùng phóng xe tới, thắng gấp, nhìn quanh tìm mọi người với vẻ mặt hoang mang.",
+      "camera": "Máy lia theo Tú cuối cùng",
+      "bg": "Ngã tư bên kia",
+      "props": [
+        "Xe tay ga"
+      ],
+      "sfx": "Ga xe, phanh két",
+      "fx": "—",
+      "characters": [
+        "Tú bản sao cuối",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 155,
+      "end": 163,
+      "speaker": "Tú bản sao",
+      "text": "Ủa, ngã tư này mới đúng chứ? Mình đứng nhầm ngã tư nãy giờ!",
+      "action": "Tú bản sao gãi đầu cười trừ rồi tan biến; cả nhóm bật cười, đèn xanh bật lên, đường thông thoáng.",
+      "camera": "Toàn cảnh kết tập",
+      "bg": "Ngã tư",
+      "props": [
+        "Đèn giao thông xanh"
+      ],
+      "sfx": "Tiếng cười, nhạc kết",
+      "fx": "Bản sao tan, đèn xanh",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "Người hẹn Tú"
+      ]
+    }
+  ]
+}

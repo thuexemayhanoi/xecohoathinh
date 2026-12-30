@@ -1,0 +1,395 @@
+{
+  "episode": "XE36",
+  "title": "GPS mê ăn vặt",
+  "theme": "Ẩm thực dọc đường",
+  "place": "Phố cổ",
+  "rule": "Bản đồ tự chọn đường theo món nó ngửi thấy.",
+  "duration_sec": 162,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 269,
+    "estimated_speech_sec": 103.5,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "GPS háu ăn",
+    "Cô bán bánh rong"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Màn hình chỉ đường hiện một cái bụng đói là sao vậy trời?",
+      "action": "Màn hình GPS trên xe Tú hiện hình cái bụng kêu ọc ọc, mũi tên chỉ đường uốn éo như đang ngửi mùi.",
+      "camera": "Cận màn hình GPS",
+      "bg": "Phố cổ",
+      "props": [
+        "Màn hình GPS"
+      ],
+      "sfx": "Bụng kêu ọc ọc điện tử",
+      "fx": "Bụng đói trên màn hình",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "GPS háu ăn",
+      "text": "Rẽ trái sau ba mươi mét. Có hàng bánh thơm lắm, tin tôi đi!",
+      "action": "Giọng GPS ngọt ngào chỉ đường; Tú rẽ trái, trước mặt là hàng bánh đông khách.",
+      "camera": "Trung cảnh rẽ vào hàng bánh",
+      "bg": "Phố cổ",
+      "props": [
+        "Hàng bánh"
+      ],
+      "sfx": "Giọng GPS, tiếng phố cổ",
+      "fx": "Mũi tên chỉ vào hàng bánh",
+      "characters": [
+        "GPS háu ăn",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 22,
+      "speaker": "Na",
+      "text": "GPS này lạ lắm. Bản đồ của nó chọn đường theo món nó ngửi thấy.",
+      "action": "Na soi màn hình: bản đồ toàn hình bánh, phở, chè thay vì tên đường.",
+      "camera": "Cận bản đồ toàn món ăn",
+      "bg": "Phố cổ",
+      "props": [
+        "Màn hình GPS"
+      ],
+      "sfx": "Nhạc tò mò",
+      "fx": "Bản đồ hình món ăn",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 22,
+      "end": 32,
+      "speaker": "Bắp",
+      "text": "GPS mê ăn giống mình ghê! Đi theo nó là không bao giờ đói!",
+      "action": "Bắp reo lên, mắt sáng rỡ; GPS hiện mặt cười, chỉ tiếp về phía hàng bánh thứ hai.",
+      "camera": "Cận Bắp reo vui",
+      "bg": "Phố cổ",
+      "props": [
+        "Màn hình GPS"
+      ],
+      "sfx": "Tiếng reo, bụng kêu",
+      "fx": "Mặt cười trên GPS",
+      "characters": [
+        "Bắp",
+        "GPS háu ăn"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 32,
+      "end": 41,
+      "speaker": "Tú",
+      "text": "Nhưng mình cần ra khỏi phố cổ, không phải đi ăn vòng quanh phố!",
+      "action": "Đoàn xe đi ngang hàng bánh thứ ba, thứ tư mà vẫn quanh quẩn trong phố cổ, biển phố quen thuộc hiện lại.",
+      "camera": "Toàn cảnh vòng quanh phố",
+      "bg": "Phố cổ",
+      "props": [
+        "Biển phố cổ"
+      ],
+      "sfx": "Máy xe vòng vòng, nhạc lặp",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 41,
+      "end": 51,
+      "speaker": "Cô bán bánh rong",
+      "text": "Các cháu đi ngang hàng cô bốn lần rồi đó! Mua bánh ủng hộ cô đi!",
+      "action": "Cô bán bánh rong vẫy tay cười; Bắp đã mua một túi bánh to, ăn không kịp thở.",
+      "camera": "Trung cảnh hàng bánh rong",
+      "bg": "Phố cổ",
+      "props": [
+        "Túi bánh rong"
+      ],
+      "sfx": "Tiếng rao bánh, cười vui",
+      "fx": "—",
+      "characters": [
+        "Cô bán bánh rong",
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "speaker": "GPS háu ăn",
+      "text": "Tiếp tục thẳng. Phía trước có chè thơm, rồi rẽ phải ăn phở nhé!",
+      "action": "GPS chỉ đường toàn món ăn; Tú ôm đầu, Na nhìn bản đồ thấy đoàn đang đi vòng tròn.",
+      "camera": "Cận GPS chỉ món ăn",
+      "bg": "Phố cổ",
+      "props": [
+        "Màn hình GPS"
+      ],
+      "sfx": "Giọng GPS hào hứng",
+      "fx": "Đường đi vòng tròn trên bản đồ",
+      "characters": [
+        "GPS háu ăn",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 60,
+      "end": 70,
+      "speaker": "Na",
+      "text": "Cãi với nó không được. Nó bám theo mùi bánh, vậy mình treo bánh ở xe dẫn đoàn.",
+      "action": "Na treo túi bánh thơm phức lên xe Tú dẫn đầu; màn hình GPS lập tức khóa mũi tên vào túi bánh.",
+      "camera": "Cận túi bánh treo xe dẫn đoàn",
+      "bg": "Phố cổ",
+      "props": [
+        "Túi bánh"
+      ],
+      "sfx": "Túi bánh sột soạt, GPS ting ting",
+      "fx": "Mũi tên khóa vào túi bánh",
+      "characters": [
+        "Na",
+        "Tú",
+        "GPS háu ăn"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 70,
+      "end": 79,
+      "speaker": "Tú",
+      "text": "Rồi, giờ mình đi thẳng ra khỏi phố, GPS cứ bám theo bánh mà chỉ đường!",
+      "action": "Đoàn xe phóng thẳng; GPS chỉ đường ngoan ngoãn theo sau túi bánh, phố cổ lùi dần phía sau.",
+      "camera": "Máy bám theo đoàn xe",
+      "bg": "Đường ra khỏi phố cổ",
+      "props": [
+        "Túi bánh",
+        "GPS"
+      ],
+      "sfx": "Ga xe, gió vù vù",
+      "fx": "Vệt tốc độ",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 79,
+      "end": 89,
+      "speaker": "Bắp",
+      "text": "Na ơi, treo bánh vậy lỡ GPS ăn hết bánh của mình thì sao?",
+      "action": "Bắp lo lắng nhìn túi bánh đung đưa; GPS hiện mặt thèm thuồng, mũi tên rung rung.",
+      "camera": "Cận túi bánh và mặt GPS",
+      "bg": "Đường ra khỏi phố",
+      "props": [
+        "Túi bánh",
+        "màn hình GPS"
+      ],
+      "sfx": "Bụng GPS kêu ọc ọc",
+      "fx": "Mặt thèm trên GPS",
+      "characters": [
+        "Bắp",
+        "GPS háu ăn"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 89,
+      "end": 98,
+      "speaker": "GPS háu ăn",
+      "text": "Sắp tới nơi rồi. Mùi bánh thơm quá, tôi chỉ đường hết mình luôn!",
+      "action": "GPS chỉ đường chính xác từng ngã rẽ, đích đến hiện ra phía trước, cả đoàn reo lên.",
+      "camera": "Toàn cảnh đích đến",
+      "bg": "Điểm hẹn ngoài phố cổ",
+      "props": [
+        "Màn hình GPS"
+      ],
+      "sfx": "Giọng GPS phấn khởi, tiếng reo",
+      "fx": "—",
+      "characters": [
+        "GPS háu ăn",
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 98,
+      "end": 108,
+      "speaker": "Tú",
+      "text": "Tới nơi rồi! Cảm ơn GPS, cảm ơn túi bánh, cảm ơn Na cứu cả đoàn!",
+      "action": "Tú dựng xe, tháo túi bánh xuống; Bắp ôm túi bánh như ôm kho báu, Na cười lắc đầu.",
+      "camera": "Trung cảnh tới nơi",
+      "bg": "Điểm hẹn",
+      "props": [
+        "Túi bánh"
+      ],
+      "sfx": "Phanh nhẹ, tiếng cười",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 108,
+      "end": 117,
+      "speaker": "Na",
+      "text": "Chia bánh ăn mừng đi Bắp. GPS dẫn đường giỏi vậy cũng có công.",
+      "action": "Na mở túi bánh chia cho mọi người; mùi bánh thơm lừng, màn hình GPS hiện trái tim.",
+      "camera": "Cận chia bánh",
+      "bg": "Điểm hẹn",
+      "props": [
+        "Bánh chia phần"
+      ],
+      "sfx": "Túi bánh sột soạt",
+      "fx": "Trái tim trên GPS",
+      "characters": [
+        "Na",
+        "Bắp",
+        "Tú",
+        "GPS háu ăn"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 117,
+      "end": 127,
+      "speaker": "GPS háu ăn",
+      "text": "Đánh giá chuyến đi: một sao. Tài xế không mời tôi ăn miếng nào!",
+      "action": "Màn hình GPS hiện một ngôi sao to đùng kèm mặt giận dỗi; cả đoàn nhìn nhau rồi bật cười.",
+      "camera": "Cận màn hình một sao",
+      "bg": "Điểm hẹn",
+      "props": [
+        "Màn hình GPS"
+      ],
+      "sfx": "Tiếng chấm sao 'ting' buồn",
+      "fx": "Một sao lớn trên màn hình",
+      "characters": [
+        "GPS háu ăn",
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 127,
+      "end": 136,
+      "speaker": "Bắp",
+      "text": "GPS chỉ toàn hàng ngon, mình với GPS mà đi chung là thành đội ăn vặt vô địch!",
+      "action": "Bắp giơ tay đập tay với màn hình GPS; GPS hiện bàn tay điện tử đập lại, cả hai cười toe.",
+      "camera": "Cận đập tay với GPS",
+      "bg": "Phố cổ",
+      "props": [
+        "Màn hình GPS"
+      ],
+      "sfx": "Tiếng đập tay điện tử",
+      "fx": "Bàn tay trên màn hình",
+      "characters": [
+        "Bắp",
+        "GPS háu ăn"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 136,
+      "end": 145,
+      "speaker": "Na",
+      "text": "Đội ăn vặt thì vui, nhưng nhớ đội trưởng vẫn phải đưa cả đoàn tới nơi đúng giờ.",
+      "action": "Na chỉ đồng hồ; Tú gật đầu, GPS hiện mặt nghiêm túc, mũi tên chỉ thẳng về phía trước.",
+      "camera": "Cận đồng hồ và GPS",
+      "bg": "Phố cổ",
+      "props": [
+        "Đồng hồ",
+        "màn hình GPS"
+      ],
+      "sfx": "Tích tắc đồng hồ",
+      "fx": "Mặt nghiêm túc trên GPS",
+      "characters": [
+        "Na",
+        "Tú",
+        "GPS háu ăn"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 145,
+      "end": 154,
+      "speaker": "Bắp",
+      "text": "Thôi để mình mời GPS một miếng bánh nè, đừng giận nữa nha!",
+      "action": "Bắp đặt một miếng bánh trước màn hình GPS; GPS hiện mặt cười, đổi thành năm sao lấp lánh.",
+      "camera": "Cận miếng bánh trước GPS",
+      "bg": "Điểm hẹn",
+      "props": [
+        "Miếng bánh",
+        "màn hình GPS"
+      ],
+      "sfx": "Nhạc vui, ting ting năm sao",
+      "fx": "Năm sao lấp lánh",
+      "characters": [
+        "Bắp",
+        "GPS háu ăn"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 154,
+      "end": 162,
+      "speaker": "Tú",
+      "text": "GPS mê ăn vặt, gặp Bắp mê ăn, đúng là trời sinh một cặp!",
+      "action": "Tú đội mũ, xe trên mũ kêu bip; GPS hiện mặt cười, cả đoàn cười lăn bánh đi tiếp.",
+      "camera": "Toàn cảnh kết tập",
+      "bg": "Điểm hẹn",
+      "props": [
+        "Mũ xe",
+        "GPS"
+      ],
+      "sfx": "Còi bip, nhạc kết",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "GPS háu ăn"
+      ]
+    }
+  ]
+}

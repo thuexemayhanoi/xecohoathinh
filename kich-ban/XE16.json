@@ -1,0 +1,399 @@
+{
+  "episode": "XE16",
+  "title": "Săn mây bị mây săn",
+  "theme": "Săn mây và nắng",
+  "place": "Đỉnh núi",
+  "rule": "Mây cũng đi săn ảnh phượt thủ lúc bình minh.",
+  "duration_sec": 162,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 260,
+    "estimated_speech_sec": 100.0,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Mây nhiếp ảnh",
+    "Mây trợ lý"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Đám mây kia đang giơ máy ảnh đuổi theo mình!",
+      "action": "Trên đỉnh núi lúc bình minh, một đám mây trắng cầm máy ảnh bay đuổi theo Tú, đèn flash chớp liên tục.",
+      "camera": "Máy bám theo Tú và mây",
+      "bg": "Đỉnh núi bình minh",
+      "props": [
+        "Máy ảnh của mây"
+      ],
+      "sfx": "Flash tách tách, gió núi",
+      "fx": "Tia flash chớp",
+      "characters": [
+        "Tú",
+        "Mây nhiếp ảnh"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 11,
+      "speaker": "Mây nhiếp ảnh",
+      "text": "Đứng yên nào phượt thủ! Bình minh đẹp thế này không chụp là phí!",
+      "action": "Mây nhiếp ảnh lượn vòng quanh Tú, chụp lia lịa từ mọi góc, Tú che mặt né flash.",
+      "camera": "Trung cảnh vòng quanh",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Máy ảnh mây"
+      ],
+      "sfx": "Flash liên tục",
+      "fx": "Vệt bay của mây",
+      "characters": [
+        "Mây nhiếp ảnh",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 11,
+      "end": 19,
+      "speaker": "Tú",
+      "text": "Mình lên săn mây, ai ngờ bị mây săn ngược lại thế này!",
+      "action": "Tú dựng xe, giơ máy ảnh của mình lên chụp lại; hai bên chĩa máy vào nhau như đấu súng.",
+      "camera": "Cận hai máy ảnh đối đầu",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Máy ảnh của Tú"
+      ],
+      "sfx": "Tiếng lên cò máy ảnh",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Mây nhiếp ảnh"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 19,
+      "end": 28,
+      "speaker": "Na",
+      "text": "Luật ở đây ngược đời lắm: mây cũng đi săn ảnh phượt thủ lúc bình minh.",
+      "action": "Na bước tới, chỉ quanh đỉnh núi: mây nào cũng cầm máy ảnh, rình chụp các đoàn phượt.",
+      "camera": "Pan quanh đỉnh núi",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Máy ảnh của đàn mây"
+      ],
+      "sfx": "Flash lác đác xa",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 28,
+      "end": 37,
+      "speaker": "Mây trợ lý",
+      "text": "Anh ơi, phượt thủ áo vàng kia kìa! Chụp nhanh kẻo nắng lên!",
+      "action": "Một mây nhỏ trợ lý cầm bảng hắt sáng bay tới, chỉ thẳng vào Tú, gọi cả đàn.",
+      "camera": "Cận mây trợ lý",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Bảng hắt sáng"
+      ],
+      "sfx": "Giọng mây nhỏ lanh lảnh",
+      "fx": "—",
+      "characters": [
+        "Mây trợ lý",
+        "Mây nhiếp ảnh"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 37,
+      "end": 46,
+      "speaker": "Tú",
+      "text": "Khoan khoan, sao mây kéo tới đông thế này? Che hết mặt trời rồi!",
+      "action": "Cả đàn mây chen nhau chụp Tú, lớp lớp mây phủ kín đỉnh núi, mặt trời biến mất, trời tối sầm.",
+      "camera": "Toàn cảnh đàn mây kéo tới",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Máy ảnh đàn mây"
+      ],
+      "sfx": "Flash nổ như pháo",
+      "fx": "Mây phủ kín mặt trời",
+      "characters": [
+        "Tú",
+        "Na",
+        "đàn mây"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 46,
+      "end": 55,
+      "speaker": "Bắp",
+      "text": "Tối thế này sao ăn sáng ngắm bình minh được nữa? Bánh của mình đâu rồi?",
+      "action": "Bắp mò mẫm trong tối tìm hộp bánh, va nhẹ vào xe, bánh rơi lăn lông lốc.",
+      "camera": "Trung cảnh Bắp mò bánh",
+      "bg": "Đỉnh núi tối",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Va chạm nhẹ, bánh lăn",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 55,
+      "end": 64,
+      "speaker": "Na",
+      "text": "Mây chen nhau vì ai cũng muốn chụp riêng. Cho họ chụp chung một tấm là xong.",
+      "action": "Na leo lên tảng đá, vẫy tay gọi cả đàn mây, ra hiệu xếp hàng.",
+      "camera": "Trung cảnh Na trên đá",
+      "bg": "Đỉnh núi",
+      "props": [],
+      "sfx": "Giọng Na vang, mây xì xào",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "đàn mây"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 64,
+      "end": 73,
+      "speaker": "Tú",
+      "text": "Nghe Na nè! Chụp tập thể một tấm thật đẹp, rồi ai về nhà nấy ngắm nắng!",
+      "action": "Tú đứng giữa, giơ tay làm mẫu; đàn mây xôn xao bàn tán, mây nhiếp ảnh gật gù.",
+      "camera": "Toàn cảnh Tú giữa đàn mây",
+      "bg": "Đỉnh núi",
+      "props": [],
+      "sfx": "Mây xì xào, nhạc nảy ý",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Mây nhiếp ảnh",
+        "đàn mây"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 73,
+      "end": 82,
+      "speaker": "Mây nhiếp ảnh",
+      "text": "Chụp tập thể cũng được, nhưng phải xếp cho đẹp, không chen lấn!",
+      "action": "Mây nhiếp ảnh cầm loa mây chỉ huy, mây trợ lý bay qua bay lại sắp xếp vị trí.",
+      "camera": "Trung cảnh chỉ huy",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Loa mây"
+      ],
+      "sfx": "Giọng loa vang",
+      "fx": "—",
+      "characters": [
+        "Mây nhiếp ảnh",
+        "Mây trợ lý"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 82,
+      "end": 91,
+      "speaker": "Na",
+      "text": "Xếp hai hàng hai bên, chừa lối giữa cho nắng lọt qua nhé!",
+      "action": "Đàn mây xếp thành hai hàng ngay ngắn hai bên đỉnh núi, khe giữa mở ra, tia nắng đầu tiên lọt xuống.",
+      "camera": "Toàn cảnh hai hàng mây",
+      "bg": "Đỉnh núi",
+      "props": [],
+      "sfx": "Mây di chuyển phành phạch",
+      "fx": "Tia nắng xuyên qua khe mây",
+      "characters": [
+        "Na",
+        "đàn mây",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 91,
+      "end": 100,
+      "speaker": "Bắp",
+      "text": "Nắng về rồi! Thấy bánh rồi! Bình minh ngon quá trời!",
+      "action": "Nắng chiếu đúng hộp bánh của Bắp; Bắp ôm bánh cười tít, Tú và Na ngắm mặt trời mọc.",
+      "camera": "Cận Bắp và hộp bánh",
+      "bg": "Đỉnh núi nắng sớm",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Nhạc ấm áp",
+      "fx": "Ánh nắng vàng phủ đỉnh núi",
+      "characters": [
+        "Bắp",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 100,
+      "end": 109,
+      "speaker": "Tú",
+      "text": "Rồi, cả nhà cười lên! Ba, hai, một... chụp!",
+      "action": "Tú, Na, Bắp tạo dáng giữa hai hàng mây; mây nhiếp ảnh bấm máy, flash sáng rực cả đỉnh núi.",
+      "camera": "Toàn cảnh chụp tập thể",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Máy ảnh mây"
+      ],
+      "sfx": "Flash lớn, tiếng reo",
+      "fx": "Flash sáng trắng",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "đàn mây"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 109,
+      "end": 118,
+      "speaker": "Mây trợ lý",
+      "text": "Ảnh rửa xong rồi đây! Mời phượt thủ xem thành phẩm!",
+      "action": "Mây trợ lý mang tấm ảnh in ra từ trong mây, trao cho Tú bằng hai tay bé xíu.",
+      "camera": "Cận tấm ảnh trao tay",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Ảnh tập thể"
+      ],
+      "sfx": "Giấy ảnh sột soạt",
+      "fx": "—",
+      "characters": [
+        "Mây trợ lý",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 118,
+      "end": 127,
+      "speaker": "Tú",
+      "text": "Ủa? Sao trong ảnh chỉ thấy mười cái mũ vậy nè?",
+      "action": "Tấm ảnh chụp từ trên xuống: chỉ thấy đỉnh mười chiếc mũ và xe trên mũ Tú, không thấy mặt ai.",
+      "camera": "Cận tấm ảnh",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Ảnh tập thể"
+      ],
+      "sfx": "Nhạc ngơ ngác",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 127,
+      "end": 136,
+      "speaker": "Bắp",
+      "text": "Mây chụp ảnh đẹp vậy, chụp mình với hộp bánh một tấm riêng được không?",
+      "action": "Bắp ôm hộp bánh tạo dáng; mây trợ lý bay tới chụp riêng, flash chớp một cái thật kêu.",
+      "camera": "Cận Bắp tạo dáng với bánh",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Hộp bánh",
+        "máy ảnh mây"
+      ],
+      "sfx": "Flash tách",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Mây trợ lý"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 136,
+      "end": 145,
+      "speaker": "Tú",
+      "text": "Chụp riêng thì được, nhưng đừng gọi cả đàn mây tới nữa nhé, nắng mới ló ra thôi!",
+      "action": "Tú chỉ mặt trời vừa nhú; đàn mây ở xa vẫy tay, không ai bay tới chen nữa.",
+      "camera": "Toàn cảnh mặt trời nhú",
+      "bg": "Đỉnh núi",
+      "props": [],
+      "sfx": "Nhạc nhẹ nhõm",
+      "fx": "Mặt trời nhú khỏi mây",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 145,
+      "end": 154,
+      "speaker": "Na",
+      "text": "Mây chụp từ trên xuống mà. Thôi, mũ đẹp cũng là kỷ niệm đẹp.",
+      "action": "Na cười, đội lại mũ cho Tú; xe trên mũ kêu bip, đàn mây vẫy tay bay đi theo nắng.",
+      "camera": "Trung cảnh kết tập",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Mũ xe"
+      ],
+      "sfx": "Còi bip, gió nhẹ",
+      "fx": "Mây tan dần trong nắng",
+      "characters": [
+        "Na",
+        "Tú",
+        "Bắp",
+        "đàn mây"
+      ]
+    },
+    {
+      "scene": 19,
+      "start": 154,
+      "end": 162,
+      "speaker": "Mây nhiếp ảnh",
+      "text": "Mai lại lên nhé! Nhớ đội mũ đẹp, tụi này chỉ chụp mũ thôi!",
+      "action": "Mây nhiếp ảnh bay xa vẫn ngoái lại chụp thêm một tấm; Tú vẫy tay chào, cả nhóm cười.",
+      "camera": "Toàn cảnh mây bay xa",
+      "bg": "Đỉnh núi",
+      "props": [
+        "Máy ảnh mây"
+      ],
+      "sfx": "Flash xa, nhạc kết",
+      "fx": "—",
+      "characters": [
+        "Mây nhiếp ảnh",
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    }
+  ]
+}

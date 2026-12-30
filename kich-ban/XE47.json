@@ -1,0 +1,390 @@
+{
+  "episode": "XE47",
+  "title": "Hộ chiếu cho bánh trước",
+  "theme": "Du lịch kỳ ảo",
+  "place": "Cửa khẩu tí hon",
+  "rule": "Mỗi bánh phải có ảnh chân dung trùng từng rãnh lốp.",
+  "duration_sec": 160,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 266,
+    "estimated_speech_sec": 102.3,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Cán bộ cửa khẩu"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Bánh trước qua biên giới rồi, bánh sau bị giữ lại là sao?!",
+      "action": "Tại cửa khẩu tí hon, bánh trước xe Tú đã lăn qua vạch biên giới, bánh sau bị thanh chắn giữ lại, xe chổng chênh.",
+      "camera": "Cận bánh trước qua vạch, bánh sau bị giữ",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Thanh chắn cửa khẩu"
+      ],
+      "sfx": "Phanh két, còi xe",
+      "fx": "Vạch biên giới phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 11,
+      "speaker": "Cán bộ cửa khẩu",
+      "text": "Mỗi bánh phải có hộ chiếu riêng. Ảnh chân dung phải trùng từng rãnh lốp.",
+      "action": "Cán bộ cửa khẩu bé xíu đứng trên bục, giơ cuốn hộ chiếu bánh xe, nghiêm túc đẩy kính.",
+      "camera": "Cận cán bộ và hộ chiếu",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Hộ chiếu bánh xe",
+        "bục kiểm tra"
+      ],
+      "sfx": "Đóng dấu thử cộp",
+      "fx": "—",
+      "characters": [
+        "Cán bộ cửa khẩu",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 11,
+      "end": 20,
+      "speaker": "Tú",
+      "text": "Hộ chiếu cho bánh xe luôn hả chú? Bánh trước qua rồi, cho bánh sau qua nốt đi mà!",
+      "action": "Tú chỉ bánh trước đang chờ bên kia vạch; bánh sau rung rung muốn lăn theo.",
+      "camera": "Trung cảnh hai bánh hai bên vạch",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Vạch biên giới"
+      ],
+      "sfx": "Bánh rung cót két",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Cán bộ cửa khẩu"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 20,
+      "end": 30,
+      "speaker": "Na",
+      "text": "Luật ở đây rõ ràng lắm: bánh nào cũng phải có ảnh trùng vân lốp mới được qua.",
+      "action": "Na mở hộ chiếu bánh trước: ảnh chụp rãnh lốp rõ từng đường, dấu đóng ngay ngắn.",
+      "camera": "Cận hộ chiếu bánh trước",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Hộ chiếu",
+        "ảnh rãnh lốp"
+      ],
+      "sfx": "Giấy hộ chiếu sột soạt",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 30,
+      "end": 39,
+      "speaker": "Cán bộ cửa khẩu",
+      "text": "Bánh sau đâu? Đưa ảnh chân dung bánh sau ra kiểm tra.",
+      "action": "Cán bộ giơ kính lúp soi bánh sau; Tú lục túi tìm ảnh, lôi ra tấm ảnh lốp cũ bóng loáng.",
+      "camera": "Cận kính lúp soi lốp",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Kính lúp",
+        "ảnh lốp cũ"
+      ],
+      "sfx": "Kính lúp kêu lách cách",
+      "fx": "—",
+      "characters": [
+        "Cán bộ cửa khẩu",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 39,
+      "end": 49,
+      "speaker": "Tú",
+      "text": "Ảnh đây ạ! Bánh sau nhà cháu, đẹp trai nhất bãi xe luôn!",
+      "action": "Tú chìa ảnh; cán bộ nhìn ảnh rồi nhìn bánh sau thật, lắc đầu chậm rãi.",
+      "camera": "Cận ảnh và bánh sau",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Ảnh lốp cũ"
+      ],
+      "sfx": "Nhạc hồi hộp nhẹ",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Cán bộ cửa khẩu"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 49,
+      "end": 58,
+      "speaker": "Cán bộ cửa khẩu",
+      "text": "Không trùng. Bánh sau vừa thay lốp mới, vân lốp khác hẳn trong ảnh.",
+      "action": "Cán bộ chỉ rãnh lốp mới sâu hoắm; bánh sau cúi xuống như xấu hổ, Tú ôm đầu.",
+      "camera": "Cận rãnh lốp mới",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Lốp mới"
+      ],
+      "sfx": "Tiếng thở dài của Tú",
+      "fx": "—",
+      "characters": [
+        "Cán bộ cửa khẩu",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 58,
+      "end": 68,
+      "speaker": "Bắp",
+      "text": "Thay lốp mới mà quên chụp ảnh mới, giờ kẹt ở biên giới luôn rồi!",
+      "action": "Bắp ôm hộp bánh ngồi bên vạch biên giới, chia bánh cho bánh trước bên kia vạch qua khe chắn.",
+      "camera": "Trung cảnh Bắp chia bánh qua vạch",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Hộp bánh",
+        "thanh chắn"
+      ],
+      "sfx": "Túi bánh sột soạt",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 68,
+      "end": 77,
+      "speaker": "Na",
+      "text": "Không sao. Ảnh không trùng thì chụp lại ảnh mới ngay tại đây.",
+      "action": "Na nhìn quanh cửa khẩu, thấy khay mực đóng dấu lớn ở bàn kiểm tra, mắt sáng lên.",
+      "camera": "Máy lia theo ánh mắt Na tới khay mực",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Khay mực đóng dấu"
+      ],
+      "sfx": "Nhạc nảy ý tưởng ting",
+      "fx": "Khay mực phát sáng gợi ý",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 77,
+      "end": 87,
+      "speaker": "Tú",
+      "text": "Lăn bánh qua mực để in vân lốp hả Na? Ý hay đó, làm luôn!",
+      "action": "Tú dắt xe lăn bánh sau qua khay mực, rồi lăn lên tờ giấy trắng, vân lốp in rõ từng rãnh.",
+      "camera": "Trung cảnh lăn bánh qua mực",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Khay mực",
+        "giấy trắng"
+      ],
+      "sfx": "Bánh lăn qua mực lép nhép",
+      "fx": "Vân lốp in đen rõ nét",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 87,
+      "end": 96,
+      "speaker": "Na",
+      "text": "Đây, ảnh chân dung mới của bánh sau, trùng từng rãnh một.",
+      "action": "Na cắt tờ in vân lốp dán vào hộ chiếu bánh sau, trao cho cán bộ kiểm tra.",
+      "camera": "Cận hộ chiếu mới dán ảnh",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Hộ chiếu bánh sau"
+      ],
+      "sfx": "Kéo cắt giấy, dán giấy",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Cán bộ cửa khẩu"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 96,
+      "end": 106,
+      "speaker": "Cán bộ cửa khẩu",
+      "text": "Trùng khớp hoàn toàn. Bánh sau được phép qua biên giới.",
+      "action": "Cán bộ đóng dấu cộp vào hộ chiếu, thanh chắn nâng lên, bánh sau lăn qua vạch đoàn tụ với bánh trước.",
+      "camera": "Toàn cảnh bánh sau qua vạch",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Con dấu",
+        "thanh chắn"
+      ],
+      "sfx": "Đóng dấu cộp, thanh chắn nâng",
+      "fx": "Dấu đỏ rõ nét",
+      "characters": [
+        "Cán bộ cửa khẩu",
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 106,
+      "end": 115,
+      "speaker": "Tú",
+      "text": "Qua rồi! Cả hai bánh đều có hộ chiếu, xe mình chính thức xuất ngoại!",
+      "action": "Tú nhảy lên xe, rồ ga nhẹ; hai bánh lăn đều qua cửa khẩu, cờ nhỏ hai bên vẫy chào.",
+      "camera": "Máy bám theo xe qua cửa khẩu",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Xe tay ga",
+        "cờ nhỏ"
+      ],
+      "sfx": "Ga xe, tiếng reo",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 115,
+      "end": 125,
+      "speaker": "Cán bộ cửa khẩu",
+      "text": "Khoan đã. Hai cháu trên mũ kia, giấy tờ đâu?",
+      "action": "Cán bộ chỉ lên mũ Tú: xe vàng trên mũ và chiếc mũ lưỡi trai đang nhìn nhau, im thin thít.",
+      "camera": "Cận mũ và xe trên mũ",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Mũ lưỡi trai",
+        "xe trên mũ"
+      ],
+      "sfx": "Nhạc khựng lại, im lặng hài",
+      "fx": "—",
+      "characters": [
+        "Cán bộ cửa khẩu",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 125,
+      "end": 134,
+      "speaker": "Bắp",
+      "text": "Bánh xe còn có hộ chiếu, vậy hộp bánh của mình qua biên giới có cần giấy tờ không?",
+      "action": "Bắp giơ hộp bánh lên hỏi; cán bộ cửa khẩu nhìn hộp bánh, đẩy kính suy nghĩ rất nghiêm túc.",
+      "camera": "Cận hộp bánh và cán bộ",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Nhạc suy nghĩ hài",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Cán bộ cửa khẩu"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 134,
+      "end": 143,
+      "speaker": "Cán bộ cửa khẩu",
+      "text": "Bánh thì không cần hộ chiếu. Nhưng thơm thế này, cho tôi kiểm tra một miếng.",
+      "action": "Cán bộ nhận miếng bánh Bắp mời, cắn một miếng, gật gù đóng dấu 'đã kiểm tra' lên hộp bánh.",
+      "camera": "Cận đóng dấu hộp bánh",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Hộp bánh",
+        "con dấu"
+      ],
+      "sfx": "Đóng dấu cộp, nhai bánh",
+      "fx": "Dấu đã kiểm tra trên hộp",
+      "characters": [
+        "Cán bộ cửa khẩu",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 143,
+      "end": 152,
+      "speaker": "Tú",
+      "text": "Dạ... hai cháu này đi theo cháu từ nhỏ, chưa ai hỏi giấy tờ bao giờ ạ.",
+      "action": "Tú gãi đầu cười trừ; xe trên mũ kêu bip một tiếng nhỏ như xin xỏ, Na che miệng cười.",
+      "camera": "Cận Tú cười trừ",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Mũ xe"
+      ],
+      "sfx": "Còi bip nhỏ xin xỏ",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "Cán bộ cửa khẩu"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 152,
+      "end": 160,
+      "speaker": "Na",
+      "text": "Thôi, về nhà làm hộ chiếu cho cả mũ lẫn xe, lần sau qua cửa khẩu cho đủ bộ.",
+      "action": "Đoàn xe lăn bánh đi trong nắng; cán bộ vẫy tay, xe trên mũ kêu bip chào lại rộn ràng.",
+      "camera": "Toàn cảnh kết tập",
+      "bg": "Cửa khẩu tí hon",
+      "props": [
+        "Mũ xe"
+      ],
+      "sfx": "Còi bip, nhạc kết",
+      "fx": "Nắng vàng cửa khẩu",
+      "characters": [
+        "Na",
+        "Tú",
+        "Bắp",
+        "Cán bộ cửa khẩu"
+      ]
+    }
+  ]
+}

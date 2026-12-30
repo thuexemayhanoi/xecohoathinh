@@ -1,0 +1,383 @@
+{
+  "episode": "XE31",
+  "title": "Vá lốp trên Mặt Trăng",
+  "theme": "Phượt vũ trụ",
+  "place": "Trạm mặt trăng",
+  "rule": "Ở đây lỗ thủng có thể bóc ra như miếng dán.",
+  "duration_sec": 161,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 275,
+    "estimated_speech_sec": 105.8,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Chủ trạm trăng"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ! Lỗ thủng bay khỏi lốp, dính lên mũ mình rồi!",
+      "action": "Trên trạm mặt trăng, Tú vừa cúi vá lốp thì lỗ thủng đen tròn bóc khỏi lốp, bay lên dính chặt vào mũ.",
+      "camera": "Cận lỗ thủng bay lên mũ",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Mũ lưỡi trai",
+        "lốp xe"
+      ],
+      "sfx": "Tiếng bóc 'póc', nhạc lạ",
+      "fx": "Lỗ thủng như miếng dán đen",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 11,
+      "speaker": "Chủ trạm trăng",
+      "text": "Ở trên này lỗ thủng bóc ra như miếng dán vậy đó cháu. Cẩn thận, đừng để nó dính lung tung.",
+      "action": "Chủ trạm trăng chống gậy chỉ lỗ thủng trên mũ Tú; Tú nghiêng đầu, lỗ thủng trượt xuống vành mũ.",
+      "camera": "Trung cảnh trạm trăng",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Gậy của chủ trạm"
+      ],
+      "sfx": "Giọng vang nhẹ trong mũ bảo hiểm",
+      "fx": "Lỗ thủng trượt trên vành mũ",
+      "characters": [
+        "Chủ trạm trăng",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 11,
+      "end": 20,
+      "speaker": "Tú",
+      "text": "Dính lung tung là sao ạ? Nó chỉ là cái lỗ thôi mà... ủa, nó dính vào áo mình rồi!",
+      "action": "Tú phủi mũ, lỗ thủng nhảy sang áo khoác vàng, để lại một vòng tròn đen trên ngực áo.",
+      "camera": "Cận lỗ thủng nhảy sang áo",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Áo khoác vàng"
+      ],
+      "sfx": "Tiếng póc póc",
+      "fx": "Lỗ đen trên áo",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 20,
+      "end": 30,
+      "speaker": "Na",
+      "text": "Đừng phủi nữa! Càng chuyền tay, nó càng dính sang chỗ khác.",
+      "action": "Na giơ tay ngăn; Tú đã kịp hất lỗ thủng sang túi quần, túi bỗng thủng một lỗ tròn, đồ rơi lả tả.",
+      "camera": "Trung cảnh đồ rơi từ túi",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Túi quần túi hộp"
+      ],
+      "sfx": "Đồ rơi leng keng không trọng lực",
+      "fx": "Đồ vật trôi lơ lửng",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 30,
+      "end": 39,
+      "speaker": "Bắp",
+      "text": "Khoan khoan, đừng để nó dính vào hộp bánh của mình!",
+      "action": "Bắp ôm hộp bánh né sang bên; lỗ thủng bay chậm rãi trong không trọng lực, hướng thẳng tới hộp bánh.",
+      "camera": "Máy bám theo lỗ thủng bay",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Nhạc căng chậm",
+      "fx": "Lỗ thủng trôi lơ lửng",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 39,
+      "end": 49,
+      "speaker": "Tú",
+      "text": "Bắp né ra! Mình bắt nó lại đây... thôi xong, bánh rơi hết rồi!",
+      "action": "Tú nhảy lên chụp lỗ thủng, va vào hộp bánh; bánh bay tung tóe trôi khắp trạm như thiên thạch nhỏ.",
+      "camera": "Toàn cảnh bánh trôi",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Hộp bánh",
+        "bánh trôi"
+      ],
+      "sfx": "Va chạm nhẹ, nhạc rối vui",
+      "fx": "Bánh trôi như thiên thạch",
+      "characters": [
+        "Tú",
+        "Bắp",
+        "Na"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 49,
+      "end": 58,
+      "speaker": "Chủ trạm trăng",
+      "text": "Đã bảo mà. Lỗ thủng trên trăng không vá bằng keo được đâu.",
+      "action": "Chủ trạm lắc đầu, vớt một cái bánh trôi ngang mặt, cắn một miếng ngon lành.",
+      "camera": "Cận chủ trạm ăn bánh trôi",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Bánh trôi"
+      ],
+      "sfx": "Tiếng cắn bánh giòn",
+      "fx": "—",
+      "characters": [
+        "Chủ trạm trăng"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 58,
+      "end": 68,
+      "speaker": "Na",
+      "text": "Không vá được thì dùng nó vào việc khác. Một cái lỗ đen tròn... giống cửa sổ ngắm sao không?",
+      "action": "Na nhìn lỗ thủng đang dính trên tường trạm, qua lỗ thấy sao trời lấp lánh phía ngoài.",
+      "camera": "Cận lỗ thủng trên tường, sao qua lỗ",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Tường trạm"
+      ],
+      "sfx": "Nhạc nảy ý tưởng",
+      "fx": "Sao lấp lánh qua lỗ tròn",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 68,
+      "end": 78,
+      "speaker": "Tú",
+      "text": "Đúng rồi! Dán nó lên tường làm cửa sổ, vừa hết thủng lốp vừa có chỗ ngắm sao!",
+      "action": "Tú và Na cùng ấn lỗ thủng phẳng lên tường trạm; lỗ tròn thành cửa sổ, sao trời hiện rõ, Trái Đất xanh xa xa.",
+      "camera": "Trung cảnh dán cửa sổ",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Cửa sổ lỗ thủng"
+      ],
+      "sfx": "Tiếng dán 'póc' chắc chắn",
+      "fx": "Cửa sổ tròn ngắm sao",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 78,
+      "end": 87,
+      "speaker": "Bắp",
+      "text": "Ngắm sao mà có bánh ăn thì tuyệt vời ông mặt trăng luôn!",
+      "action": "Bắp vớt bánh trôi gom lại, ngồi cạnh cửa sổ mới, vừa ăn vừa ngắm Trái Đất.",
+      "camera": "Cận Bắp ăn bánh ngắm sao",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Nhạc ấm áp",
+      "fx": "Trái Đất xanh qua cửa sổ",
+      "characters": [
+        "Bắp",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 87,
+      "end": 97,
+      "speaker": "Chủ trạm trăng",
+      "text": "Cửa sổ đẹp đấy. Nhưng phòng có cửa sổ thì giá khác nhé các cháu.",
+      "action": "Chủ trạm trăng rút hóa đơn, ghi thêm dòng 'phòng cửa sổ ngắm sao', đưa cho Tú với nụ cười hiền.",
+      "camera": "Cận hóa đơn",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Hóa đơn trạm trăng"
+      ],
+      "sfx": "Bút ghi sột soạt",
+      "fx": "—",
+      "characters": [
+        "Chủ trạm trăng",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 97,
+      "end": 106,
+      "speaker": "Tú",
+      "text": "Ủa, mình tự làm cửa sổ mà cũng bị tính tiền phòng ạ?",
+      "action": "Tú cầm hóa đơn ngơ ngác; Na che miệng cười, xe trên mũ kêu bip một cái như đồng cảm.",
+      "camera": "Cận mặt Tú ngơ ngác",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Hóa đơn",
+        "mũ xe"
+      ],
+      "sfx": "Còi bip nhỏ",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na",
+        "Chủ trạm trăng"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 106,
+      "end": 116,
+      "speaker": "Na",
+      "text": "Thôi trả đi. Lốp hết thủng, lại có cửa sổ ngắm sao, tính ra còn lời.",
+      "action": "Na trả tiền; chủ trạm đóng dấu hóa đơn, treo biển 'phòng cửa sổ' cạnh lỗ tròn trên tường.",
+      "camera": "Trung cảnh trả tiền",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Biển phòng cửa sổ"
+      ],
+      "sfx": "Đóng dấu cộp",
+      "fx": "—",
+      "characters": [
+        "Na",
+        "Chủ trạm trăng",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 116,
+      "end": 125,
+      "speaker": "Bắp",
+      "text": "Lời nhất là bánh không rơi xuống đất, vớt lại ăn tiếp được nè!",
+      "action": "Bắp tung một cái bánh lên, bánh trôi vòng qua cửa sổ rồi quay lại tay Bắp.",
+      "camera": "Cận bánh trôi vòng",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Bánh"
+      ],
+      "sfx": "Nhạc vui nhộn",
+      "fx": "Bánh trôi không trọng lực",
+      "characters": [
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 125,
+      "end": 134,
+      "speaker": "Bắp",
+      "text": "Bánh trôi trên mặt trăng ngon hơn bánh dưới đất, vì nó bay tới miệng mình luôn!",
+      "action": "Bắp há miệng, một cái bánh trôi chậm rãi bay vào đúng miệng; Bắp nhai ngon lành, mắt lim dim.",
+      "camera": "Cận Bắp ăn bánh trôi",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Bánh trôi"
+      ],
+      "sfx": "Tiếng nhai giòn vui",
+      "fx": "Bánh trôi vào miệng",
+      "characters": [
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 134,
+      "end": 143,
+      "speaker": "Tú",
+      "text": "Ăn kiểu này khỏi cần tay luôn. Lên mặt trăng vá lốp mà lời cả bữa ăn!",
+      "action": "Tú cũng há miệng đón bánh trôi; Na cười, vớt bánh gom vào hộp cho cả đoàn.",
+      "camera": "Trung cảnh đón bánh trôi",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Tiếng cười trong mũ bảo hiểm",
+      "fx": "Bánh trôi lơ lửng",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 143,
+      "end": 153,
+      "speaker": "Tú",
+      "text": "Vá lốp trên mặt trăng xong! Lỗ thủng thành cửa sổ, xe chạy tiếp thôi!",
+      "action": "Tú đội mũ, lốp xe nguyên vẹn, đoàn xe lăn bánh trên mặt trăng, để lại vệt bánh trên bụi trăng.",
+      "camera": "Toàn cảnh đoàn xe trên trăng",
+      "bg": "Bề mặt mặt trăng",
+      "props": [
+        "Xe tay ga",
+        "mũ xe"
+      ],
+      "sfx": "Máy xe trầm, bụi trăng bay nhẹ",
+      "fx": "Vệt bánh trên bụi trăng",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 153,
+      "end": 161,
+      "speaker": "Chủ trạm trăng",
+      "text": "Đi vui nhé! Lần sau thủng lốp cứ ghé, trạm còn nhiều tường trống lắm!",
+      "action": "Chủ trạm vẫy tay tiễn; qua cửa sổ lỗ tròn, sao trời lấp lánh, đoàn xe nhỏ dần phía xa.",
+      "camera": "Toàn cảnh kết tập",
+      "bg": "Trạm mặt trăng",
+      "props": [
+        "Cửa sổ ngắm sao"
+      ],
+      "sfx": "Nhạc kết, gió trăng lặng",
+      "fx": "Sao lấp lánh",
+      "characters": [
+        "Chủ trạm trăng",
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    }
+  ]
+}

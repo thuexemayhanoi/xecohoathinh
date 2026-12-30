@@ -1,0 +1,438 @@
+{
+  "episode": "XE01",
+  "title": "Mũ rơi, xe chạy mất!",
+  "theme": "Mũ xe phép thuật",
+  "place": "Sân tiệm",
+  "rule": "Xe trên mũ tự đi tìm đầu có kiểu tóc giống chủ.",
+  "duration_sec": 168,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 272,
+    "estimated_speech_sec": 104.6,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Khách tóc dựng",
+    "Thợ cắt tóc"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Xe của mình đâu rồi?!",
+      "action": "Tú vừa nhấc mũ chào, xe vàng trên mũ đề máy phóng thẳng ra cổng sân tiệm, để lại vệt khói hình dấu hỏi.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo xe",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Mũ lưỡi trai",
+        "xe trên mũ"
+      ],
+      "sfx": "Đề máy, còi bip bip",
+      "fx": "Vệt khói dấu hỏi",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 10,
+      "speaker": "Thợ cắt tóc",
+      "text": "Tú! Chưa cắt xong mà xe đã bỏ đi là sao?",
+      "action": "Thợ cầm kéo đứng sững; nửa đầu Tú đã cắt gọn, nửa còn lại xù như tổ chim.",
+      "camera": "Trung cảnh hai người",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Kéo",
+        "khăn choàng"
+      ],
+      "sfx": "Kéo kêu tách tách",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Thợ cắt tóc"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 10,
+      "end": 18,
+      "speaker": "Tú",
+      "text": "Cháu chỉ nhấc mũ chào chú thôi! Nó tự chạy mất tiêu rồi!",
+      "action": "Tú đội lại mũ trống trơn, chỉ tay theo vệt bánh xe nhỏ xíu trên sân.",
+      "camera": "Cận mũ trống, kéo ra toàn cảnh sân",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Mũ không xe",
+        "vệt bánh"
+      ],
+      "sfx": "Bước chân chạy",
+      "fx": "Vệt bánh phát sáng mờ",
+      "characters": [
+        "Tú",
+        "Thợ cắt tóc"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 18,
+      "end": 26,
+      "speaker": "Na",
+      "text": "Khoan. Xe trên mũ của cậu chưa bao giờ chạy lung tung. Nó đang tìm cái gì đó.",
+      "action": "Na đến, cúi soi vệt bánh, rồi nhìn chỏm tóc dựng của Tú.",
+      "camera": "Cận Na và vệt bánh",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Kính lúp của Na"
+      ],
+      "sfx": "Nhạc tò mò",
+      "fx": "Chỏm tóc Tú nảy nhẹ",
+      "characters": [
+        "Tú",
+        "Na",
+        "Thợ cắt tóc"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 26,
+      "end": 35,
+      "speaker": "Tú",
+      "text": "Tìm gì chứ? Sáng nay mình còn lau nó bóng loáng mà!",
+      "action": "Ngoài cổng, xe con dừng lại, hai gương quay qua quay lại như đang ngửi tìm mùi.",
+      "camera": "Cận xe con ngoài cổng",
+      "bg": "Cổng sân tiệm",
+      "props": [
+        "Xe trên mũ"
+      ],
+      "sfx": "Máy nổ lụp bụp",
+      "fx": "Hai gương rung như tai thỏ",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 35,
+      "end": 42,
+      "speaker": "Na",
+      "text": "Nó tìm cái đầu có kiểu tóc giống chủ. Mà đầu cậu đang... nửa này nửa kia.",
+      "action": "Na chỉ nửa đầu xù của Tú; xe con lập tức quay đầu nhìn vào trong tiệm.",
+      "camera": "Trung cảnh, máy lia theo tay Na",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [],
+      "sfx": "Tiếng 'ting' nhận ra",
+      "fx": "Mũi tên tưởng tượng từ xe tới tóc",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 42,
+      "end": 51,
+      "speaker": "Khách tóc dựng",
+      "text": "Ủa, cái xe gì đậu trên đầu tôi vậy nè?",
+      "action": "Trong tiệm, một khách vừa cắt xong chỏm dựng y hệt Tú; xe con nhảy vút lên đậu trên đầu anh ta.",
+      "camera": "Toàn cảnh trong tiệm, zoom nhanh",
+      "bg": "Trong tiệm cắt tóc",
+      "props": [
+        "Ghế cắt tóc xoay"
+      ],
+      "sfx": "Bật nhảy 'boing', đề máy",
+      "fx": "Vệt sáng nhảy cầu vồng nhỏ",
+      "characters": [
+        "Khách tóc dựng",
+        "Thợ cắt tóc"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 51,
+      "end": 59,
+      "speaker": "Tú",
+      "text": "Xe ơi, anh đó không phải mình! Đầu mình đây này!",
+      "action": "Tú vẫy tay, chỏm tóc xù nửa bên lắc lư; xe nghiêng gương phân vân.",
+      "camera": "Cận Tú vẫy, cắt sang xe phân vân",
+      "bg": "Trong tiệm cắt tóc",
+      "props": [],
+      "sfx": "Còi bip ngắn do dự",
+      "fx": "Dấu chấm hỏi trên gương xe",
+      "characters": [
+        "Tú",
+        "Khách tóc dựng"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 59,
+      "end": 68,
+      "speaker": "Thợ cắt tóc",
+      "text": "Chết rồi, hôm nay chú cắt kiểu chỏm dựng cho cả đoàn khách!",
+      "action": "Camera quét một hàng khách ngồi chờ, ai cũng chỏm dựng giống hệt nhau, đồng loạt quay đầu.",
+      "camera": "Pan ngang hàng khách",
+      "bg": "Trong tiệm cắt tóc",
+      "props": [
+        "Ghế chờ",
+        "khăn choàng"
+      ],
+      "sfx": "Nhạc dồn dập",
+      "fx": "—",
+      "characters": [
+        "Thợ cắt tóc",
+        "đoàn khách"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 68,
+      "end": 77,
+      "speaker": "Na",
+      "text": "Rắc rối to rồi. Với chiếc xe kia, đầu nào cũng là 'chủ' hết.",
+      "action": "Xe con nhảy từ đầu khách này sang đầu khách khác, mỗi lần đậu lại kêu bip một cái đắc ý.",
+      "camera": "Máy quay bám theo xe nhảy",
+      "bg": "Trong tiệm cắt tóc",
+      "props": [
+        "Xe trên mũ"
+      ],
+      "sfx": "Boing, bip bip liên tục",
+      "fx": "Vệt sáng zigzag",
+      "characters": [
+        "Na",
+        "đoàn khách"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 77,
+      "end": 85,
+      "speaker": "Tú",
+      "text": "Đứng yên! Tất cả đứng yên cho mình bắt xe!",
+      "action": "Tú nhảy qua ghế đuổi theo; khách né sang trái, xe nhảy sang phải, Tú ôm trọn cây chổi.",
+      "camera": "Toàn cảnh hài, máy tĩnh",
+      "bg": "Trong tiệm cắt tóc",
+      "props": [
+        "Ghế xoay",
+        "chổi"
+      ],
+      "sfx": "Ghế xoay kêu cót két, va nhẹ",
+      "fx": "Sao quay quanh đầu Tú",
+      "characters": [
+        "Tú",
+        "đoàn khách"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 85,
+      "end": 94,
+      "speaker": "Khách tóc dựng",
+      "text": "Nó đậu đầu tôi thì tôi là chủ, đúng không? Cho tôi mượn chạy một vòng!",
+      "action": "Khách tóc dựng đứng dậy tạo dáng; xe con nổ máy, anh ta chạy vòng quanh ghế như đua xe.",
+      "camera": "Trung cảnh bám theo khách",
+      "bg": "Trong tiệm cắt tóc",
+      "props": [
+        "Ghế cắt tóc"
+      ],
+      "sfx": "Ga xe nhỏ, tiếng reo",
+      "fx": "Vệt tốc độ",
+      "characters": [
+        "Khách tóc dựng",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 94,
+      "end": 102,
+      "speaker": "Na",
+      "text": "Không bắt được đâu. Phải làm cho đầu cậu 'giống chủ' nhất, hơn tất cả mọi người.",
+      "action": "Na kéo Tú ra gương, chỉ chỏm tóc dựng quen thuộc vẫn còn nguyên một bên.",
+      "camera": "Cận gương hai người",
+      "bg": "Trong tiệm cắt tóc",
+      "props": [
+        "Gương tiệm"
+      ],
+      "sfx": "Nhạc lắng xuống",
+      "fx": "Chỏm tóc phát sáng nhẹ trong gương",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 102,
+      "end": 111,
+      "speaker": "Tú",
+      "text": "À há! Chỏm dựng huyền thoại của mình đây rồi!",
+      "action": "Tú vuốt chỏm tóc dựng đứng lên thật cao, ưỡn ngực tạo dáng đúng kiểu thường ngày.",
+      "camera": "Cận Tú tạo dáng, máy hơi thấp",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [],
+      "sfx": "Tiếng vuốt tóc 'xoẹt', nhạc anh hùng",
+      "fx": "Chỏm tóc dựng thẳng, lấp lánh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 111,
+      "end": 119,
+      "speaker": "Na",
+      "text": "Đúng rồi! Xe nhận chủ bằng kiểu tóc, vậy thì cho nó thấy 'bản gốc' đi!",
+      "action": "Xe con đang đậu trên đầu khách bỗng quay cả hai gương về phía Tú, máy nổ rừ rừ.",
+      "camera": "Cận xe quay gương",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Xe trên mũ"
+      ],
+      "sfx": "Máy nổ rừ rừ tăng dần",
+      "fx": "Hai gương dựng như tai nghe",
+      "characters": [
+        "Na",
+        "Tú",
+        "Khách tóc dựng"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 119,
+      "end": 128,
+      "speaker": "Tú",
+      "text": "Về nhà thôi, xe cưng! Mũ của mình nhớ cậu lắm rồi!",
+      "action": "Tú giơ mũ lên cao; xe con phóng khỏi đầu khách, bay vòng qua sân hướng về mũ.",
+      "camera": "Máy lia theo xe bay",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Mũ lưỡi trai"
+      ],
+      "sfx": "Ga lớn, gió vút",
+      "fx": "Vệt sáng hình trái tim nhỏ",
+      "characters": [
+        "Tú",
+        "Na",
+        "đoàn khách"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 128,
+      "end": 136,
+      "speaker": "Thợ cắt tóc",
+      "text": "Cẩn thận! Nó đáp lệch kìa, Tú ơi!",
+      "action": "Xe con chao đảo trên không, lướt qua mũ Tú trong gang tấc, cả tiệm nín thở.",
+      "camera": "Slow-motion ngắn",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Mũ",
+        "xe trên mũ"
+      ],
+      "sfx": "Nhạc căng, tiếng gió chậm",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Thợ cắt tóc",
+        "Na"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 136,
+      "end": 144,
+      "speaker": "Bắp",
+      "text": "Mình tới cắt tóc mà thấy xe nhảy đầu này qua đầu kia, tưởng tiệm có xiếc luôn!",
+      "action": "Bắp ôm hộp bánh đứng ở cửa tiệm, mắt tròn xoe nhìn xe con nhảy trên đầu khách.",
+      "camera": "Trung cảnh Bắp ở cửa",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Nhạc xiếc vui",
+      "fx": "—",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 19,
+      "start": 144,
+      "end": 152,
+      "speaker": "Tú",
+      "text": "Bắp đừng ăn bánh ở đây, xe nó thấy chỏm tóc của cậu lại nhảy qua bây giờ!",
+      "action": "Bắp vội đội hộp bánh lên đầu che tóc; xe con nghiêng gương ngó hộp bánh tò mò.",
+      "camera": "Cận Bắp đội hộp bánh",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Hộp bánh"
+      ],
+      "sfx": "Còi bip tò mò",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Bắp",
+        "Na"
+      ]
+    },
+    {
+      "scene": 20,
+      "start": 152,
+      "end": 161,
+      "speaker": "Tú",
+      "text": "Hả? Sao cậu lại đậu trên cây chổi?",
+      "action": "Xe con đáp gọn lên đầu cây chổi dựng cạnh Tú — chỏm chổi xù y hệt tóc Tú, còn cao hơn. Xe kêu bip hài lòng.",
+      "camera": "Cận chổi và xe, kéo ra mặt Tú ngơ ngác",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Chổi dựng tóc xù"
+      ],
+      "sfx": "Bip bip đắc ý, nhạc chốt hài",
+      "fx": "Chỏm chổi lấp lánh như tóc gốc",
+      "characters": [
+        "Tú",
+        "Na",
+        "Thợ cắt tóc"
+      ]
+    },
+    {
+      "scene": 21,
+      "start": 161,
+      "end": 168,
+      "speaker": "Na",
+      "text": "Thì chổi cũng có chỏm dựng, lại còn không bao giờ đi cắt tóc.",
+      "action": "Tú vuốt chỏm tóc, nhìn chổi, rồi cả hai cùng cười; xe con nhún nhún trên chổi.",
+      "camera": "Trung cảnh kết tập",
+      "bg": "Sân tiệm cắt tóc",
+      "props": [
+        "Chổi",
+        "mũ"
+      ],
+      "sfx": "Tiếng cười, còi bip chào",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    }
+  ]
+}

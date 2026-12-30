@@ -1,0 +1,63 @@
+{
+  "episode": "XE28",
+  "language": "vi",
+  "duration_sec": 163,
+  "title_options": [
+    "Tắc đường vì chính mình | Xe Cộ Hoạt Hình XE28",
+    "Tú và chiếc xe trên mũ: Tắc đường vì chính mình",
+    "Tắc đường vì chính mình — Tú, Na và Bắp đi phượt kỳ ảo"
+  ],
+  "description": "Hai mươi Tú cùng chìa một bằng lái. Mỗi lần chọn đi sớm hơn, xe đưa thêm một Tú về cùng ngã tư. Tú cùng Na (và Bắp mê ăn) gỡ rối ra sao? Xem tập XE28 «Tắc đường vì chính mình» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "tắc đường vì chính mình",
+    "du hành thời gian",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "TẮC ĐƯỜNG VÌ CHÍNH MÌNH",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Mỗi lần chọn đi sớm hơn, xe đưa thêm một Tú về cùng ngã tư.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4"
+    },
+    {
+      "time": "0:33",
+      "label": "Cảnh 5"
+    }
+  ],
+  "files": {
+    "mp4": "XE28.mp4",
+    "srt": "XE28.srt",
+    "thumbnail": "XE28.jpg",
+    "script_json": "kich-ban/XE28.json"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON mẫu cho lô ưu tiên; không bịa số liệu tìm kiếm/CTR"
+}

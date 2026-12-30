@@ -1,0 +1,414 @@
+{
+  "episode": "XE06",
+  "title": "Khách thuê xe là một cái bóng",
+  "theme": "Tiệm thuê xe",
+  "place": "Quầy thuê xe",
+  "rule": "Xe thuê của bóng chỉ chạy trên vùng tối nối liền nhau.",
+  "duration_sec": 164,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 289,
+    "estimated_speech_sec": 111.2,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Khách bóng",
+    "Gà trống"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ai... ai đang dúi tiền qua khe cửa vậy?",
+      "action": "Khe cửa quầy thuê xe hé mở, một bàn tay đen như bóng dúi tờ tiền vào; ngoài sân nắng chang chang, không thấy người.",
+      "camera": "Cận khe cửa và tờ tiền",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Tiền thuê xe",
+        "khe cửa"
+      ],
+      "sfx": "Tiền sột soạt, nhạc rờn rợn vui",
+      "fx": "Bóng tay không người",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 12,
+      "speaker": "Khách bóng",
+      "text": "Cho tôi thuê một chiếc xe. Nhanh nhé, nắng sắp tới chân tôi rồi.",
+      "action": "Một cái bóng người đứng nép trong mảng tối dưới mái hiên, chỉ thấy hình dáng đen kịt vẫy tay.",
+      "camera": "Trung cảnh quầy",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Sổ thuê xe"
+      ],
+      "sfx": "Giọng vang nhẹ như trong hang",
+      "fx": "Mảng tối dưới mái hiên",
+      "characters": [
+        "Tú",
+        "Khách bóng"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 12,
+      "end": 21,
+      "speaker": "Tú",
+      "text": "Thuê xe thì được, nhưng anh... anh là cái bóng thật hả?",
+      "action": "Tú thò đầu ra nắng tìm người, chỉ thấy cái bóng lùi sâu vào góc tối tránh vệt nắng.",
+      "camera": "Cận Tú ngó nghiêng",
+      "bg": "Quầy thuê xe",
+      "props": [],
+      "sfx": "Bước chân, nắng ve kêu",
+      "fx": "Vệt nắng bò tới gần bóng",
+      "characters": [
+        "Tú",
+        "Khách bóng"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 21,
+      "end": 31,
+      "speaker": "Na",
+      "text": "Đừng hỏi nhiều. Khách là khách. Nhưng nhớ luật của bóng: xe của bóng chỉ chạy trên vùng tối nối liền nhau.",
+      "action": "Na ghi sổ, đẩy chìa khóa vào vùng tối; bóng xe hiện ra đen kịt cạnh khách.",
+      "camera": "Cận sổ và chìa khóa",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Sổ thuê xe",
+        "chìa khóa"
+      ],
+      "sfx": "Bút ghi sột soạt",
+      "fx": "Bóng xe hiện dần",
+      "characters": [
+        "Tú",
+        "Na",
+        "Khách bóng"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 31,
+      "end": 39,
+      "speaker": "Khách bóng",
+      "text": "Cảm ơn! Tôi đi một vòng rồi trả ngay trước giờ nắng gắt!",
+      "action": "Khách bóng leo lên bóng xe, phóng đi dọc theo bóng hàng cây, bóng cột điện nối nhau như đường đua.",
+      "camera": "Máy lia theo bóng xe",
+      "bg": "Phố trước quầy thuê xe",
+      "props": [
+        "Bóng xe"
+      ],
+      "sfx": "Máy nổ trầm như vọng xa",
+      "fx": "Đường tối nối liền phát sáng viền",
+      "characters": [
+        "Khách bóng"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 39,
+      "end": 48,
+      "speaker": "Tú",
+      "text": "Na ơi, trưa rồi! Nắng chia phố thành từng mảng, đường tối đứt hết rồi!",
+      "action": "Mặt trời lên cao, các mảng bóng tách rời nhau; bóng xe thắng gấp ở rìa một mảng tối nhỏ.",
+      "camera": "Toàn cảnh phố nắng trưa",
+      "bg": "Phố nắng trưa",
+      "props": [],
+      "sfx": "Phanh két, ve kêu to",
+      "fx": "Mảng nắng cắt đứt đường tối",
+      "characters": [
+        "Tú",
+        "Khách bóng"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 48,
+      "end": 56,
+      "speaker": "Khách bóng",
+      "text": "Cứu tôi với! Tôi kẹt ở đây, nắng vây bốn phía rồi!",
+      "action": "Khách bóng co ro trong mảng bóng bé xíu giữa phố, bóng xe cũng co lại theo.",
+      "camera": "Cận khách bóng co ro",
+      "bg": "Giữa phố nắng",
+      "props": [
+        "Bóng xe co nhỏ"
+      ],
+      "sfx": "Giọng hoảng, nhạc căng vui",
+      "fx": "Vòng nắng khép dần",
+      "characters": [
+        "Khách bóng",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 56,
+      "end": 65,
+      "speaker": "Tú",
+      "text": "Đợi đó! Mình chạy ra dắt anh về!",
+      "action": "Tú lao ra nắng, nhưng vừa chạm vào bóng xe thì tay xuyên qua như chạm vào khói.",
+      "camera": "Trung cảnh Tú chới với",
+      "bg": "Giữa phố nắng",
+      "props": [
+        "Bóng xe"
+      ],
+      "sfx": "Tiếng 'phụt' như khói",
+      "fx": "Tay xuyên qua bóng",
+      "characters": [
+        "Tú",
+        "Khách bóng"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 65,
+      "end": 73,
+      "speaker": "Na",
+      "text": "Không dắt được đâu. Bóng chỉ đi trên tối. Muốn cứu, phải nối đường tối từ đây tới chỗ anh ấy.",
+      "action": "Na nhìn quanh: mái hiên, bóng cây, rồi dãy ô che nắng dựng ở góc quầy.",
+      "camera": "Máy lia theo ánh mắt Na",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Dãy ô che nắng"
+      ],
+      "sfx": "Nhạc nảy ý tưởng 'ting'",
+      "fx": "Dãy ô phát sáng gợi ý",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 73,
+      "end": 82,
+      "speaker": "Tú",
+      "text": "Ô! Bung hết ô ra, mình làm cầu bóng cho anh ấy chạy về!",
+      "action": "Tú và Na bung dãy ô nối từ mái hiên ra giữa phố, tạo một dải tối ngoằn ngoèo.",
+      "camera": "Toàn cảnh bung ô",
+      "bg": "Phố trước quầy",
+      "props": [
+        "Dãy ô che nắng"
+      ],
+      "sfx": "Ô bung phành phạch",
+      "fx": "Dải tối nối liền hiện ra",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 82,
+      "end": 90,
+      "speaker": "Khách bóng",
+      "text": "Tốt quá! Tôi chạy đây... ủa, sao đường tối lại bé thế này?",
+      "action": "Khách bóng vừa phóng đi thì một con gà trống đi ngang, bóng gà che đúng đoạn đường, khách kẹt dưới bóng gà.",
+      "camera": "Cận bóng gà và khách",
+      "bg": "Giữa phố nắng",
+      "props": [
+        "Bóng gà trống"
+      ],
+      "sfx": "Gà cục tác, phanh két",
+      "fx": "Mảng tối hình con gà",
+      "characters": [
+        "Khách bóng",
+        "Gà trống"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 90,
+      "end": 99,
+      "speaker": "Tú",
+      "text": "Anh kẹt dưới bóng một con gà! Gà ơi, đi chỗ khác chơi đi mà!",
+      "action": "Tú vẫy tay đuổi gà; gà trống ưỡn ngực đứng yên, bóng gà rung rung theo mào.",
+      "camera": "Trung cảnh Tú và gà",
+      "bg": "Giữa phố nắng",
+      "props": [],
+      "sfx": "Gà gáy thách thức",
+      "fx": "Bóng gà phồng lên",
+      "characters": [
+        "Tú",
+        "Gà trống",
+        "Khách bóng"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 99,
+      "end": 107,
+      "speaker": "Na",
+      "text": "Đừng đuổi. Dời ô theo gà, nối lại đường cho khách chạy tiếp.",
+      "action": "Na nghiêng ô cuối cùng phủ qua bóng gà, dải tối liền mạch trở lại tới quầy.",
+      "camera": "Cận tay Na nghiêng ô",
+      "bg": "Giữa phố nắng",
+      "props": [
+        "Dãy ô"
+      ],
+      "sfx": "Ô kêu cót két",
+      "fx": "Dải tối liền lại",
+      "characters": [
+        "Na",
+        "Khách bóng",
+        "Gà trống"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 107,
+      "end": 116,
+      "speaker": "Khách bóng",
+      "text": "Về tới nơi rồi! Cảm ơn hai bạn, nắng trưa đáng sợ thật đấy!",
+      "action": "Khách bóng phóng vút theo dải ô về mái hiên quầy, thở phào, bóng xe dừng ngay ngắn.",
+      "camera": "Máy lia theo bóng xe về quầy",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Bóng xe",
+        "dãy ô"
+      ],
+      "sfx": "Ga xe, phanh nhẹ, nhạc nhẹ nhõm",
+      "fx": "—",
+      "characters": [
+        "Khách bóng",
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 116,
+      "end": 124,
+      "speaker": "Tú",
+      "text": "Anh trả xe nhé, để em ghi sổ. Ủa... sao xe nhẹ thế này?",
+      "action": "Khách bóng trao lại 'bóng xe' cuộn tròn như tấm thảm đen; Tú cầm lên nhẹ bẫng, ngơ ngác.",
+      "camera": "Cận bóng xe cuộn tròn",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Bóng xe cuộn"
+      ],
+      "sfx": "Tiếng vải cuộn",
+      "fx": "Bóng xe như thảm đen",
+      "characters": [
+        "Tú",
+        "Khách bóng"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 124,
+      "end": 133,
+      "speaker": "Na",
+      "text": "Anh ấy trả bóng xe. Còn xe thật của mình... vẫn đang phơi nắng ngoài kia kìa.",
+      "action": "Camera lia ra sân: chiếc xe thật đứng trơ trọi giữa nắng, yên xe bốc hơi nóng, chưa hề được thuê.",
+      "camera": "Pan ra sân nắng",
+      "bg": "Sân quầy thuê xe",
+      "props": [
+        "Xe tay ga thật"
+      ],
+      "sfx": "Ve kêu, hơi nóng xì xèo",
+      "fx": "Hơi nóng bốc trên yên xe",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 133,
+      "end": 141,
+      "speaker": "Bắp",
+      "text": "Khách bóng thuê xe, vậy mình bán bánh cho bóng thì bóng ăn kiểu gì ta?",
+      "action": "Bắp chìa bánh vào mảng tối; cái bóng của chiếc bánh hiện trên tường, khách bóng cười khúc khích.",
+      "camera": "Cận bóng bánh trên tường",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Bánh của Bắp"
+      ],
+      "sfx": "Tiếng cười vang nhẹ",
+      "fx": "Bóng bánh trên tường",
+      "characters": [
+        "Bắp",
+        "Khách bóng"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 141,
+      "end": 149,
+      "speaker": "Na",
+      "text": "Bắp, đừng dụ khách ra nắng. Bóng mà gặp nắng gắt là tan như kem vậy đó.",
+      "action": "Na kéo Bắp lùi vào mái hiên; vệt nắng bò tới sát chân, cả nhóm nín thở nhìn vệt nắng dừng lại.",
+      "camera": "Trung cảnh vệt nắng bò tới",
+      "bg": "Quầy thuê xe",
+      "props": [],
+      "sfx": "Nhạc căng nhẹ",
+      "fx": "Vệt nắng bò trên sân",
+      "characters": [
+        "Na",
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 19,
+      "start": 149,
+      "end": 157,
+      "speaker": "Khách bóng",
+      "text": "Mai tôi lại thuê nhé! Nhưng cho tôi thuê sớm, trước khi nắng dậy.",
+      "action": "Khách bóng vẫy tay, lùi dần vào bóng mát trong nhà rồi biến mất; gà trống đi ngang gật gù.",
+      "camera": "Trung cảnh kết tập",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Sổ thuê xe"
+      ],
+      "sfx": "Giọng xa dần, gà cục tác",
+      "fx": "Bóng tan vào góc tối",
+      "characters": [
+        "Khách bóng",
+        "Tú",
+        "Na",
+        "Gà trống"
+      ]
+    },
+    {
+      "scene": 20,
+      "start": 157,
+      "end": 164,
+      "speaker": "Tú",
+      "text": "Ghi sổ: khách bóng, thuê xe bằng bóng, trả xe bằng bóng. Lãi mỗi cái ô!",
+      "action": "Tú ghi sổ, đội mũ, xe trên mũ kêu bip một cái như cười; Na lắc đầu cười theo.",
+      "camera": "Cận sổ ghi chép, kéo ra hai người",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Sổ thuê xe",
+        "mũ xe"
+      ],
+      "sfx": "Bút ghi, còi bip",
+      "fx": "—",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    }
+  ]
+}
