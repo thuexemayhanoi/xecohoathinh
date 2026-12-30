@@ -5,3 +5,10 @@
 - Mã tiếp theo: XE01 (sau mẫu 10s đạt QA >=7).
 - Lệnh chạy tiếp: xem checkpoint lô gần nhất; engine tại engine/, kịch bản JSON tại kich-ban/.
 - Matrix Excel Tu gửi (2 sheet: 50 chủ đề 50 dòng XE01-XE50 + 10 tập thử): khớp file lệnh txt về mã/tên/nhóm/ưu tiên; chênh lệch duy nhất: Excel còn tên cũ "Tí" -> đổi Tú theo lệnh (giữ "bé tí"), Excel không có dự toán tài sản/vai phụ từng tập như txt. Đã xuất matrix/matrix-50-nguon.csv làm nguồn chính.
+- Mẫu Tú nhiều góc + XE01 thử 10s: QA 7.8/10 PASS, 1080x1920 30fps -14.99 LUFS. Engine đã push 74ecf0b.
+- ASSET-MATRIX 1.609 (lưu ý: 17 chỉ tiêu cộng =1.509, bổ sung 100 đạo cụ thành 350). Push 871f84c.
+- Master Matrix 50 + kịch bản/SEO 10 tập ưu tiên xong. Push a8b7150.
+- Audit bi/bong + xalo2097 xong (SFX216/GIONG25 đủ, VFX34/150, nhạc43/60, nhạc chuyển 0/30). Push a8db11e, efffa04.
+- XE01 trọn 168s QA hình/nhạc/SRT 7.8 PASS, giọng HOLD chờ TTS (edge-tts bị proxy chặn SSL, VieNeu chưa cài). Push 6eec255. MP4 local tap/XE01/XE01.mp4 52.6MB.
+- Đang chạy: thư viện SFX200/nhạc60+30/VFX150 + thử VieNeu; dựng XE06, XE12.
+- Tiếp theo: XE16,21,28,31,36,41,47 rồi lô 5; kịch bản 40 tập còn lại; mux giọng khi TTS chạy.

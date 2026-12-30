@@ -1,0 +1,79 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ kìa! Biển 'đường tắt' đang dài ra trước mắt mình!
+
+2
+00:00:03,250 --> 00:00:11,700
+Bác dẫn đường: Đường tắt này lạ lắm cháu ơi. Hỏi 'sắp tới chưa' là nó mọc thêm một cây số.
+
+3
+00:00:12,250 --> 00:00:20,700
+Tú: Thật hả bác? Vậy cả đoàn nghe đây: cấm hỏi câu đó, ai hỏi là đi bộ!
+
+4
+00:00:21,250 --> 00:00:30,700
+Na: Xuất phát thôi. Đường tắt mà không ai hỏi thì chắc ngắn lắm.
+
+5
+00:00:31,250 --> 00:00:38,700
+Bắp: Đi nãy giờ rồi... ủa, mình sắp tới chưa vậy?
+
+6
+00:00:39,250 --> 00:00:47,700
+Tú: Bắp! Đã dặn là không được hỏi mà! Đường dài thêm một cây số rồi kìa!
+
+7
+00:00:48,250 --> 00:00:55,700
+Na: Thôi, từ giờ ai cũng im lặng. Muốn nói thì giơ tay, không hỏi han gì hết.
+
+8
+00:00:56,250 --> 00:01:04,700
+Bộ đàm: Sắp tới chưa? Sắp tới chưa? Nghe rõ trả lời!
+
+9
+00:01:05,250 --> 00:01:12,700
+Tú: Ai đang hỏi vậy trời? Tắt bộ đàm đi, tắt ngay!
+
+10
+00:01:13,250 --> 00:01:21,700
+Na: Không phải bộ đàm hỏng. Có ai đó trong giỏ xe đang bắt chước tiếng bộ đàm.
+
+11
+00:01:22,250 --> 00:01:29,700
+Vẹt: Sắp tới chưa? Sắp tới chưa?
+
+12
+00:01:30,250 --> 00:01:38,700
+Tú: Trời ơi, con vẹt này học câu đó ở đâu vậy? Dạy nó câu khác mau!
+
+13
+00:01:39,250 --> 00:01:47,700
+Na: Đường mọc vì câu hỏi. Vậy dạy nó nói câu ngược lại: 'Tới rồi!'
+
+14
+00:01:48,250 --> 00:01:55,700
+Vẹt: Tới... rồi! Tới rồi!
+
+15
+00:01:56,250 --> 00:02:04,700
+Tú: Tới rồi thật này! Na giỏi quá, vẹt giỏi quá, đường tắt hết dài rồi!
+
+16
+00:02:05,250 --> 00:02:12,700
+Bác dẫn đường: Đường tắt này chỉ ngắn với người biết cách nói thôi, các cháu ạ.
+
+17
+00:02:13,250 --> 00:02:20,700
+Bắp: Đi đường tắt mà dài vậy, bánh mình mang theo ăn hết sạch từ cây số thứ ba rồi!
+
+18
+00:02:21,250 --> 00:02:28,700
+Na: Ráng chút nữa thôi Bắp. Tới nơi mình ăn một bữa thật to, không ai hỏi gì hết.
+
+19
+00:02:29,250 --> 00:02:37,700
+Vẹt: Tới rồi! Chỉ đường đây! Ai cần chỉ đường không?
+
+20
+00:02:38,250 --> 00:02:44,700
+Tú: Từ nay ai hỏi 'sắp tới chưa', mình giới thiệu qua chỗ vẹt hết!
