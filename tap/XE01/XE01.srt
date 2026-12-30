@@ -1,0 +1,83 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Xe của mình đâu rồi?!
+
+2
+00:00:03,250 --> 00:00:09,700
+Thợ cắt tóc: Tú! Chưa cắt xong mà xe đã bỏ đi là sao?
+
+3
+00:00:10,250 --> 00:00:17,700
+Tú: Cháu chỉ nhấc mũ chào chú thôi! Nó tự chạy mất tiêu rồi!
+
+4
+00:00:18,250 --> 00:00:25,700
+Na: Khoan. Xe trên mũ của cậu chưa bao giờ chạy lung tung. Nó đang tìm cái gì đó.
+
+5
+00:00:26,250 --> 00:00:34,700
+Tú: Tìm gì chứ? Sáng nay mình còn lau nó bóng loáng mà!
+
+6
+00:00:35,250 --> 00:00:41,700
+Na: Nó tìm cái đầu có kiểu tóc giống chủ. Mà đầu cậu đang... nửa này nửa kia.
+
+7
+00:00:42,250 --> 00:00:50,700
+Khách tóc dựng: Ủa, cái xe gì đậu trên đầu tôi vậy nè?
+
+8
+00:00:51,250 --> 00:00:58,700
+Tú: Xe ơi, anh đó không phải mình! Đầu mình đây này!
+
+9
+00:00:59,250 --> 00:01:07,700
+Thợ cắt tóc: Chết rồi, hôm nay chú cắt kiểu chỏm dựng cho cả đoàn khách!
+
+10
+00:01:08,250 --> 00:01:16,700
+Na: Rắc rối to rồi. Với chiếc xe kia, đầu nào cũng là 'chủ' hết.
+
+11
+00:01:17,250 --> 00:01:24,700
+Tú: Đứng yên! Tất cả đứng yên cho mình bắt xe!
+
+12
+00:01:25,250 --> 00:01:33,700
+Khách tóc dựng: Nó đậu đầu tôi thì tôi là chủ, đúng không? Cho tôi mượn chạy một vòng!
+
+13
+00:01:34,250 --> 00:01:41,700
+Na: Không bắt được đâu. Phải làm cho đầu cậu 'giống chủ' nhất, hơn tất cả mọi người.
+
+14
+00:01:42,250 --> 00:01:50,700
+Tú: À há! Chỏm dựng huyền thoại của mình đây rồi!
+
+15
+00:01:51,250 --> 00:01:58,700
+Na: Đúng rồi! Xe nhận chủ bằng kiểu tóc, vậy thì cho nó thấy 'bản gốc' đi!
+
+16
+00:01:59,250 --> 00:02:07,700
+Tú: Về nhà thôi, xe cưng! Mũ của mình nhớ cậu lắm rồi!
+
+17
+00:02:08,250 --> 00:02:15,700
+Thợ cắt tóc: Cẩn thận! Nó đáp lệch kìa, Tú ơi!
+
+18
+00:02:16,250 --> 00:02:23,700
+Bắp: Mình tới cắt tóc mà thấy xe nhảy đầu này qua đầu kia, tưởng tiệm có xiếc luôn!
+
+19
+00:02:24,250 --> 00:02:31,700
+Tú: Bắp đừng ăn bánh ở đây, xe nó thấy chỏm tóc của cậu lại nhảy qua bây giờ!
+
+20
+00:02:32,250 --> 00:02:40,700
+Tú: Hả? Sao cậu lại đậu trên cây chổi?
+
+21
+00:02:41,250 --> 00:02:47,700
+Na: Thì chổi cũng có chỏm dựng, lại còn không bao giờ đi cắt tóc.
