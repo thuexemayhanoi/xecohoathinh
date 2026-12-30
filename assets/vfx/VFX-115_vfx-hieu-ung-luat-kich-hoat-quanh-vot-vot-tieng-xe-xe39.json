@@ -1,0 +1,13 @@
+{
+  "id": "VFX-115",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh vợt vớt tiếng xe (XE39)",
+  "tap": "XE39",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "tia-set",
+  "seed": 74218,
+  "png": "VFX-115_vfx-hieu-ung-luat-kich-hoat-quanh-vot-vot-tieng-xe-xe39.png",
+  "webm_alpha": "VFX-115_vfx-hieu-ung-luat-kich-hoat-quanh-vot-vot-tieng-xe-xe39.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

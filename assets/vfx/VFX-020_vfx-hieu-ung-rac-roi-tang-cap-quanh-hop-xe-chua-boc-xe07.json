@@ -1,0 +1,13 @@
+{
+  "id": "VFX-020",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh hộp xe chưa bóc (XE07)",
+  "tap": "XE07",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "khoi-puff",
+  "seed": 70703,
+  "png": "VFX-020_vfx-hieu-ung-rac-roi-tang-cap-quanh-hop-xe-chua-boc-xe07.png",
+  "webm_alpha": "VFX-020_vfx-hieu-ung-rac-roi-tang-cap-quanh-hop-xe-chua-boc-xe07.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VFX-082",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh bằng lái của hai mươi Tú (XE28)",
+  "tap": "XE28",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "mu-xe-mini",
+  "seed": 72997,
+  "png": "VFX-082_vfx-hieu-ung-luat-kich-hoat-quanh-bang-lai-cua-hai-muoi-tu-x.png",
+  "webm_alpha": "VFX-082_vfx-hieu-ung-luat-kich-hoat-quanh-bang-lai-cua-hai-muoi-tu-x.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

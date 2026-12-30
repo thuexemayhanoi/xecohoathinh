@@ -1,0 +1,387 @@
+{
+  "episode": "XE44",
+  "title": "Đàn muỗi mê xe điện",
+  "theme": "Cắm trại",
+  "place": "Bìa rừng",
+  "rule": "Muỗi hút điện sẽ phát sáng theo màu đèn xe.",
+  "duration_sec": 158,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 224,
+    "estimated_speech_sec": 86.2,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Bác kiểm lâm"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Đàn muỗi cắm vòi thành hàng vào ổ sạc kìa!",
+      "action": "Đàn muỗi xếp hàng cắm vòi vào ổ sạc xe điện ở bìa rừng, vo ve đều đều.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Bìa rừng",
+      "props": [
+        "Ổ sạc xe điện",
+        "đèn xe"
+      ],
+      "sfx": "Muỗi vo ve",
+      "fx": "Muỗi phát sáng màu đèn xe",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Muỗi hút điện sẽ phát sáng theo màu đèn xe.",
+      "action": "Muỗi hút điện xong phát sáng vàng như đèn xe Tú, bay lên thành vệt sáng.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Bìa rừng",
+      "props": [
+        "đèn xe",
+        "biển chỉ lối"
+      ],
+      "sfx": "đèn nhấp nháy",
+      "fx": "vệt sáng lối mòn",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Tú",
+      "text": "Muỗi phát sáng đẹp thật, như đom đóm phiên bản xe điện.",
+      "action": "Đàn muỗi sáng vàng bay quanh bãi trại, đoàn cắm trại trầm trồ.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Bìa rừng",
+      "props": [
+        "biển chỉ lối",
+        "lều trại"
+      ],
+      "sfx": "tiếng rừng đêm",
+      "fx": "sao đêm",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 32,
+      "speaker": "Bắp",
+      "text": "Muỗi no điện rồi có đốt người nữa không, mình sợ ngứa lắm.",
+      "action": "Bắp trốn trong lều, muỗi phát sáng bay ngoài cửa lều, không đốt ai.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Bìa rừng",
+      "props": [
+        "lều trại",
+        "Ổ sạc xe điện"
+      ],
+      "sfx": "Muỗi vo ve",
+      "fx": "Muỗi phát sáng màu đèn xe",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 32,
+      "end": 41,
+      "speaker": "Na",
+      "text": "Muỗi no điện thì chỉ phát sáng, nhưng đèn nhấp nháy sẽ kéo chúng về.",
+      "action": "Đèn xe Tú nhấp nháy báo sạc, đàn muỗi sáng bay vòng vòng quanh đèn.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Bìa rừng",
+      "props": [
+        "Ổ sạc xe điện",
+        "đèn xe"
+      ],
+      "sfx": "đèn nhấp nháy",
+      "fx": "vệt sáng lối mòn",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 41,
+      "end": 50,
+      "speaker": "Tú",
+      "text": "Đêm xuống đèn nhấp nháy kéo cả đàn muỗi vào lều mình rồi!",
+      "action": "Đàn muỗi phát sáng tràn vào lều Tú, lều sáng rực như đèn lồng.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Bìa rừng",
+      "props": [
+        "đèn xe",
+        "biển chỉ lối"
+      ],
+      "sfx": "tiếng rừng đêm",
+      "fx": "sao đêm",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 50,
+      "end": 59,
+      "speaker": "Bắp",
+      "text": "Lều Tú sáng nhất bãi trại, mình qua ngủ ké cho đỡ sợ tối.",
+      "action": "Bắp ôm gối chạy sang lều Tú, muỗi phát sáng bay quanh hai người.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Bãi trại bìa rừng",
+      "props": [
+        "biển chỉ lối",
+        "lều trại"
+      ],
+      "sfx": "Muỗi vo ve",
+      "fx": "Muỗi phát sáng màu đèn xe",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 59,
+      "end": 68,
+      "speaker": "Bác kiểm lâm",
+      "text": "Muỗi điện vào lều là không ngủ được đâu cháu, sáng chói mắt.",
+      "action": "Bác kiểm lâm ghé trại, che mắt vì lều Tú sáng như sân khấu.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Bãi trại bìa rừng",
+      "props": [
+        "lều trại",
+        "Ổ sạc xe điện"
+      ],
+      "sfx": "đèn nhấp nháy",
+      "fx": "vệt sáng lối mòn",
+      "characters": [
+        "Tú",
+        "Bác kiểm lâm"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 68,
+      "end": 77,
+      "speaker": "Na",
+      "text": "Đặt đèn xe trên mũ cạnh biển chỉ lối, biến muỗi thành đèn đường.",
+      "action": "Na tháo đèn xe mini trên mũ Tú, đặt cạnh biển chỉ lối mòn trong rừng.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Bãi trại bìa rừng",
+      "props": [
+        "Ổ sạc xe điện",
+        "đèn xe"
+      ],
+      "sfx": "tiếng rừng đêm",
+      "fx": "sao đêm",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 77,
+      "end": 86,
+      "speaker": "Tú",
+      "text": "Đèn ở biển chỉ lối rồi, muỗi bay theo đèn ra khỏi lều!",
+      "action": "Đàn muỗi phát sáng rời lều, bay tới biển chỉ lối, xếp thành hàng sáng.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Bãi trại bìa rừng",
+      "props": [
+        "đèn xe",
+        "biển chỉ lối"
+      ],
+      "sfx": "Muỗi vo ve",
+      "fx": "Muỗi phát sáng màu đèn xe",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 86,
+      "end": 95,
+      "speaker": "Bắp",
+      "text": "Lối mòn sáng rực nhờ muỗi đèn, đi đêm không sợ lạc nữa.",
+      "action": "Lối mòn trong rừng sáng vàng từng đoạn, đoàn đi dạo đêm an toàn.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Bãi trại bìa rừng",
+      "props": [
+        "biển chỉ lối",
+        "lều trại"
+      ],
+      "sfx": "đèn nhấp nháy",
+      "fx": "vệt sáng lối mòn",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 95,
+      "end": 104,
+      "speaker": "Bác kiểm lâm",
+      "text": "Đèn đường muỗi điện này tiết kiệm điện nhất bìa rừng.",
+      "action": "Bác kiểm lâm gật đầu, ghi vào sổ: muỗi điện làm đèn chỉ lối.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Bãi trại bìa rừng",
+      "props": [
+        "lều trại",
+        "Ổ sạc xe điện"
+      ],
+      "sfx": "tiếng rừng đêm",
+      "fx": "sao đêm",
+      "characters": [
+        "Bác kiểm lâm",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 104,
+      "end": 113,
+      "speaker": "Na",
+      "text": "Muỗi hút điện vừa đủ, phát sáng đều, không đốt người.",
+      "action": "Đàn muỗi xếp hàng quanh biển chỉ lối, sáng đều như đèn đường thật.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Lối mòn trong rừng",
+      "props": [
+        "Ổ sạc xe điện",
+        "đèn xe"
+      ],
+      "sfx": "Muỗi vo ve",
+      "fx": "Muỗi phát sáng màu đèn xe",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 113,
+      "end": 122,
+      "speaker": "Tú",
+      "text": "Lều mình tối lại rồi, ngủ ngon được rồi mọi người ơi.",
+      "action": "Bãi trại yên tĩnh, lối mòn sáng nhẹ, đoàn chui vào lều ngủ.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Lối mòn trong rừng",
+      "props": [
+        "đèn xe",
+        "biển chỉ lối"
+      ],
+      "sfx": "đèn nhấp nháy",
+      "fx": "vệt sáng lối mòn",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 122,
+      "end": 131,
+      "speaker": "Bắp",
+      "text": "Đèn đường muỗi còn sáng tới sáng mai không Na?",
+      "action": "Bắp ngáp, nhìn lối mòn sáng vàng qua cửa lều, mắt lim dim.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Lối mòn trong rừng",
+      "props": [
+        "biển chỉ lối",
+        "lều trại"
+      ],
+      "sfx": "tiếng rừng đêm",
+      "fx": "sao đêm",
+      "characters": [
+        "Na",
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 131,
+      "end": 140,
+      "speaker": "Na",
+      "text": "Muỗi hết điện sẽ về ổ sạc nạp tiếp, đèn đường tự duy trì.",
+      "action": "Một con muỗi mờ dần bay về ổ sạc, con khác sáng lên thay chỗ.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Lối mòn trong rừng",
+      "props": [
+        "lều trại",
+        "Ổ sạc xe điện"
+      ],
+      "sfx": "Muỗi vo ve",
+      "fx": "Muỗi phát sáng màu đèn xe",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 140,
+      "end": 149,
+      "speaker": "Tú",
+      "text": "Sáng mai dậy, lối mòn vẫn sáng, đoàn mình về không lạc.",
+      "action": "Tú tắt đèn lều, tiếng muỗi vo ve xa dần, rừng đêm yên bình.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Lối mòn trong rừng",
+      "props": [
+        "Ổ sạc xe điện",
+        "đèn xe"
+      ],
+      "sfx": "đèn nhấp nháy",
+      "fx": "vệt sáng lối mòn",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 149,
+      "end": 158,
+      "speaker": "Bác kiểm lâm",
+      "text": "Một con muỗi bay về đậu trên mũi Tú báo pin yếu kìa.",
+      "action": "Con muỗi phát sáng yếu đậu trên mũi Tú nhấp nháy, cả đoàn cười, Tú hắt hơi một cái.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Lối mòn trong rừng",
+      "props": [
+        "đèn xe",
+        "biển chỉ lối"
+      ],
+      "sfx": "tiếng rừng đêm",
+      "fx": "sao đêm",
+      "characters": [
+        "Tú",
+        "Bác kiểm lâm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VFX-135",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh số 8 đỏ rực trên biển xe (XE45)",
+  "tap": "XE45",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "la-bay",
+  "seed": 74958,
+  "png": "VFX-135_vfx-hieu-ung-chot-hai-quanh-so-8-do-ruc-tren-bien-xe-xe45.png",
+  "webm_alpha": "VFX-135_vfx-hieu-ung-chot-hai-quanh-so-8-do-ruc-tren-bien-xe-xe45.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

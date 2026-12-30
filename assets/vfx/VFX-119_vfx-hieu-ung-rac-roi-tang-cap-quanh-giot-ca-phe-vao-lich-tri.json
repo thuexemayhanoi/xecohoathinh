@@ -1,0 +1,13 @@
+{
+  "id": "VFX-119",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh giọt cà phê vào lịch trình (XE40)",
+  "tap": "XE40",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "khoi-puff",
+  "seed": 74366,
+  "png": "VFX-119_vfx-hieu-ung-rac-roi-tang-cap-quanh-giot-ca-phe-vao-lich-tri.png",
+  "webm_alpha": "VFX-119_vfx-hieu-ung-rac-roi-tang-cap-quanh-giot-ca-phe-vao-lich-tri.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

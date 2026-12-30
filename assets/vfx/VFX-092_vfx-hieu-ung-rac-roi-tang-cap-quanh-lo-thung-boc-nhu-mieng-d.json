@@ -1,0 +1,13 @@
+{
+  "id": "VFX-092",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh lỗ thủng bóc như miếng dán (XE31)",
+  "tap": "XE31",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "sao-quay-dau",
+  "seed": 73367,
+  "png": "VFX-092_vfx-hieu-ung-rac-roi-tang-cap-quanh-lo-thung-boc-nhu-mieng-d.png",
+  "webm_alpha": "VFX-092_vfx-hieu-ung-rac-roi-tang-cap-quanh-lo-thung-boc-nhu-mieng-d.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

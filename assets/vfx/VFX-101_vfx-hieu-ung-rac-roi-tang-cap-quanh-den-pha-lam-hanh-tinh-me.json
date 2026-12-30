@@ -1,0 +1,13 @@
+{
+  "id": "VFX-101",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh đèn pha làm hành tinh mẹ (XE34)",
+  "tap": "XE34",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "toc-do",
+  "seed": 73700,
+  "png": "VFX-101_vfx-hieu-ung-rac-roi-tang-cap-quanh-den-pha-lam-hanh-tinh-me.png",
+  "webm_alpha": "VFX-101_vfx-hieu-ung-rac-roi-tang-cap-quanh-den-pha-lam-hanh-tinh-me.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

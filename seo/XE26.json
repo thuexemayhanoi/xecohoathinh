@@ -1,0 +1,64 @@
+{
+  "episode": "XE26",
+  "language": "vi",
+  "duration_sec": 158,
+  "title_options": [
+    "Cây xăng bán ngày hôm qua | Xe Cộ Hoạt Hình XE26",
+    "Tú và chiếc xe trên mũ: Cây xăng bán ngày hôm qua",
+    "Cây xăng bán ngày hôm qua — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Bơm xong, xe sạch bong nhưng bụng Tú réo ầm. Mỗi lít xăng đưa xe và người về trạng thái sáng hôm trước. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE26 «Cây xăng bán ngày hôm qua» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "cây xăng bán ngày hôm qua",
+    "du hành thời gian",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "CÂY XĂNG BÁN NGÀY HÔM QUA",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Mỗi lít xăng đưa xe và người về trạng thái sáng hôm trước.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4"
+    },
+    {
+      "time": "0:32",
+      "label": "Cảnh 5"
+    }
+  ],
+  "files": {
+    "mp4": "XE26.mp4",
+    "srt": "XE26.srt",
+    "thumbnail": "XE26.jpg",
+    "script_json": "kich-ban/XE26.json",
+    "mp4_giong": "XE26-giong.mp4"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR"
+}

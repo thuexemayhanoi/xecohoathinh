@@ -1,0 +1,388 @@
+{
+  "episode": "XE11",
+  "title": "Con đèo bị tuột khóa kéo",
+  "theme": "Phượt đèo",
+  "place": "Đèo Mây",
+  "rule": "Mỗi khúc cua là một răng khóa trên áo của núi.",
+  "duration_sec": 161,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 196,
+    "estimated_speech_sec": 75.4,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Bác trưởng đoàn"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Đường đèo tách đôi như áo khoác kìa!",
+      "action": "Đường đèo Mây tách thành hai sườn, răng khóa khổng lồ hiện dọc khúc cua.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Đèo Mây",
+      "props": [
+        "Móc kéo xe",
+        "khóa kéo khổng lồ"
+      ],
+      "sfx": "Khóa kéo xoẹt xoẹt",
+      "fx": "Răng khóa phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Mỗi khúc cua là một răng khóa trên áo của núi.",
+      "action": "Na chỉ từng răng khóa sáng bóng dọc con đèo, đoàn xe dừng lại.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Đèo Mây",
+      "props": [
+        "khóa kéo khổng lồ",
+        "xe đoàn phượt"
+      ],
+      "sfx": "gió đèo vù vù",
+      "fx": "vệt sáng ghép đường",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Bác trưởng đoàn",
+      "text": "Núi nóng quá nên kéo phanh áo ra cho mát đấy mà.",
+      "action": "Núi rung nhẹ, khóa kéo tụt thêm một đoạn, gió thổi mát rượi.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Đèo Mây",
+      "props": [
+        "xe đoàn phượt",
+        "áo khoác núi"
+      ],
+      "sfx": "còi xe đoàn",
+      "fx": "mây bay qua đèo",
+      "characters": [
+        "Bác trưởng đoàn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Tú",
+      "text": "Đoàn mình bị chia sang hai sườn núi rồi!",
+      "action": "Một nửa đoàn ở sườn đông, một nửa ở sườn tây, vẫy tay gọi nhau qua vực mây.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Đèo Mây",
+      "props": [
+        "áo khoác núi",
+        "Móc kéo xe"
+      ],
+      "sfx": "Khóa kéo xoẹt xoẹt",
+      "fx": "Răng khóa phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 43,
+      "speaker": "Na",
+      "text": "Không qua được đâu, hai sườn cách nhau cả thung lũng mây.",
+      "action": "Na nhìn xuống vực, mây bay qua, xe trên mũ Tú kêu bip lo lắng.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Đèo Mây",
+      "props": [
+        "Móc kéo xe",
+        "khóa kéo khổng lồ"
+      ],
+      "sfx": "gió đèo vù vù",
+      "fx": "vệt sáng ghép đường",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 53,
+      "speaker": "Bắp",
+      "text": "Bên kia có quán ăn, bên này chỉ có gió. Mình chọn nhầm sườn rồi.",
+      "action": "Bắp ngửi mùi đồ ăn từ sườn bên kia, bụng réo ầm ĩ.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Đèo Mây",
+      "props": [
+        "khóa kéo khổng lồ",
+        "xe đoàn phượt"
+      ],
+      "sfx": "còi xe đoàn",
+      "fx": "mây bay qua đèo",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 53,
+      "end": 62,
+      "speaker": "Tú",
+      "text": "Mình chạy xe nhảy qua bên kia được không?",
+      "action": "Tú lấy đà, Na giữ chặt yên xe, lắc đầu chỉ vực sâu.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Sườn đèo phía đông",
+      "props": [
+        "xe đoàn phượt",
+        "áo khoác núi"
+      ],
+      "sfx": "Khóa kéo xoẹt xoẹt",
+      "fx": "Răng khóa phát sáng",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 62,
+      "end": 71,
+      "speaker": "Bác trưởng đoàn",
+      "text": "Phải kéo khóa áo núi lại, ghép từng khúc cua một.",
+      "action": "Bác chỉ móc kéo khổng lồ ở đầu đèo, to bằng chiếc xe tải.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Sườn đèo phía đông",
+      "props": [
+        "áo khoác núi",
+        "Móc kéo xe"
+      ],
+      "sfx": "gió đèo vù vù",
+      "fx": "vệt sáng ghép đường",
+      "characters": [
+        "Bác trưởng đoàn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 71,
+      "end": 80,
+      "speaker": "Na",
+      "text": "Dùng móc kéo xe của đoàn, ghép lại từng răng khóa.",
+      "action": "Na buộc móc kéo vào xe dẫn đoàn, răng khóa đầu tiên kêu tách ghép lại.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Sườn đèo phía đông",
+      "props": [
+        "Móc kéo xe",
+        "khóa kéo khổng lồ"
+      ],
+      "sfx": "còi xe đoàn",
+      "fx": "mây bay qua đèo",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 80,
+      "end": 89,
+      "speaker": "Tú",
+      "text": "Kéo nào! Một khúc cua đã ghép xong!",
+      "action": "Đoàn xe cùng kéo, khúc cua đầu tiên liền lại, đường nối sáng lên.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Sườn đèo phía đông",
+      "props": [
+        "khóa kéo khổng lồ",
+        "xe đoàn phượt"
+      ],
+      "sfx": "Khóa kéo xoẹt xoẹt",
+      "fx": "Răng khóa phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 89,
+      "end": 98,
+      "speaker": "Bắp",
+      "text": "Kéo tiếp đi, mùi quán ăn gần hơn rồi!",
+      "action": "Bắp kéo phụ, răng khóa thứ hai, thứ ba lần lượt ghép, hai sườn gần lại.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Sườn đèo phía đông",
+      "props": [
+        "xe đoàn phượt",
+        "áo khoác núi"
+      ],
+      "sfx": "gió đèo vù vù",
+      "fx": "vệt sáng ghép đường",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 98,
+      "end": 107,
+      "speaker": "Na",
+      "text": "Còn ba răng nữa, nhưng núi lại nóng, khóa sắp tụt lại.",
+      "action": "Núi rung rung, khóa kéo kêu xoẹt, đoàn xe giữ chặt dây kéo.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Sườn đèo phía đông",
+      "props": [
+        "áo khoác núi",
+        "Móc kéo xe"
+      ],
+      "sfx": "còi xe đoàn",
+      "fx": "mây bay qua đèo",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 107,
+      "end": 116,
+      "speaker": "Tú",
+      "text": "Núi ơi, chịu khó một chút, đoàn qua xong núi cởi áo cũng được!",
+      "action": "Tú hét lên, núi ngừng rung, răng khóa tiếp theo ghép vào.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Sườn đèo phía tây",
+      "props": [
+        "Móc kéo xe",
+        "khóa kéo khổng lồ"
+      ],
+      "sfx": "Khóa kéo xoẹt xoẹt",
+      "fx": "Răng khóa phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 116,
+      "end": 125,
+      "speaker": "Bác trưởng đoàn",
+      "text": "Răng cuối cùng, cả đoàn cùng kéo nào!",
+      "action": "Cả đoàn kéo mạnh, khóa kéo đóng kín, đường đèo liền thành một dải.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Sườn đèo phía tây",
+      "props": [
+        "khóa kéo khổng lồ",
+        "xe đoàn phượt"
+      ],
+      "sfx": "gió đèo vù vù",
+      "fx": "vệt sáng ghép đường",
+      "characters": [
+        "Bác trưởng đoàn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 125,
+      "end": 134,
+      "speaker": "Na",
+      "text": "Ghép xong rồi, hai sườn đã nối lại thành đường đèo cũ.",
+      "action": "Đoàn xe hai bên gặp nhau giữa đèo, bắt tay, Bắp chạy thẳng tới quán ăn.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Sườn đèo phía tây",
+      "props": [
+        "xe đoàn phượt",
+        "áo khoác núi"
+      ],
+      "sfx": "còi xe đoàn",
+      "fx": "mây bay qua đèo",
+      "characters": [
+        "Na",
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 134,
+      "end": 143,
+      "speaker": "Tú",
+      "text": "Qua đèo thôi, lần này đi chậm để núi khỏi nóng.",
+      "action": "Đoàn xe chạy chậm qua đèo Mây, gió mát, khóa kéo nằm yên.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Sườn đèo phía tây",
+      "props": [
+        "áo khoác núi",
+        "Móc kéo xe"
+      ],
+      "sfx": "Khóa kéo xoẹt xoẹt",
+      "fx": "Răng khóa phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 143,
+      "end": 152,
+      "speaker": "Bác trưởng đoàn",
+      "text": "Cảm ơn các cháu, đèo Mây lại thông suốt rồi.",
+      "action": "Bác trưởng đoàn vẫy tay, núi rung nhẹ như đang cười.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Sườn đèo phía tây",
+      "props": [
+        "Móc kéo xe",
+        "khóa kéo khổng lồ"
+      ],
+      "sfx": "gió đèo vù vù",
+      "fx": "vệt sáng ghép đường",
+      "characters": [
+        "Bác trưởng đoàn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 152,
+      "end": 161,
+      "speaker": "Na",
+      "text": "Núi vừa hỏi gì thế Tú? Nghe như tiếng vọng trong túi áo.",
+      "action": "Tiếng núi vọng xuống: ai nhét cả trạm xăng vào túi áo thế, cả đoàn nhìn trạm xăng nhỏ xíu kẹt trong túi áo núi, cười ầm.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Sườn đèo phía tây",
+      "props": [
+        "khóa kéo khổng lồ",
+        "xe đoàn phượt"
+      ],
+      "sfx": "còi xe đoàn",
+      "fx": "mây bay qua đèo",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    }
+  ]
+}

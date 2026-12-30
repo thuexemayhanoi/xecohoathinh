@@ -1,0 +1,13 @@
+{
+  "id": "VFX-126",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh túi ngủ móc chìa xe (XE42)",
+  "tap": "XE42",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "bong-bong",
+  "seed": 74625,
+  "png": "VFX-126_vfx-hieu-ung-chot-hai-quanh-tui-ngu-moc-chia-xe-xe42.png",
+  "webm_alpha": "VFX-126_vfx-hieu-ung-chot-hai-quanh-tui-ngu-moc-chia-xe-xe42.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VFX-030",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh chiếc ô che xe của bà cụ (XE10)",
+  "tap": "XE10",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "sao-no",
+  "seed": 71073,
+  "png": "VFX-030_vfx-hieu-ung-chot-hai-quanh-chiec-o-che-xe-cua-ba-cu-xe10.png",
+  "webm_alpha": "VFX-030_vfx-hieu-ung-chot-hai-quanh-chiec-o-che-xe-cua-ba-cu-xe10.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

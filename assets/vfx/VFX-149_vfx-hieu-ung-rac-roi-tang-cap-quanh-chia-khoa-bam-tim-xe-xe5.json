@@ -1,0 +1,13 @@
+{
+  "id": "VFX-149",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh chìa khóa bấm tìm xe (XE50)",
+  "tap": "XE50",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "tia-lua",
+  "seed": 75476,
+  "png": "VFX-149_vfx-hieu-ung-rac-roi-tang-cap-quanh-chia-khoa-bam-tim-xe-xe5.png",
+  "webm_alpha": "VFX-149_vfx-hieu-ung-rac-roi-tang-cap-quanh-chia-khoa-bam-tim-xe-xe5.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

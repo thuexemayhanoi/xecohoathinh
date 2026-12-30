@@ -1,0 +1,387 @@
+{
+  "episode": "XE34",
+  "title": "Bảo hiểm thiên thạch",
+  "theme": "Phượt vũ trụ",
+  "place": "Gara quỹ đạo",
+  "rule": "Thiên thạch rơi trúng xe nào thì xe đó thành hành tinh mẹ.",
+  "duration_sec": 160,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 233,
+    "estimated_speech_sec": 89.6,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Nhân viên bảo hiểm vũ trụ"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Viên đá bé bằng hạt gạo đeo bám xe đòi đền kìa!",
+      "action": "Viên đá thiên thạch nhỏ xíu bám đèn pha xe Tú, giơ bảng đòi đền bé xíu.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Gara quỹ đạo",
+      "props": [
+        "Viên đá thiên thạch",
+        "đèn pha xe"
+      ],
+      "sfx": "Đá kêu lách cách",
+      "fx": "Đá quay quanh đèn như vệ tinh",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Nhân viên bảo hiểm vũ trụ",
+      "text": "Thiên thạch rơi trúng xe nào thì xe đó thành hành tinh mẹ.",
+      "action": "Nhân viên bảo hiểm mở hợp đồng, chỉ điều khoản hành tinh mẹ in chữ nhỏ.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Gara quỹ đạo",
+      "props": [
+        "đèn pha xe",
+        "quả cầu trưng bày"
+      ],
+      "sfx": "đèn pha bật tách",
+      "fx": "vệt sáng quỹ đạo",
+      "characters": [
+        "Nhân viên bảo hiểm vũ trụ",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Na",
+      "text": "Viên đá coi xe của cậu là hành tinh mẹ, nó sẽ quay quanh xe mãi.",
+      "action": "Viên đá bắt đầu quay vòng quanh đèn pha như vệ tinh nhỏ.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Gara quỹ đạo",
+      "props": [
+        "quả cầu trưng bày",
+        "hợp đồng bảo hiểm"
+      ],
+      "sfx": "máy gara ù ù",
+      "fx": "biển cấm đỗ",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Tú",
+      "text": "Một viên đá nhỏ quay quanh đèn thì cũng dễ thương mà.",
+      "action": "Tú nhìn viên đá quay đều, đèn pha sáng, đá lấp lánh như ngôi sao nhỏ.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Gara quỹ đạo",
+      "props": [
+        "hợp đồng bảo hiểm",
+        "Viên đá thiên thạch"
+      ],
+      "sfx": "Đá kêu lách cách",
+      "fx": "Đá quay quanh đèn như vệ tinh",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 43,
+      "speaker": "Bắp",
+      "text": "Đá con gọi họ hàng đến kìa, cả đàn đang bay tới.",
+      "action": "Từ xa, đàn đá thiên thạch bay tới gara, xếp hàng quanh xe Tú.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Gara quỹ đạo",
+      "props": [
+        "Viên đá thiên thạch",
+        "đèn pha xe"
+      ],
+      "sfx": "đèn pha bật tách",
+      "fx": "vệt sáng quỹ đạo",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 52,
+      "speaker": "Nhân viên bảo hiểm vũ trụ",
+      "text": "Đàn đá quay quanh đèn pha, gara sắp thành hệ hành tinh rồi.",
+      "action": "Cả đàn đá quay quanh đèn pha xe Tú, gara quỹ đạo sáng như bầu trời sao.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Gara quỹ đạo",
+      "props": [
+        "đèn pha xe",
+        "quả cầu trưng bày"
+      ],
+      "sfx": "máy gara ù ù",
+      "fx": "biển cấm đỗ",
+      "characters": [
+        "Tú",
+        "Nhân viên bảo hiểm vũ trụ"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 52,
+      "end": 61,
+      "speaker": "Na",
+      "text": "Đá càng đông, xe càng nặng, không bay về trạm được.",
+      "action": "Xe Tú lún xuống sàn gara, đàn đá quay nhanh dần, gió xoáy nhỏ nổi lên.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Sân gara vũ trụ",
+      "props": [
+        "quả cầu trưng bày",
+        "hợp đồng bảo hiểm"
+      ],
+      "sfx": "Đá kêu lách cách",
+      "fx": "Đá quay quanh đèn như vệ tinh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 61,
+      "end": 70,
+      "speaker": "Tú",
+      "text": "Đá ơi, xe mình không phải hành tinh, mình chỉ là xe máy thôi!",
+      "action": "Đàn đá lắc lư từ chối, vẫn quay quanh đèn pha, kêu lách cách.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Sân gara vũ trụ",
+      "props": [
+        "hợp đồng bảo hiểm",
+        "Viên đá thiên thạch"
+      ],
+      "sfx": "đèn pha bật tách",
+      "fx": "vệt sáng quỹ đạo",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 70,
+      "end": 79,
+      "speaker": "Bắp",
+      "text": "Hay mình tắt đèn pha, đá không thấy hành tinh mẹ nữa?",
+      "action": "Tú tắt đèn, đàn đá vẫn quay quanh vị trí đèn, không chịu rời đi.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Sân gara vũ trụ",
+      "props": [
+        "Viên đá thiên thạch",
+        "đèn pha xe"
+      ],
+      "sfx": "máy gara ù ù",
+      "fx": "biển cấm đỗ",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 79,
+      "end": 88,
+      "speaker": "Na",
+      "text": "Đá bám theo ánh đèn. Gắn đèn lên quả cầu trưng bày cho đàn đá có nhà mới.",
+      "action": "Na chỉ quả cầu trưng bày hành tinh trong gara, to tròn, sáng bóng.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Sân gara vũ trụ",
+      "props": [
+        "đèn pha xe",
+        "quả cầu trưng bày"
+      ],
+      "sfx": "Đá kêu lách cách",
+      "fx": "Đá quay quanh đèn như vệ tinh",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 88,
+      "end": 97,
+      "speaker": "Tú",
+      "text": "Gắn đèn pha lên quả cầu, đàn đá sẽ quay quanh quả cầu.",
+      "action": "Tú tháo đèn pha gắn lên quả cầu, đàn đá chuyển hướng quay quanh nhà mới.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Sân gara vũ trụ",
+      "props": [
+        "quả cầu trưng bày",
+        "hợp đồng bảo hiểm"
+      ],
+      "sfx": "đèn pha bật tách",
+      "fx": "vệt sáng quỹ đạo",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 97,
+      "end": 106,
+      "speaker": "Nhân viên bảo hiểm vũ trụ",
+      "text": "Hợp đồng chuyển nhượng hành tinh mẹ hoàn tất, ký tên nào.",
+      "action": "Nhân viên đưa hợp đồng, Tú ký, đàn đá quay quanh quả cầu đều đặn.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Sân gara vũ trụ",
+      "props": [
+        "hợp đồng bảo hiểm",
+        "Viên đá thiên thạch"
+      ],
+      "sfx": "máy gara ù ù",
+      "fx": "biển cấm đỗ",
+      "characters": [
+        "Tú",
+        "Nhân viên bảo hiểm vũ trụ"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 106,
+      "end": 115,
+      "speaker": "Bắp",
+      "text": "Quả cầu có vệ tinh đá quay quanh, đẹp như hành tinh thật.",
+      "action": "Đàn đá quay quanh quả cầu trưng bày, gara sáng lấp lánh, khách tham quan trầm trồ.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Khu trưng bày hành tinh",
+      "props": [
+        "Viên đá thiên thạch",
+        "đèn pha xe"
+      ],
+      "sfx": "Đá kêu lách cách",
+      "fx": "Đá quay quanh đèn như vệ tinh",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 115,
+      "end": 124,
+      "speaker": "Na",
+      "text": "Xe của cậu nhẹ rồi, bay về trạm được rồi đấy.",
+      "action": "Tú gắn đèn pha dự phòng, nổ máy, xe nhẹ nhàng rời sàn gara.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Khu trưng bày hành tinh",
+      "props": [
+        "đèn pha xe",
+        "quả cầu trưng bày"
+      ],
+      "sfx": "đèn pha bật tách",
+      "fx": "vệt sáng quỹ đạo",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 124,
+      "end": 133,
+      "speaker": "Tú",
+      "text": "Tạm biệt đàn đá, ở nhà mới ngoan nhé!",
+      "action": "Đàn đá vẫy bằng cách nhấp nháy ánh sáng, quả cầu quay chậm rãi.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Khu trưng bày hành tinh",
+      "props": [
+        "quả cầu trưng bày",
+        "hợp đồng bảo hiểm"
+      ],
+      "sfx": "máy gara ù ù",
+      "fx": "biển cấm đỗ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 133,
+      "end": 142,
+      "speaker": "Nhân viên bảo hiểm vũ trụ",
+      "text": "Bảo hiểm thiên thạch lần sau nhớ mua gói hành tinh mẹ nhé.",
+      "action": "Nhân viên vẫy tay, Tú gật đầu, đoàn rời gara quỹ đạo.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Khu trưng bày hành tinh",
+      "props": [
+        "hợp đồng bảo hiểm",
+        "Viên đá thiên thạch"
+      ],
+      "sfx": "Đá kêu lách cách",
+      "fx": "Đá quay quanh đèn như vệ tinh",
+      "characters": [
+        "Tú",
+        "Nhân viên bảo hiểm vũ trụ"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 142,
+      "end": 151,
+      "speaker": "Bắp",
+      "text": "Quả cầu mọc biển gì thế kia, chữ nhỏ quá mình đọc không rõ.",
+      "action": "Trên quả cầu, một tấm biển nhỏ hiện ra giữa đàn đá quay quanh.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Khu trưng bày hành tinh",
+      "props": [
+        "Viên đá thiên thạch",
+        "đèn pha xe"
+      ],
+      "sfx": "đèn pha bật tách",
+      "fx": "vệt sáng quỹ đạo",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 151,
+      "end": 160,
+      "speaker": "Na",
+      "text": "Biển ghi: cấm đỗ vệ tinh. Đàn đá biết giữ trật tự rồi đấy.",
+      "action": "Cả nhóm cười, đàn đá xếp hàng ngay ngắn quanh quả cầu, không chen lấn nữa.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Khu trưng bày hành tinh",
+      "props": [
+        "đèn pha xe",
+        "quả cầu trưng bày"
+      ],
+      "sfx": "máy gara ù ù",
+      "fx": "biển cấm đỗ",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    }
+  ]
+}

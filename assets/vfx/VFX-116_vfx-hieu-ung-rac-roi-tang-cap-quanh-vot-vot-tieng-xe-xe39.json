@@ -1,0 +1,13 @@
+{
+  "id": "VFX-116",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh vợt vớt tiếng xe (XE39)",
+  "tap": "XE39",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "dau-hoi-than",
+  "seed": 74255,
+  "png": "VFX-116_vfx-hieu-ung-rac-roi-tang-cap-quanh-vot-vot-tieng-xe-xe39.png",
+  "webm_alpha": "VFX-116_vfx-hieu-ung-rac-roi-tang-cap-quanh-vot-vot-tieng-xe-xe39.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

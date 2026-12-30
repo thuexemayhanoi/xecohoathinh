@@ -1,0 +1,13 @@
+{
+  "id": "VFX-130",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh ổ sạc muỗi cắm vòi (XE44)",
+  "tap": "XE44",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "tia-lua",
+  "seed": 74773,
+  "png": "VFX-130_vfx-hieu-ung-luat-kich-hoat-quanh-o-sac-muoi-cam-voi-xe44.png",
+  "webm_alpha": "VFX-130_vfx-hieu-ung-luat-kich-hoat-quanh-o-sac-muoi-cam-voi-xe44.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

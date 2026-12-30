@@ -1,0 +1,13 @@
+{
+  "id": "VFX-056",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh lát sương thái dày (XE19)",
+  "tap": "XE19",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "dau-hoi-than",
+  "seed": 72035,
+  "png": "VFX-056_vfx-hieu-ung-rac-roi-tang-cap-quanh-lat-suong-thai-day-xe19.png",
+  "webm_alpha": "VFX-056_vfx-hieu-ung-rac-roi-tang-cap-quanh-lat-suong-thai-day-xe19.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

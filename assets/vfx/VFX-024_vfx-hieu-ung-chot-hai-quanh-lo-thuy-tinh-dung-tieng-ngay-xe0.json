@@ -1,0 +1,13 @@
+{
+  "id": "VFX-024",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh lọ thủy tinh đựng tiếng ngáy (XE08)",
+  "tap": "XE08",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "confetti",
+  "seed": 70851,
+  "png": "VFX-024_vfx-hieu-ung-chot-hai-quanh-lo-thuy-tinh-dung-tieng-ngay-xe0.png",
+  "webm_alpha": "VFX-024_vfx-hieu-ung-chot-hai-quanh-lo-thuy-tinh-dung-tieng-ngay-xe0.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

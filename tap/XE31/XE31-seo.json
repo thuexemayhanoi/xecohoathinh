@@ -1,0 +1,120 @@
+{
+  "episode": "XE31",
+  "language": "vi",
+  "duration_sec": 161,
+  "title_options": [
+    "Vá lốp trên Mặt Trăng | Xe Cộ Hoạt Hình XE31",
+    "Tú và chiếc xe trên mũ: Vá lốp trên Mặt Trăng",
+    "Vá lốp trên Mặt Trăng — Tú, Na và Bắp đi phượt kỳ ảo"
+  ],
+  "description": "Lỗ thủng bay khỏi lốp, dính vào mũ Tú. Ở đây lỗ thủng có thể bóc ra như miếng dán. Tú cùng Na (và Bắp mê ăn) gỡ rối ra sao? Xem tập XE31 «Vá lốp trên Mặt Trăng» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "vá lốp trên mặt trăng",
+    "phượt vũ trụ",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "VÁ LỐP TRÊN MẶT TRĂNG",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Ở đây lỗ thủng có thể bóc ra như miếng dán.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1: Tú"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2: Chủ trạm trăng"
+    },
+    {
+      "time": "0:11",
+      "label": "Cảnh 3: Tú"
+    },
+    {
+      "time": "0:20",
+      "label": "Cảnh 4: Na"
+    },
+    {
+      "time": "0:30",
+      "label": "Cảnh 5: Bắp"
+    },
+    {
+      "time": "0:39",
+      "label": "Cảnh 6: Tú"
+    },
+    {
+      "time": "0:49",
+      "label": "Cảnh 7: Chủ trạm trăng"
+    },
+    {
+      "time": "0:58",
+      "label": "Cảnh 8: Na"
+    },
+    {
+      "time": "1:08",
+      "label": "Cảnh 9: Tú"
+    },
+    {
+      "time": "1:18",
+      "label": "Cảnh 10: Bắp"
+    },
+    {
+      "time": "1:27",
+      "label": "Cảnh 11: Chủ trạm trăng"
+    },
+    {
+      "time": "1:37",
+      "label": "Cảnh 12: Tú"
+    },
+    {
+      "time": "1:46",
+      "label": "Cảnh 13: Na"
+    },
+    {
+      "time": "1:56",
+      "label": "Cảnh 14: Bắp"
+    },
+    {
+      "time": "2:05",
+      "label": "Cảnh 15: Bắp"
+    },
+    {
+      "time": "2:14",
+      "label": "Cảnh 16: Tú"
+    },
+    {
+      "time": "2:23",
+      "label": "Cảnh 17: Tú"
+    },
+    {
+      "time": "2:33",
+      "label": "Cảnh 18: Chủ trạm trăng"
+    }
+  ],
+  "files": {
+    "mp4": "XE31.mp4",
+    "srt": "XE31.srt",
+    "thumbnail": "XE31.jpg",
+    "seo_json": "XE31-seo.json",
+    "qa": "QA.md",
+    "contact_sheet": "QA-contact8.jpg",
+    "script_json": "kich-ban/XE31.json",
+    "engine": "engine/render_xe31.py"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON từ seo/XE31.json, chapters đủ 18 cảnh; không bịa số liệu tìm kiếm/CTR; khai báo made-for-kids/AI vẫn null chờ Tu",
+  "voice_status": "HOLD — chờ TTS tiếng Việt mux sau theo SRT (18 câu, start+0,25s); bản này nhạc NHAC-031 + SFX-121..124 + synth, phụ đề đốt; chưa có giọng thoại"
+}

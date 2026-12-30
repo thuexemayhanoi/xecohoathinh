@@ -1,0 +1,13 @@
+{
+  "id": "VFX-107",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh màn hình GPS bụng đói (XE36)",
+  "tap": "XE36",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "tia-lua",
+  "seed": 73922,
+  "png": "VFX-107_vfx-hieu-ung-rac-roi-tang-cap-quanh-man-hinh-gps-bung-doi-xe.png",
+  "webm_alpha": "VFX-107_vfx-hieu-ung-rac-roi-tang-cap-quanh-man-hinh-gps-bung-doi-xe.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

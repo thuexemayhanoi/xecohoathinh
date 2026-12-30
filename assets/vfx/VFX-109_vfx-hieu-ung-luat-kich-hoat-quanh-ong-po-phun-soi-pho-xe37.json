@@ -1,0 +1,13 @@
+{
+  "id": "VFX-109",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh ống pô phun sợi phở (XE37)",
+  "tap": "XE37",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "giot-nuoc",
+  "seed": 73996,
+  "png": "VFX-109_vfx-hieu-ung-luat-kich-hoat-quanh-ong-po-phun-soi-pho-xe37.png",
+  "webm_alpha": "VFX-109_vfx-hieu-ung-luat-kich-hoat-quanh-ong-po-phun-soi-pho-xe37.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

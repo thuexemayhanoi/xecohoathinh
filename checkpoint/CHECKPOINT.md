@@ -12,3 +12,4 @@
 - XE01 trọn 168s QA hình/nhạc/SRT 7.8 PASS, giọng HOLD chờ TTS (edge-tts bị proxy chặn SSL, VieNeu chưa cài). Push 6eec255. MP4 local tap/XE01/XE01.mp4 52.6MB.
 - Đang chạy: thư viện SFX200/nhạc60+30/VFX150 + thử VieNeu; dựng XE06, XE12.
 - Tiếp theo: XE16,21,28,31,36,41,47 rồi lô 5; kịch bản 40 tập còn lại; mux giọng khi TTS chạy.
+- XE06 164s QA 7.7, XE12 165s QA 7.8 (giọng HOLD lúc dựng). Thư viện SFX200/nhạc60+30/VFX150 QA máy >=8, VieNeu-TTS chạy CPU, đang mux giọng XE01/XE12. Push XE06 text hết hạn thẻ phê duyệt, chưa lên GitHub, chờ Tu canh thẻ mới đẩy lại (file local đủ).

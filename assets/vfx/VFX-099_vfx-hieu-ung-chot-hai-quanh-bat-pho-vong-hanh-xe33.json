@@ -1,0 +1,13 @@
+{
+  "id": "VFX-099",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh bát phở vòng hành (XE33)",
+  "tap": "XE33",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "lua-hai",
+  "seed": 73626,
+  "png": "VFX-099_vfx-hieu-ung-chot-hai-quanh-bat-pho-vong-hanh-xe33.png",
+  "webm_alpha": "VFX-099_vfx-hieu-ung-chot-hai-quanh-bat-pho-vong-hanh-xe33.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

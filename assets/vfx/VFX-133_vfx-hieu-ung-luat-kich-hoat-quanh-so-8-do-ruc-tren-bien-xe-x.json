@@ -1,0 +1,13 @@
+{
+  "id": "VFX-133",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh số 8 đỏ rực trên biển xe (XE45)",
+  "tap": "XE45",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "giot-nuoc",
+  "seed": 74884,
+  "png": "VFX-133_vfx-hieu-ung-luat-kich-hoat-quanh-so-8-do-ruc-tren-bien-xe-x.png",
+  "webm_alpha": "VFX-133_vfx-hieu-ung-luat-kich-hoat-quanh-so-8-do-ruc-tren-bien-xe-x.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

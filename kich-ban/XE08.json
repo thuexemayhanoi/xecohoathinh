@@ -1,0 +1,388 @@
+{
+  "episode": "XE08",
+  "title": "Cọc một tiếng ngáy",
+  "theme": "Tiệm thuê xe",
+  "place": "Nhà nghỉ",
+  "rule": "Muốn thuê xe đêm phải gửi lại tiếng ngáy.",
+  "duration_sec": 158,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 199,
+    "estimated_speech_sec": 76.5,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Chủ tiệm"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Chủ tiệm đang kéo tiếng ngáy vào lọ kìa!",
+      "action": "Chủ tiệm cầm phễu hứng tiếng ngáy của khách, đóng vào lọ thủy tinh rung rung.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Nhà nghỉ kiêm tiệm thuê xe",
+      "props": [
+        "Lọ thủy tinh",
+        "chìa khóa xe"
+      ],
+      "sfx": "Tiếng ngáy khò khò",
+      "fx": "Sóng âm trong lọ",
+      "characters": [
+        "Tú",
+        "Chủ tiệm"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Chủ tiệm",
+      "text": "Muốn thuê xe đêm ở đây phải gửi lại tiếng ngáy làm cọc.",
+      "action": "Chủ tiệm xếp lọ ngáy lên kệ, mỗi lọ dán tên khách, lọ nào cũng khò khò.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Nhà nghỉ kiêm tiệm thuê xe",
+      "props": [
+        "chìa khóa xe",
+        "đèn pin"
+      ],
+      "sfx": "nắp lọ kêu tách",
+      "fx": "bong bóng tiếng ngáy",
+      "characters": [
+        "Chủ tiệm",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Na",
+      "text": "Cọc tiếng ngáy để khách không chạy xe xuyên đêm không ngủ.",
+      "action": "Na đọc bảng nội quy, Tú gật gù rồi ngáp theo tiếng ngáy trong lọ.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Nhà nghỉ kiêm tiệm thuê xe",
+      "props": [
+        "đèn pin",
+        "sổ gửi đồ"
+      ],
+      "sfx": "tiếng pô xe",
+      "fx": "vệt sáng âm thanh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 32,
+      "speaker": "Tú",
+      "text": "Cháu gửi tiếng ngáy, thuê xe một đêm ạ!",
+      "action": "Tú ngáy một tiếng thật to vào phễu, lọ của Tú rung mạnh nhất kệ.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Nhà nghỉ kiêm tiệm thuê xe",
+      "props": [
+        "sổ gửi đồ",
+        "Lọ thủy tinh"
+      ],
+      "sfx": "Tiếng ngáy khò khò",
+      "fx": "Sóng âm trong lọ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 32,
+      "end": 41,
+      "speaker": "Chủ tiệm",
+      "text": "Nhận xe đi, sáng mai trả xe nhận lại tiếng ngáy.",
+      "action": "Chủ tiệm trao chìa khóa, Tú dắt xe ra sân, mắt vẫn lim dim.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Nhà nghỉ kiêm tiệm thuê xe",
+      "props": [
+        "Lọ thủy tinh",
+        "chìa khóa xe"
+      ],
+      "sfx": "nắp lọ kêu tách",
+      "fx": "bong bóng tiếng ngáy",
+      "characters": [
+        "Tú",
+        "Chủ tiệm"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 41,
+      "end": 50,
+      "speaker": "Na",
+      "text": "Sáng rồi, trả xe thôi, nhận lại tiếng ngáy của cậu nào.",
+      "action": "Trời sáng, Tú trả xe, chủ tiệm lấy một lọ trên kệ đưa cho Tú.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Nhà nghỉ kiêm tiệm thuê xe",
+      "props": [
+        "chìa khóa xe",
+        "đèn pin"
+      ],
+      "sfx": "tiếng pô xe",
+      "fx": "vệt sáng âm thanh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 50,
+      "end": 59,
+      "speaker": "Tú",
+      "text": "Sao tiếng ngáy này rung cả cửa kính thế này?",
+      "action": "Tú mở lọ, tiếng ngáy ầm ầm làm cửa kính rung, Na bịt tai.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Quầy gửi tiếng ngáy",
+      "props": [
+        "đèn pin",
+        "sổ gửi đồ"
+      ],
+      "sfx": "Tiếng ngáy khò khò",
+      "fx": "Sóng âm trong lọ",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 59,
+      "end": 68,
+      "speaker": "Chủ tiệm",
+      "text": "Chết, ta đưa nhầm lọ của ông khách phòng cuối rồi!",
+      "action": "Chủ tiệm nhìn kệ lọ không nhãn, cả chục lọ cùng khò khò một lúc.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Quầy gửi tiếng ngáy",
+      "props": [
+        "sổ gửi đồ",
+        "Lọ thủy tinh"
+      ],
+      "sfx": "nắp lọ kêu tách",
+      "fx": "bong bóng tiếng ngáy",
+      "characters": [
+        "Chủ tiệm",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 68,
+      "end": 77,
+      "speaker": "Na",
+      "text": "Phải phát thử từng lọ cho khách nhận tiếng của mình.",
+      "action": "Na xếp khách thành hàng, mỗi người nghe thử một lọ rồi lắc đầu hoặc gật đầu.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Quầy gửi tiếng ngáy",
+      "props": [
+        "Lọ thủy tinh",
+        "chìa khóa xe"
+      ],
+      "sfx": "tiếng pô xe",
+      "fx": "vệt sáng âm thanh",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 77,
+      "end": 86,
+      "speaker": "Tú",
+      "text": "Lọ này ngáy như kéo cưa, của anh thợ mộc đúng không?",
+      "action": "Anh thợ mộc gật đầu nhận lọ, tiếng ngáy kéo cưa vang lên rồi tắt khi đóng nắp.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Quầy gửi tiếng ngáy",
+      "props": [
+        "chìa khóa xe",
+        "đèn pin"
+      ],
+      "sfx": "Tiếng ngáy khò khò",
+      "fx": "Sóng âm trong lọ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 86,
+      "end": 95,
+      "speaker": "Bắp",
+      "text": "Lọ này ngáy mùi bánh nướng, chắc của mình!",
+      "action": "Bắp ôm lọ ngáy phập phồng như bụng đói, chủ tiệm gật đầu.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Quầy gửi tiếng ngáy",
+      "props": [
+        "đèn pin",
+        "sổ gửi đồ"
+      ],
+      "sfx": "nắp lọ kêu tách",
+      "fx": "bong bóng tiếng ngáy",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 95,
+      "end": 104,
+      "speaker": "Na",
+      "text": "Còn hai lọ cuối: một của Tú, một của ông chủ tiệm.",
+      "action": "Hai lọ rung giống hệt nhau, Tú và chủ tiệm nhìn nhau phân vân.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Quầy gửi tiếng ngáy",
+      "props": [
+        "sổ gửi đồ",
+        "Lọ thủy tinh"
+      ],
+      "sfx": "tiếng pô xe",
+      "fx": "vệt sáng âm thanh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 104,
+      "end": 113,
+      "speaker": "Tú",
+      "text": "Cháu mở lọ này nhé, nghe quen quen...",
+      "action": "Tú mở lọ, tiếng ngáy của chính mình vang lên, chỏm tóc dựng rung theo nhịp.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Sân nhà nghỉ",
+      "props": [
+        "Lọ thủy tinh",
+        "chìa khóa xe"
+      ],
+      "sfx": "Tiếng ngáy khò khò",
+      "fx": "Sóng âm trong lọ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 113,
+      "end": 122,
+      "speaker": "Chủ tiệm",
+      "text": "Vậy lọ còn lại là của ta, để ta mở thử xem.",
+      "action": "Chủ tiệm mở lọ cuối, thay vì tiếng ngáy, tiếng pô xe nổ ầm ầm vang khắp sân.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Sân nhà nghỉ",
+      "props": [
+        "chìa khóa xe",
+        "đèn pin"
+      ],
+      "sfx": "nắp lọ kêu tách",
+      "fx": "bong bóng tiếng ngáy",
+      "characters": [
+        "Chủ tiệm",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 122,
+      "end": 131,
+      "speaker": "Na",
+      "text": "Ông cất nhầm tiếng pô vào lọ ngáy rồi!",
+      "action": "Cả sân cười, xe trên mũ Tú kêu bip theo nhịp pô, chủ tiệm gãi đầu.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Sân nhà nghỉ",
+      "props": [
+        "đèn pin",
+        "sổ gửi đồ"
+      ],
+      "sfx": "tiếng pô xe",
+      "fx": "vệt sáng âm thanh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 131,
+      "end": 140,
+      "speaker": "Tú",
+      "text": "Hèn gì đêm qua xe cháu kêu khò khò suốt đường.",
+      "action": "Tú nhớ lại chuyến xe đêm, tiếng máy ngáy đều đều trong bong bóng hồi tưởng.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Sân nhà nghỉ",
+      "props": [
+        "sổ gửi đồ",
+        "Lọ thủy tinh"
+      ],
+      "sfx": "Tiếng ngáy khò khò",
+      "fx": "Sóng âm trong lọ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 140,
+      "end": 149,
+      "speaker": "Chủ tiệm",
+      "text": "Từ nay ta dán nhãn từng lọ, không cất nhầm nữa.",
+      "action": "Chủ tiệm dán nhãn mới, Tú nhận lại đúng tiếng ngáy, ngáp một cái thật sảng khoái.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Sân nhà nghỉ",
+      "props": [
+        "Lọ thủy tinh",
+        "chìa khóa xe"
+      ],
+      "sfx": "nắp lọ kêu tách",
+      "fx": "bong bóng tiếng ngáy",
+      "characters": [
+        "Tú",
+        "Chủ tiệm"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 149,
+      "end": 158,
+      "speaker": "Bắp",
+      "text": "Còn lọ tiếng pô thì cho mình mượn, sáng mai khỏi cần đồng hồ báo thức!",
+      "action": "Bắp ôm lọ pô, chủ tiệm lắc đầu cười, cả nhóm bịt tai trước khi Bắp mở nắp.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Sân nhà nghỉ",
+      "props": [
+        "chìa khóa xe",
+        "đèn pin"
+      ],
+      "sfx": "tiếng pô xe",
+      "fx": "vệt sáng âm thanh",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    }
+  ]
+}

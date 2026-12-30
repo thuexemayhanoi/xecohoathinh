@@ -1,0 +1,13 @@
+{
+  "id": "VFX-064",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh bong bóng ợ của xe trên mũ (XE22)",
+  "tap": "XE22",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "giot-nuoc",
+  "seed": 72331,
+  "png": "VFX-064_vfx-hieu-ung-luat-kich-hoat-quanh-bong-bong-o-cua-xe-tren-mu.png",
+  "webm_alpha": "VFX-064_vfx-hieu-ung-luat-kich-hoat-quanh-bong-bong-o-cua-xe-tren-mu.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

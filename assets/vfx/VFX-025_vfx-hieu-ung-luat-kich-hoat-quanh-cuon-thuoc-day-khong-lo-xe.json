@@ -1,0 +1,13 @@
+{
+  "id": "VFX-025",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh cuộn thước dây khổng lồ (XE09)",
+  "tap": "XE09",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "tia-set",
+  "seed": 70888,
+  "png": "VFX-025_vfx-hieu-ung-luat-kich-hoat-quanh-cuon-thuoc-day-khong-lo-xe.png",
+  "webm_alpha": "VFX-025_vfx-hieu-ung-luat-kich-hoat-quanh-cuon-thuoc-day-khong-lo-xe.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

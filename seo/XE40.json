@@ -1,0 +1,64 @@
+{
+  "episode": "XE40",
+  "language": "vi",
+  "duration_sec": 166,
+  "title_options": [
+    "Cà phê làm xe thức trắng | Xe Cộ Hoạt Hình XE40",
+    "Tú và chiếc xe trên mũ: Cà phê làm xe thức trắng",
+    "Cà phê làm xe thức trắng — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Ba giờ sáng, xe tự lau từng nan hoa. Một giọt cà phê khiến xe làm hết việc ghi trong lịch trình ngay đêm đó. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE40 «Cà phê làm xe thức trắng» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "cà phê làm xe thức trắng",
+    "ẩm thực dọc đường",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "CÀ PHÊ LÀM XE THỨC TRẮNG",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Một giọt cà phê khiến xe làm hết việc ghi trong lịch trình ngay đêm đó.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4"
+    },
+    {
+      "time": "0:33",
+      "label": "Cảnh 5"
+    }
+  ],
+  "files": {
+    "mp4": "XE40.mp4",
+    "srt": "XE40.srt",
+    "thumbnail": "XE40.jpg",
+    "script_json": "kich-ban/XE40.json",
+    "mp4_giong": "XE40-giong.mp4"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR"
+}

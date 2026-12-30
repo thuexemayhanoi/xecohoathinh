@@ -1,0 +1,13 @@
+{
+  "id": "VFX-005",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh quán bánh đầu ngõ (XE02)",
+  "tap": "XE02",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "bui-banh-xe",
+  "seed": 70148,
+  "png": "VFX-005_vfx-hieu-ung-rac-roi-tang-cap-quanh-quan-banh-dau-ngo-xe02.png",
+  "webm_alpha": "VFX-005_vfx-hieu-ung-rac-roi-tang-cap-quanh-quan-banh-dau-ngo-xe02.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

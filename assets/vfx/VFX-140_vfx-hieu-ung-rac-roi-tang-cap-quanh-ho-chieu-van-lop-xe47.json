@@ -1,0 +1,13 @@
+{
+  "id": "VFX-140",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh hộ chiếu vân lốp (XE47)",
+  "tap": "XE47",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "khoi-puff",
+  "seed": 75143,
+  "png": "VFX-140_vfx-hieu-ung-rac-roi-tang-cap-quanh-ho-chieu-van-lop-xe47.png",
+  "webm_alpha": "VFX-140_vfx-hieu-ung-rac-roi-tang-cap-quanh-ho-chieu-van-lop-xe47.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

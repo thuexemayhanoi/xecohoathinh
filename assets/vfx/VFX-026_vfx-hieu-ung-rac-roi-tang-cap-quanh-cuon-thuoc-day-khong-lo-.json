@@ -1,0 +1,13 @@
+{
+  "id": "VFX-026",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh cuộn thước dây khổng lồ (XE09)",
+  "tap": "XE09",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "bui-banh-xe",
+  "seed": 70925,
+  "png": "VFX-026_vfx-hieu-ung-rac-roi-tang-cap-quanh-cuon-thuoc-day-khong-lo-.png",
+  "webm_alpha": "VFX-026_vfx-hieu-ung-rac-roi-tang-cap-quanh-cuon-thuoc-day-khong-lo-.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

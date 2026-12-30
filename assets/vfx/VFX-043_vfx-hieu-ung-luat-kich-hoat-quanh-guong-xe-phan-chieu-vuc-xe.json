@@ -1,0 +1,13 @@
+{
+  "id": "VFX-043",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh gương xe phản chiếu vực (XE15)",
+  "tap": "XE15",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "giot-nuoc",
+  "seed": 71554,
+  "png": "VFX-043_vfx-hieu-ung-luat-kich-hoat-quanh-guong-xe-phan-chieu-vuc-xe.png",
+  "webm_alpha": "VFX-043_vfx-hieu-ung-luat-kich-hoat-quanh-guong-xe-phan-chieu-vuc-xe.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

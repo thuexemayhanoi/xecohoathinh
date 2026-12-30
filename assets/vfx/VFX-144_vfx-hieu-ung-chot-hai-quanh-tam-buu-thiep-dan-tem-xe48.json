@@ -1,0 +1,13 @@
+{
+  "id": "VFX-144",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh tấm bưu thiếp dán tem (XE48)",
+  "tap": "XE48",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "confetti",
+  "seed": 75291,
+  "png": "VFX-144_vfx-hieu-ung-chot-hai-quanh-tam-buu-thiep-dan-tem-xe48.png",
+  "webm_alpha": "VFX-144_vfx-hieu-ung-chot-hai-quanh-tam-buu-thiep-dan-tem-xe48.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

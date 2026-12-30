@@ -1,0 +1,394 @@
+{
+  "episode": "XE42",
+  "title": "Túi ngủ chở khách đi lạc",
+  "theme": "Cắm trại",
+  "place": "Rừng thông",
+  "rule": "Túi ngủ đi theo nơi chủ mơ thấy nếu móc vào chìa xe.",
+  "duration_sec": 162,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 235,
+    "estimated_speech_sec": 90.4,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Em út của Tú"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Mình ngủ dậy thấy mình xếp hàng ở bến xe kìa!",
+      "action": "Tú chui ra khỏi túi ngủ, thấy mình đang xếp hàng ở bến xe, lều trại phía sau.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Rừng thông",
+      "props": [
+        "Túi ngủ",
+        "chìa khóa xe"
+      ],
+      "sfx": "Tiếng nổ máy quen thuộc",
+      "fx": "Bong bóng giấc mơ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Túi ngủ đi theo nơi chủ mơ thấy nếu móc vào chìa xe.",
+      "action": "Na chỉ móc túi ngủ gắn vào chìa khóa xe Tú, vệt sáng giấc mơ còn vương.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Rừng thông",
+      "props": [
+        "chìa khóa xe",
+        "lều trại"
+      ],
+      "sfx": "gió rừng thông",
+      "fx": "vệt sáng đường mơ",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Tú",
+      "text": "Đêm qua mình mơ đi bến xe đón bạn, túi ngủ chở mình tới đây luôn.",
+      "action": "Tú ôm túi ngủ, người xếp hàng nhìn cậu ngơ ngác, xe máy đậu cạnh lều.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Rừng thông",
+      "props": [
+        "lều trại",
+        "xe đồ chơi"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "sao đêm rừng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Bắp",
+      "text": "Mình mơ đi ăn tiệc, sao túi ngủ không chở mình tới bàn tiệc?",
+      "action": "Bắp kiểm tra móc túi ngủ của mình: chưa móc vào chìa xe nên nằm yên.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Rừng thông",
+      "props": [
+        "xe đồ chơi",
+        "Túi ngủ"
+      ],
+      "sfx": "Tiếng nổ máy quen thuộc",
+      "fx": "Bong bóng giấc mơ",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 43,
+      "speaker": "Na",
+      "text": "Móc túi ngủ vào chìa xe là mơ đâu đi đó, nguy hiểm lắm.",
+      "action": "Na tháo móc túi ngủ khỏi chìa xe Tú, cất chìa vào hộp riêng.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Rừng thông",
+      "props": [
+        "Túi ngủ",
+        "chìa khóa xe"
+      ],
+      "sfx": "gió rừng thông",
+      "fx": "vệt sáng đường mơ",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 53,
+      "speaker": "Tú",
+      "text": "Đêm nay cắm trại rừng thông, mọi người đừng mơ đi xa nhé.",
+      "action": "Đoàn dựng lều rừng thông, Tú dặn cả nhóm mơ gần thôi, Bắp gật đầu.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Rừng thông",
+      "props": [
+        "chìa khóa xe",
+        "lều trại"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "sao đêm rừng",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 53,
+      "end": 63,
+      "speaker": "Bắp",
+      "text": "Mình mơ lên núi ăn bánh, Na mơ đi biển, chắc không sao đâu.",
+      "action": "Đêm xuống, lều trại rung rung, hai túi ngủ của Na và Bắp kéo hai phía.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Bãi trại rừng thông",
+      "props": [
+        "lều trại",
+        "xe đồ chơi"
+      ],
+      "sfx": "Tiếng nổ máy quen thuộc",
+      "fx": "Bong bóng giấc mơ",
+      "characters": [
+        "Na",
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 63,
+      "end": 72,
+      "speaker": "Na",
+      "text": "Túi ngủ của mình kéo về phía biển, của Bắp kéo lên núi!",
+      "action": "Lều bị kéo căng hai phía, Tú giữ cột lều, túi ngủ trượt dần ra cửa lều.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Bãi trại rừng thông",
+      "props": [
+        "xe đồ chơi",
+        "Túi ngủ"
+      ],
+      "sfx": "gió rừng thông",
+      "fx": "vệt sáng đường mơ",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 72,
+      "end": 81,
+      "speaker": "Tú",
+      "text": "Lều sắp rách rồi, hai cậu mơ cùng một nơi đi!",
+      "action": "Tú hét trong mơ, Na và Bắp vẫn ngủ say, lều căng như dây đàn.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Bãi trại rừng thông",
+      "props": [
+        "Túi ngủ",
+        "chìa khóa xe"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "sao đêm rừng",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 81,
+      "end": 90,
+      "speaker": "Bắp",
+      "text": "Trong mơ mình đang leo núi, bánh trên đỉnh ngon lắm.",
+      "action": "Bắp nói mớ, túi ngủ kéo mạnh hơn, cọc lều bật khỏi đất.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Bãi trại rừng thông",
+      "props": [
+        "chìa khóa xe",
+        "lều trại"
+      ],
+      "sfx": "Tiếng nổ máy quen thuộc",
+      "fx": "Bong bóng giấc mơ",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 90,
+      "end": 99,
+      "speaker": "Na",
+      "text": "Mở tiếng nổ máy quen thuộc để cả nhóm cùng mơ về gara.",
+      "action": "Na bấm chìa xe, tiếng nổ máy quen thuộc vang lên, bong bóng mơ đổi hướng.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Bãi trại rừng thông",
+      "props": [
+        "lều trại",
+        "xe đồ chơi"
+      ],
+      "sfx": "gió rừng thông",
+      "fx": "vệt sáng đường mơ",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 99,
+      "end": 108,
+      "speaker": "Tú",
+      "text": "Tiếng máy xe nhà mình, mơ về gara thôi mọi người!",
+      "action": "Cả nhóm cùng mơ về gara, túi ngủ quay đầu trượt về cùng một hướng.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Bãi trại rừng thông",
+      "props": [
+        "xe đồ chơi",
+        "Túi ngủ"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "sao đêm rừng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 108,
+      "end": 117,
+      "speaker": "Bắp",
+      "text": "Gara trong mơ có mùi bánh nướng, mình thích giấc mơ này.",
+      "action": "Túi ngủ trượt qua rừng thông, hướng về phía tiếng nổ máy ấm áp.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Gara đồ chơi",
+      "props": [
+        "Túi ngủ",
+        "chìa khóa xe"
+      ],
+      "sfx": "Tiếng nổ máy quen thuộc",
+      "fx": "Bong bóng giấc mơ",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 117,
+      "end": 126,
+      "speaker": "Na",
+      "text": "Túi ngủ dừng rồi, cả nhóm mơ cùng một nơi thành công.",
+      "action": "Lều trại hạ xuống nhẹ nhàng, cả nhóm ngủ yên, sao rừng thông lấp lánh.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Gara đồ chơi",
+      "props": [
+        "chìa khóa xe",
+        "lều trại"
+      ],
+      "sfx": "gió rừng thông",
+      "fx": "vệt sáng đường mơ",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 126,
+      "end": 135,
+      "speaker": "Tú",
+      "text": "Sáng rồi, mình đang ở đâu thế này, sao mọi thứ nhỏ xíu?",
+      "action": "Tú chui ra khỏi túi ngủ, xung quanh là xe đồ chơi, nhà đồ chơi cao bằng đầu gối.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Gara đồ chơi",
+      "props": [
+        "lều trại",
+        "xe đồ chơi"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "sao đêm rừng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 135,
+      "end": 144,
+      "speaker": "Bắp",
+      "text": "Gara đồ chơi của em út Tú, mình mơ về đúng gara này luôn.",
+      "action": "Em út của Tú mở cửa gara đồ chơi, tròn mắt nhìn cả đoàn cắm trại trong gara.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Gara đồ chơi",
+      "props": [
+        "xe đồ chơi",
+        "Túi ngủ"
+      ],
+      "sfx": "Tiếng nổ máy quen thuộc",
+      "fx": "Bong bóng giấc mơ",
+      "characters": [
+        "Tú",
+        "Bắp",
+        "Em út của Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 144,
+      "end": 153,
+      "speaker": "Em út của Tú",
+      "text": "Anh Tú cắm trại trong gara đồ chơi của em từ lúc nào vậy?",
+      "action": "Em út ôm xe đồ chơi, Tú gãi đầu, Na và Bắp cười nghiêng ngả.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Gara đồ chơi",
+      "props": [
+        "Túi ngủ",
+        "chìa khóa xe"
+      ],
+      "sfx": "gió rừng thông",
+      "fx": "vệt sáng đường mơ",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "Em út của Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 153,
+      "end": 162,
+      "speaker": "Na",
+      "text": "Mơ về gara mà gara đồ chơi cũng tính, luật túi ngủ thật thà quá.",
+      "action": "Cả nhóm thu lều trong gara đồ chơi, xe thật đậu ngoài sân kêu bip chào buổi sáng.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Gara đồ chơi",
+      "props": [
+        "chìa khóa xe",
+        "lều trại"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "sao đêm rừng",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    }
+  ]
+}

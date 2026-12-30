@@ -1,0 +1,13 @@
+{
+  "id": "VFX-046",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh máy ảnh của mây (XE16)",
+  "tap": "XE16",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "sao-no",
+  "seed": 71665,
+  "png": "VFX-046_vfx-hieu-ung-luat-kich-hoat-quanh-may-anh-cua-may-xe16.png",
+  "webm_alpha": "VFX-046_vfx-hieu-ung-luat-kich-hoat-quanh-may-anh-cua-may-xe16.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

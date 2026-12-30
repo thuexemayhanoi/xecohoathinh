@@ -1,0 +1,13 @@
+{
+  "id": "VFX-027",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh cuộn thước dây khổng lồ (XE09)",
+  "tap": "XE09",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "bong-bong",
+  "seed": 70962,
+  "png": "VFX-027_vfx-hieu-ung-chot-hai-quanh-cuon-thuoc-day-khong-lo-xe09.png",
+  "webm_alpha": "VFX-027_vfx-hieu-ung-chot-hai-quanh-cuon-thuoc-day-khong-lo-xe09.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

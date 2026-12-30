@@ -1,0 +1,390 @@
+{
+  "episode": "XE49",
+  "title": "Tour tham quan bên trong động cơ",
+  "theme": "Du lịch kỳ ảo",
+  "place": "Xưởng du lịch",
+  "rule": "Đội mũ xe vàng cho phép vào bên trong chiếc xe dưới dạng tí hon.",
+  "duration_sec": 157,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 225,
+    "estimated_speech_sec": 86.5,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Hướng dẫn viên",
+    "Bác thợ máy"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Hướng dẫn viên mở cửa thang máy ngay trên bugi kìa!",
+      "action": "Trên bugi xe, cửa thang máy mini mở ra, hướng dẫn viên vẫy đoàn vào.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Xưởng du lịch",
+      "props": [
+        "Bugi",
+        "thang đo dầu"
+      ],
+      "sfx": "Thang máy kêu ding",
+      "fx": "Vệt sáng thu nhỏ",
+      "characters": [
+        "Tú",
+        "Hướng dẫn viên"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Hướng dẫn viên",
+      "text": "Đội mũ xe vàng cho phép vào bên trong chiếc xe dưới dạng thu nhỏ.",
+      "action": "Hướng dẫn viên chỉ mũ Tú, cả đoàn thu nhỏ dần khi bước vào thang máy bugi.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Xưởng du lịch",
+      "props": [
+        "thang đo dầu",
+        "mũ xe vàng"
+      ],
+      "sfx": "dầu máy sóng sánh",
+      "fx": "bong bóng dầu",
+      "characters": [
+        "Tú",
+        "Hướng dẫn viên"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 22,
+      "speaker": "Na",
+      "text": "Đoàn mình thu nhỏ vào trong động cơ, tour tham quan đặc biệt thật.",
+      "action": "Bên trong động cơ rộng như hang động, piston lên xuống như thang máy khổng lồ.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Xưởng du lịch",
+      "props": [
+        "mũ xe vàng",
+        "máy ảnh kỷ niệm"
+      ],
+      "sfx": "tiếng trượt dầu",
+      "fx": "ánh sáng bugi",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 22,
+      "end": 31,
+      "speaker": "Tú",
+      "text": "Động cơ bên trong đẹp quá, dầu máy lấp lánh như hồ nước.",
+      "action": "Đoàn đi trên lối mòn trong động cơ, dầu sóng sánh hai bên, bugi sáng như đèn.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Xưởng du lịch",
+      "props": [
+        "máy ảnh kỷ niệm",
+        "Bugi"
+      ],
+      "sfx": "Thang máy kêu ding",
+      "fx": "Vệt sáng thu nhỏ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 31,
+      "end": 40,
+      "speaker": "Bắp",
+      "text": "Mình trượt trên dầu được không, nhìn trơn trượt vui quá.",
+      "action": "Bắp trượt trên vệt dầu, lao đi như trượt băng, cả đoàn đuổi theo.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Xưởng du lịch",
+      "props": [
+        "Bugi",
+        "thang đo dầu"
+      ],
+      "sfx": "dầu máy sóng sánh",
+      "fx": "bong bóng dầu",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 40,
+      "end": 49,
+      "speaker": "Hướng dẫn viên",
+      "text": "Cẩn thận, trượt dầu là lạc xuống đáy máy đấy các cháu.",
+      "action": "Đoàn trượt theo Bắp xuống đáy máy, mất dấu hướng dẫn viên phía trên.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Xưởng du lịch",
+      "props": [
+        "thang đo dầu",
+        "mũ xe vàng"
+      ],
+      "sfx": "tiếng trượt dầu",
+      "fx": "ánh sáng bugi",
+      "characters": [
+        "Bắp",
+        "Hướng dẫn viên",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 49,
+      "end": 58,
+      "speaker": "Na",
+      "text": "Đáy máy tối quá, mình lạc rồi, không thấy lối lên.",
+      "action": "Đáy động cơ tối om, dầu ngập mắt cá, đoàn bám vào nhau lo lắng.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Bên trong động cơ",
+      "props": [
+        "mũ xe vàng",
+        "máy ảnh kỷ niệm"
+      ],
+      "sfx": "Thang máy kêu ding",
+      "fx": "Vệt sáng thu nhỏ",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 58,
+      "end": 67,
+      "speaker": "Tú",
+      "text": "Tìm thang đo dầu, leo theo vạch chia là lên được mặt máy.",
+      "action": "Tú soi đèn mũ, thang đo dầu hiện ra như chiếc thang dài vạch chia sáng.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Bên trong động cơ",
+      "props": [
+        "máy ảnh kỷ niệm",
+        "Bugi"
+      ],
+      "sfx": "dầu máy sóng sánh",
+      "fx": "bong bóng dầu",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 67,
+      "end": 76,
+      "speaker": "Bắp",
+      "text": "Leo thang đo dầu, mỗi vạch là một bậc thang luôn.",
+      "action": "Đoàn leo từng vạch chia trên que thăm dầu, dầu dính đầy giày.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Bên trong động cơ",
+      "props": [
+        "Bugi",
+        "thang đo dầu"
+      ],
+      "sfx": "tiếng trượt dầu",
+      "fx": "ánh sáng bugi",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 76,
+      "end": 85,
+      "speaker": "Na",
+      "text": "Lên tới nơi rồi, ánh sáng bugi phía trước kìa.",
+      "action": "Đoàn leo lên mặt máy, bugi sáng rực, hướng dẫn viên chờ sẵn ở thang máy.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Bên trong động cơ",
+      "props": [
+        "thang đo dầu",
+        "mũ xe vàng"
+      ],
+      "sfx": "Thang máy kêu ding",
+      "fx": "Vệt sáng thu nhỏ",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 85,
+      "end": 94,
+      "speaker": "Hướng dẫn viên",
+      "text": "Đoàn giỏi lắm, tự tìm được lối lên bằng thang đo dầu.",
+      "action": "Hướng dẫn viên vỗ tay, đoàn chụp ảnh kỷ niệm cạnh bugi sáng.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Bên trong động cơ",
+      "props": [
+        "mũ xe vàng",
+        "máy ảnh kỷ niệm"
+      ],
+      "sfx": "dầu máy sóng sánh",
+      "fx": "bong bóng dầu",
+      "characters": [
+        "Hướng dẫn viên",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 94,
+      "end": 103,
+      "speaker": "Tú",
+      "text": "Chụp ảnh kỷ niệm trong động cơ, tấm này quý nhất chuyến đi.",
+      "action": "Máy ảnh tách tách, đoàn tạo dáng cạnh piston, dầu lấp lánh phía sau.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Bên trong động cơ",
+      "props": [
+        "máy ảnh kỷ niệm",
+        "Bugi"
+      ],
+      "sfx": "tiếng trượt dầu",
+      "fx": "ánh sáng bugi",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 103,
+      "end": 112,
+      "speaker": "Bắp",
+      "text": "Ra ngoài thôi, mình nhớ bánh mì và không khí trong lành rồi.",
+      "action": "Đoàn vào thang máy bugi, lớn dần trở lại kích thước thật ở xưởng du lịch.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Que thăm dầu",
+      "props": [
+        "Bugi",
+        "thang đo dầu"
+      ],
+      "sfx": "Thang máy kêu ding",
+      "fx": "Vệt sáng thu nhỏ",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 112,
+      "end": 121,
+      "speaker": "Na",
+      "text": "Ra ngoài rồi, xe vẫn nguyên vẹn, tour động cơ kết thúc.",
+      "action": "Đoàn đứng cạnh xe thật, bác thợ máy đang kiểm tra dầu bằng que thăm.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Que thăm dầu",
+      "props": [
+        "thang đo dầu",
+        "mũ xe vàng"
+      ],
+      "sfx": "dầu máy sóng sánh",
+      "fx": "bong bóng dầu",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 121,
+      "end": 130,
+      "speaker": "Bác thợ máy",
+      "text": "Que thăm dầu bẩn quá, bác lau sạch cho xe nhé cháu.",
+      "action": "Bác thợ rút que thăm dầu, lau bằng khăn, đoàn giật mình nhìn nhau.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Que thăm dầu",
+      "props": [
+        "mũ xe vàng",
+        "máy ảnh kỷ niệm"
+      ],
+      "sfx": "tiếng trượt dầu",
+      "fx": "ánh sáng bugi",
+      "characters": [
+        "Bác thợ máy",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 130,
+      "end": 139,
+      "speaker": "Tú",
+      "text": "Bác ơi khoan, ảnh kỷ niệm của đoàn cháu ở trên que thăm dầu!",
+      "action": "Tú chạy tới, bác thợ đã lau sạch que thăm dầu, khăn đầy vệt dầu đen.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Que thăm dầu",
+      "props": [
+        "máy ảnh kỷ niệm",
+        "Bugi"
+      ],
+      "sfx": "Thang máy kêu ding",
+      "fx": "Vệt sáng thu nhỏ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 139,
+      "end": 148,
+      "speaker": "Bắp",
+      "text": "Ảnh kỷ niệm trong động cơ bị lau sạch mất rồi.",
+      "action": "Cả đoàn nhìn khăn lau dầu, ảnh kỷ niệm chỉ còn trong trí nhớ của đoàn.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Que thăm dầu",
+      "props": [
+        "Bugi",
+        "thang đo dầu"
+      ],
+      "sfx": "dầu máy sóng sánh",
+      "fx": "bong bóng dầu",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 148,
+      "end": 157,
+      "speaker": "Na",
+      "text": "Ra ngoài mới biết bác thợ lau que thăm dầu đã lau sạch ảnh kỷ niệm.",
+      "action": "Đoàn cười tiếc nuối, Tú hứa lần sau chụp ảnh kỷ niệm bằng máy thật, xe kêu bip.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Que thăm dầu",
+      "props": [
+        "thang đo dầu",
+        "mũ xe vàng"
+      ],
+      "sfx": "tiếng trượt dầu",
+      "fx": "ánh sáng bugi",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    }
+  ]
+}

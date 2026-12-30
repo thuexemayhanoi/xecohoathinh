@@ -1,0 +1,13 @@
+{
+  "id": "VFX-042",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh máy ảnh lấy đường cong (XE14)",
+  "tap": "XE14",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "tim-bay",
+  "seed": 71517,
+  "png": "VFX-042_vfx-hieu-ung-chot-hai-quanh-may-anh-lay-duong-cong-xe14.png",
+  "webm_alpha": "VFX-042_vfx-hieu-ung-chot-hai-quanh-may-anh-lay-duong-cong-xe14.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

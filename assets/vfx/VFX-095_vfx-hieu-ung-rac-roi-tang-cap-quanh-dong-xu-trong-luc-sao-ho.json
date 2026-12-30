@@ -1,0 +1,13 @@
+{
+  "id": "VFX-095",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh đồng xu trọng lực sao Hỏa (XE32)",
+  "tap": "XE32",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "banh-rang",
+  "seed": 73478,
+  "png": "VFX-095_vfx-hieu-ung-rac-roi-tang-cap-quanh-dong-xu-trong-luc-sao-ho.png",
+  "webm_alpha": "VFX-095_vfx-hieu-ung-rac-roi-tang-cap-quanh-dong-xu-trong-luc-sao-ho.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

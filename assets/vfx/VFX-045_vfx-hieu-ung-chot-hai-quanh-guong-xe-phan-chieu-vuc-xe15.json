@@ -1,0 +1,13 @@
+{
+  "id": "VFX-045",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh gương xe phản chiếu vực (XE15)",
+  "tap": "XE15",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "confetti",
+  "seed": 71628,
+  "png": "VFX-045_vfx-hieu-ung-chot-hai-quanh-guong-xe-phan-chieu-vuc-xe15.png",
+  "webm_alpha": "VFX-045_vfx-hieu-ung-chot-hai-quanh-guong-xe-phan-chieu-vuc-xe15.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

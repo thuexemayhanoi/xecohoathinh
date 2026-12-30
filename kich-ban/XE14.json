@@ -1,0 +1,392 @@
+{
+  "episode": "XE14",
+  "title": "Đoàn phượt mất khúc cua",
+  "theme": "Phượt đèo",
+  "place": "Đèo Sương",
+  "rule": "Máy ảnh lấy mất đường cong nào lọt vào ống kính.",
+  "duration_sec": 164,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 206,
+    "estimated_speech_sec": 79.2,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Du khách chụp ảnh",
+    "Bác trưởng đoàn"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Đường cong bỗng thẳng đơ, ôm trọn một căn bếp kìa!",
+      "action": "Khúc cua đèo Sương thẳng lại, căn bếp ven đường nằm ngay giữa làn xe.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Đèo Sương",
+      "props": [
+        "Máy ảnh",
+        "xe đoàn phượt"
+      ],
+      "sfx": "Máy ảnh tách tách",
+      "fx": "Đường cong bị hút vào ống kính",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Vừa có tiếng máy ảnh chụp xong là đường mất cong.",
+      "action": "Na nhìn du khách cầm máy ảnh, trong ảnh là khúc cua cong đẹp.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Đèo Sương",
+      "props": [
+        "xe đoàn phượt",
+        "bát mì"
+      ],
+      "sfx": "bánh xe kêu cộp cộp",
+      "fx": "vệt sáng trả cong",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Du khách chụp ảnh",
+      "text": "Tôi chỉ chụp cảnh đẹp thôi, sao đường thẳng mất rồi?",
+      "action": "Du khách xem lại ảnh, đường cong trong ảnh vẫn cong, ngoài thật đã thẳng.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Đèo Sương",
+      "props": [
+        "bát mì",
+        "đường cong"
+      ],
+      "sfx": "gió đèo",
+      "fx": "sương bay",
+      "characters": [
+        "Du khách chụp ảnh",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Na",
+      "text": "Máy ảnh lấy mất đường cong nào lọt vào ống kính.",
+      "action": "Na chỉ ống kính, vệt sáng hình đường cong bị hút vào máy ảnh.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Đèo Sương",
+      "props": [
+        "đường cong",
+        "Máy ảnh"
+      ],
+      "sfx": "Máy ảnh tách tách",
+      "fx": "Đường cong bị hút vào ống kính",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 43,
+      "speaker": "Tú",
+      "text": "Vậy đừng chụp nữa, đoàn mình cần cua để qua đèo!",
+      "action": "Tú giơ tay ngăn, nhưng du khách khác đã bấm máy chụp khúc cua tiếp theo.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Đèo Sương",
+      "props": [
+        "Máy ảnh",
+        "xe đoàn phượt"
+      ],
+      "sfx": "bánh xe kêu cộp cộp",
+      "fx": "vệt sáng trả cong",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 53,
+      "speaker": "Bác trưởng đoàn",
+      "text": "Khúc cua nữa lại thẳng rồi, đoàn sắp không ôm cua được.",
+      "action": "Đường đèo thẳng đơ từng đoạn, xe đoàn chạy như trên đường băng.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Đèo Sương",
+      "props": [
+        "xe đoàn phượt",
+        "bát mì"
+      ],
+      "sfx": "gió đèo",
+      "fx": "sương bay",
+      "characters": [
+        "Bác trưởng đoàn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 53,
+      "end": 63,
+      "speaker": "Bắp",
+      "text": "Đường thẳng thì chạy nhanh hơn, có gì đâu mà lo?",
+      "action": "Bắp phóng xe thẳng, suýt lao vào căn bếp, phanh gấp trước nồi canh.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Khúc cua đèo",
+      "props": [
+        "bát mì",
+        "đường cong"
+      ],
+      "sfx": "Máy ảnh tách tách",
+      "fx": "Đường cong bị hút vào ống kính",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 63,
+      "end": 73,
+      "speaker": "Na",
+      "text": "Đường thẳng ôm trọn nhà dân, xe không còn chỗ tránh.",
+      "action": "Căn bếp, chuồng gà, giàn phơi lần lượt nằm giữa đường thẳng.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Khúc cua đèo",
+      "props": [
+        "đường cong",
+        "Máy ảnh"
+      ],
+      "sfx": "bánh xe kêu cộp cộp",
+      "fx": "vệt sáng trả cong",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 73,
+      "end": 83,
+      "speaker": "Du khách chụp ảnh",
+      "text": "Tôi chụp thêm tấm nữa cho đủ bộ sưu tập đèo Sương!",
+      "action": "Máy ảnh tách một cái, bánh xe của đoàn bỗng biến thành hình vuông.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Khúc cua đèo",
+      "props": [
+        "Máy ảnh",
+        "xe đoàn phượt"
+      ],
+      "sfx": "gió đèo",
+      "fx": "sương bay",
+      "characters": [
+        "Du khách chụp ảnh",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 83,
+      "end": 92,
+      "speaker": "Tú",
+      "text": "Bánh xe vuông rồi! Chạy kêu cộp cộp như đi guốc!",
+      "action": "Xe đoàn lăn bánh vuông, người nảy lên xuống theo từng cạnh bánh.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Khúc cua đèo",
+      "props": [
+        "xe đoàn phượt",
+        "bát mì"
+      ],
+      "sfx": "Máy ảnh tách tách",
+      "fx": "Đường cong bị hút vào ống kính",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 92,
+      "end": 101,
+      "speaker": "Tú",
+      "text": "Máy ảnh lấy cả đường cong của bánh xe. Phải trả lại hết!",
+      "action": "Na gom máy ảnh của du khách, mở thư viện ảnh theo thứ tự ngược.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Khúc cua đèo",
+      "props": [
+        "bát mì",
+        "đường cong"
+      ],
+      "sfx": "bánh xe kêu cộp cộp",
+      "fx": "vệt sáng trả cong",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 101,
+      "end": 110,
+      "speaker": "Bác trưởng đoàn",
+      "text": "Xóa ảnh theo thứ tự ngược, trả từng đường cong một.",
+      "action": "Na xóa ảnh cuối trước, bánh xe tròn lại, đoàn reo lên.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Khúc cua đèo",
+      "props": [
+        "đường cong",
+        "Máy ảnh"
+      ],
+      "sfx": "gió đèo",
+      "fx": "sương bay",
+      "characters": [
+        "Na",
+        "Bác trưởng đoàn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 110,
+      "end": 119,
+      "speaker": "Tú",
+      "text": "Xóa tiếp đi Na, trả khúc cua cho đèo!",
+      "action": "Mỗi ảnh xóa đi, một khúc cua hiện lại, đường đèo cong dần như cũ.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Quán ăn ven đèo",
+      "props": [
+        "Máy ảnh",
+        "xe đoàn phượt"
+      ],
+      "sfx": "Máy ảnh tách tách",
+      "fx": "Đường cong bị hút vào ống kính",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 119,
+      "end": 128,
+      "speaker": "Du khách chụp ảnh",
+      "text": "Tiếc quá, ảnh đẹp thế mà phải xóa hết.",
+      "action": "Du khách ôm máy ảnh, Na an ủi: cảnh thật còn đẹp hơn ảnh.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Quán ăn ven đèo",
+      "props": [
+        "xe đoàn phượt",
+        "bát mì"
+      ],
+      "sfx": "bánh xe kêu cộp cộp",
+      "fx": "vệt sáng trả cong",
+      "characters": [
+        "Na",
+        "Du khách chụp ảnh",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 128,
+      "end": 137,
+      "speaker": "Na",
+      "text": "Ảnh cuối cùng: khúc cua ôm căn bếp, xóa là bếp về chỗ cũ.",
+      "action": "Na xóa ảnh, căn bếp trượt về ven đường, khúc cua cong lại hoàn hảo.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Quán ăn ven đèo",
+      "props": [
+        "bát mì",
+        "đường cong"
+      ],
+      "sfx": "gió đèo",
+      "fx": "sương bay",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 137,
+      "end": 146,
+      "speaker": "Tú",
+      "text": "Đèo Sương cong lại rồi, đoàn qua cua thôi!",
+      "action": "Đoàn xe ôm cua mượt mà, sương bay qua, mọi người vẫy tay chào bếp ven đường.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Quán ăn ven đèo",
+      "props": [
+        "đường cong",
+        "Máy ảnh"
+      ],
+      "sfx": "Máy ảnh tách tách",
+      "fx": "Đường cong bị hút vào ống kính",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 146,
+      "end": 155,
+      "speaker": "Bắp",
+      "text": "Mình giữ lại một tấm ảnh trong máy của mình được không?",
+      "action": "Bắp giơ máy ảnh, Na nheo mắt nhìn tấm ảnh Bắp chụp bát mì.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Quán ăn ven đèo",
+      "props": [
+        "Máy ảnh",
+        "xe đoàn phượt"
+      ],
+      "sfx": "bánh xe kêu cộp cộp",
+      "fx": "vệt sáng trả cong",
+      "characters": [
+        "Na",
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 155,
+      "end": 164,
+      "speaker": "Na",
+      "text": "Tấm này giữ được: mì trong bát thẳng như đũa, không ai mất đường cong cả.",
+      "action": "Cả nhóm nhìn bát mì thẳng đơ trong ảnh và ngoài thật, cười ầm ở quán ven đèo.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Quán ăn ven đèo",
+      "props": [
+        "xe đoàn phượt",
+        "bát mì"
+      ],
+      "sfx": "gió đèo",
+      "fx": "sương bay",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VFX-015",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh kính lúp soi xe (XE05)",
+  "tap": "XE05",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "la-bay",
+  "seed": 70518,
+  "png": "VFX-015_vfx-hieu-ung-chot-hai-quanh-kinh-lup-soi-xe-xe05.png",
+  "webm_alpha": "VFX-015_vfx-hieu-ung-chot-hai-quanh-kinh-lup-soi-xe-xe05.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

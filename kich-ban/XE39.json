@@ -1,0 +1,390 @@
+{
+  "episode": "XE39",
+  "title": "Chợ nổi bán tiếng động cơ",
+  "theme": "Ẩm thực dọc đường",
+  "place": "Chợ nổi",
+  "rule": "Tiếng máy rơi xuống nước sẽ nổi thành từng quả bóng.",
+  "duration_sec": 159,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 226,
+    "estimated_speech_sec": 86.9,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Bác lái đò"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Bác lái đò vớt tiếng xe bằng vợt kìa!",
+      "action": "Trên chợ nổi, bác lái đò dùng vợt vớt những quả bóng tiếng động cơ nổi trên kênh.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Chợ nổi",
+      "props": [
+        "Vợt vớt tiếng xe",
+        "quả bóng tiếng động cơ"
+      ],
+      "sfx": "Tiếng máy nổi trên nước",
+      "fx": "Quả bóng âm thanh lấp lánh",
+      "characters": [
+        "Tú",
+        "Bác lái đò"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Bác lái đò",
+      "text": "Tiếng máy rơi xuống nước sẽ nổi thành từng quả bóng.",
+      "action": "Bác chỉ mặt kênh đầy quả bóng âm thanh, mỗi quả kêu một tiếng máy khác nhau.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Chợ nổi",
+      "props": [
+        "quả bóng tiếng động cơ",
+        "ghe hàng"
+      ],
+      "sfx": "vợt vớt rào rào",
+      "fx": "sóng kênh",
+      "characters": [
+        "Bác lái đò",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Na",
+      "text": "Mỗi quả bóng là một tiếng xe, mua về gắn vào xe là kêu theo.",
+      "action": "Na chạm thử quả bóng, tiếng máy giòn tan vang lên rồi tắt khi buông tay.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Chợ nổi",
+      "props": [
+        "ghe hàng",
+        "xe đoàn"
+      ],
+      "sfx": "tiếng máy xay",
+      "fx": "vệt sáng nhịp máy",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Tú",
+      "text": "Xe mình mất tiếng máy từ sáng, mua một quả bóng tiếng mới thôi!",
+      "action": "Xe Tú nổ máy im ru, chỉ có đèn pha sáng, Tú dắt xe lên ghe.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Chợ nổi",
+      "props": [
+        "xe đoàn",
+        "Vợt vớt tiếng xe"
+      ],
+      "sfx": "Tiếng máy nổi trên nước",
+      "fx": "Quả bóng âm thanh lấp lánh",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 42,
+      "speaker": "Bắp",
+      "text": "Quả bóng này kêu như máy xay sinh tố, nghe vui tai thật.",
+      "action": "Bắp cầm quả bóng tiếng máy xay, nó rung rung, mùi trái cây thoang thoảng.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Chợ nổi",
+      "props": [
+        "Vợt vớt tiếng xe",
+        "quả bóng tiếng động cơ"
+      ],
+      "sfx": "vợt vớt rào rào",
+      "fx": "sóng kênh",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "speaker": "Bác lái đò",
+      "text": "Chọn kỹ nhé cháu, tiếng nào gắn vào xe là xe kêu tiếng đó.",
+      "action": "Bác xếp quả bóng thành hàng, Tú phân vân giữa nhiều tiếng máy.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Chợ nổi",
+      "props": [
+        "quả bóng tiếng động cơ",
+        "ghe hàng"
+      ],
+      "sfx": "tiếng máy xay",
+      "fx": "vệt sáng nhịp máy",
+      "characters": [
+        "Tú",
+        "Bác lái đò"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "speaker": "Tú",
+      "text": "Mình lấy quả bóng Bắp đang cầm, nghe khỏe khoắn nhất!",
+      "action": "Tú gắn quả bóng vào xe, xe nổ máy kêu như máy xay sinh tố vang khắp kênh.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Kênh chợ nổi",
+      "props": [
+        "ghe hàng",
+        "xe đoàn"
+      ],
+      "sfx": "Tiếng máy nổi trên nước",
+      "fx": "Quả bóng âm thanh lấp lánh",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 60,
+      "end": 69,
+      "speaker": "Na",
+      "text": "Cậu mua nhầm tiếng máy xay rồi Tú ơi.",
+      "action": "Xe đi đến đâu, hàng sinh tố hai bên kênh vẫy tay gọi khách đến đó.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Kênh chợ nổi",
+      "props": [
+        "xe đoàn",
+        "Vợt vớt tiếng xe"
+      ],
+      "sfx": "vợt vớt rào rào",
+      "fx": "sóng kênh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 69,
+      "end": 78,
+      "speaker": "Bắp",
+      "text": "Hàng sinh tố tưởng xe mình là máy xay di động kìa.",
+      "action": "Các ghe sinh tố xếp hàng theo xe Tú, chìa ly trái cây chờ xay.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Kênh chợ nổi",
+      "props": [
+        "Vợt vớt tiếng xe",
+        "quả bóng tiếng động cơ"
+      ],
+      "sfx": "tiếng máy xay",
+      "fx": "vệt sáng nhịp máy",
+      "characters": [
+        "Tú",
+        "Bắp",
+        "Hàng sinh tố"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 78,
+      "end": 87,
+      "speaker": "Bác lái đò",
+      "text": "Tiếng máy xay hợp với ghe sinh tố, không hợp với xe máy đâu.",
+      "action": "Bác lái đò cười, chỉ hàng quả bóng tiếng xe cũ ở cuối ghe.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Kênh chợ nổi",
+      "props": [
+        "quả bóng tiếng động cơ",
+        "ghe hàng"
+      ],
+      "sfx": "Tiếng máy nổi trên nước",
+      "fx": "Quả bóng âm thanh lấp lánh",
+      "characters": [
+        "Bác lái đò",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 87,
+      "end": 96,
+      "speaker": "Na",
+      "text": "Tìm tiếng xe cũ nhờ nhịp hụt quen thuộc của xe Tú.",
+      "action": "Na lắng nghe từng quả bóng: tiếng máy hụt một nhịp quen thuộc vang lên.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Kênh chợ nổi",
+      "props": [
+        "ghe hàng",
+        "xe đoàn"
+      ],
+      "sfx": "vợt vớt rào rào",
+      "fx": "sóng kênh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 96,
+      "end": 105,
+      "speaker": "Tú",
+      "text": "Đúng tiếng xe mình rồi, nhịp hụt này không lẫn vào đâu được!",
+      "action": "Tú ôm quả bóng tiếng xe cũ, gắn vào xe, máy nổ hụt một nhịp thân quen.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Kênh chợ nổi",
+      "props": [
+        "xe đoàn",
+        "Vợt vớt tiếng xe"
+      ],
+      "sfx": "tiếng máy xay",
+      "fx": "vệt sáng nhịp máy",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 105,
+      "end": 114,
+      "speaker": "Bắp",
+      "text": "Xe kêu đúng giọng cũ rồi, nghe là biết xe Tú ngay.",
+      "action": "Xe nổ máy, nhịp hụt đều đều, hàng sinh tố tản ra, kênh yên bình trở lại.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Bến đò chợ nổi",
+      "props": [
+        "Vợt vớt tiếng xe",
+        "quả bóng tiếng động cơ"
+      ],
+      "sfx": "Tiếng máy nổi trên nước",
+      "fx": "Quả bóng âm thanh lấp lánh",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 114,
+      "end": 123,
+      "speaker": "Bác lái đò",
+      "text": "Trả lại tiếng máy xay cho bác, bác tặng thêm tiếng khởi động.",
+      "action": "Bác đưa quả bóng nhỏ tiếng khởi động, Tú gắn thêm vào chìa khóa xe.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Bến đò chợ nổi",
+      "props": [
+        "quả bóng tiếng động cơ",
+        "ghe hàng"
+      ],
+      "sfx": "vợt vớt rào rào",
+      "fx": "sóng kênh",
+      "characters": [
+        "Tú",
+        "Bác lái đò"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 123,
+      "end": 132,
+      "speaker": "Na",
+      "text": "Tiếng khởi động này to lắm, sáng mai cả xóm bật dậy đấy.",
+      "action": "Na nghe thử quả bóng nhỏ, tiếng đề máy vang dội, cá dưới kênh nhảy lên.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Bến đò chợ nổi",
+      "props": [
+        "ghe hàng",
+        "xe đoàn"
+      ],
+      "sfx": "tiếng máy xay",
+      "fx": "vệt sáng nhịp máy",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 132,
+      "end": 141,
+      "speaker": "Tú",
+      "text": "Cảm ơn bác, xe mình có tiếng máy, lại thêm tiếng khởi động dự phòng.",
+      "action": "Tú dắt xe lên bờ, đoàn chuẩn bị rời chợ nổi, ghe hàng vẫy tay chào.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Bến đò chợ nổi",
+      "props": [
+        "xe đoàn",
+        "Vợt vớt tiếng xe"
+      ],
+      "sfx": "Tiếng máy nổi trên nước",
+      "fx": "Quả bóng âm thanh lấp lánh",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 141,
+      "end": 150,
+      "speaker": "Bắp",
+      "text": "Sáng mai Tú đề máy, cả xóm dậy tập thể dục luôn.",
+      "action": "Bắp cười, Tú cất quả bóng khởi động vào cốp, khóa kỹ nắp cốp.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Bến đò chợ nổi",
+      "props": [
+        "Vợt vớt tiếng xe",
+        "quả bóng tiếng động cơ"
+      ],
+      "sfx": "vợt vớt rào rào",
+      "fx": "sóng kênh",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 150,
+      "end": 159,
+      "speaker": "Bác lái đò",
+      "text": "Nhớ nhé cháu, tiếng xe rơi xuống nước là bác vớt được hết.",
+      "action": "Bác lái đò vẫy vợt chào, quả bóng âm thanh nổi lấp lánh trên kênh chợ nổi.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Bến đò chợ nổi",
+      "props": [
+        "quả bóng tiếng động cơ",
+        "ghe hàng"
+      ],
+      "sfx": "tiếng máy xay",
+      "fx": "vệt sáng nhịp máy",
+      "characters": [
+        "Bác lái đò",
+        "Tú"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VFX-136",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh nam châm hình Trái Đất (XE46)",
+  "tap": "XE46",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "sao-no",
+  "seed": 74995,
+  "png": "VFX-136_vfx-hieu-ung-luat-kich-hoat-quanh-nam-cham-hinh-trai-dat-xe4.png",
+  "webm_alpha": "VFX-136_vfx-hieu-ung-luat-kich-hoat-quanh-nam-cham-hinh-trai-dat-xe4.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

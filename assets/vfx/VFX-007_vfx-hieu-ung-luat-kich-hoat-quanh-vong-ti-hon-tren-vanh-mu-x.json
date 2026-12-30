@@ -1,0 +1,13 @@
+{
+  "id": "VFX-007",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh võng tí hon trên vành mũ (XE03)",
+  "tap": "XE03",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "xoay-oc",
+  "seed": 70222,
+  "png": "VFX-007_vfx-hieu-ung-luat-kich-hoat-quanh-vong-ti-hon-tren-vanh-mu-x.png",
+  "webm_alpha": "VFX-007_vfx-hieu-ung-luat-kich-hoat-quanh-vong-ti-hon-tren-vanh-mu-x.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

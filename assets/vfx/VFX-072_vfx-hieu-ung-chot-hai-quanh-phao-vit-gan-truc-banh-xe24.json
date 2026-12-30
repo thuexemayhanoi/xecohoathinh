@@ -1,0 +1,13 @@
+{
+  "id": "VFX-072",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh phao vịt gắn trục bánh (XE24)",
+  "tap": "XE24",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "not-nhac",
+  "seed": 72627,
+  "png": "VFX-072_vfx-hieu-ung-chot-hai-quanh-phao-vit-gan-truc-banh-xe24.png",
+  "webm_alpha": "VFX-072_vfx-hieu-ung-chot-hai-quanh-phao-vit-gan-truc-banh-xe24.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

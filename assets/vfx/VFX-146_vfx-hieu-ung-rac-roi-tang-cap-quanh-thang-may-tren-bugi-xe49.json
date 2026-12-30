@@ -1,0 +1,13 @@
+{
+  "id": "VFX-146",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh thang máy trên bugi (XE49)",
+  "tap": "XE49",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "bui-banh-xe",
+  "seed": 75365,
+  "png": "VFX-146_vfx-hieu-ung-rac-roi-tang-cap-quanh-thang-may-tren-bugi-xe49.png",
+  "webm_alpha": "VFX-146_vfx-hieu-ung-rac-roi-tang-cap-quanh-thang-may-tren-bugi-xe49.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VFX-131",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh ổ sạc muỗi cắm vòi (XE44)",
+  "tap": "XE44",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "sao-quay-dau",
+  "seed": 74810,
+  "png": "VFX-131_vfx-hieu-ung-rac-roi-tang-cap-quanh-o-sac-muoi-cam-voi-xe44.png",
+  "webm_alpha": "VFX-131_vfx-hieu-ung-rac-roi-tang-cap-quanh-o-sac-muoi-cam-voi-xe44.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

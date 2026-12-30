@@ -1,0 +1,13 @@
+{
+  "id": "VFX-105",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh khóa chống trộm ôm như gấu bông (XE35)",
+  "tap": "XE35",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "bong-bong",
+  "seed": 73848,
+  "png": "VFX-105_vfx-hieu-ung-chot-hai-quanh-khoa-chong-trom-om-nhu-gau-bong-.png",
+  "webm_alpha": "VFX-105_vfx-hieu-ung-chot-hai-quanh-khoa-chong-trom-om-nhu-gau-bong-.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

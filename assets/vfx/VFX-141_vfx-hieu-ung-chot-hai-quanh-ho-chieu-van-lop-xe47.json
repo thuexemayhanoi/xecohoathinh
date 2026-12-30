@@ -1,0 +1,13 @@
+{
+  "id": "VFX-141",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh hộ chiếu vân lốp (XE47)",
+  "tap": "XE47",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "tim-bay",
+  "seed": 75180,
+  "png": "VFX-141_vfx-hieu-ung-chot-hai-quanh-ho-chieu-van-lop-xe47.png",
+  "webm_alpha": "VFX-141_vfx-hieu-ung-chot-hai-quanh-ho-chieu-van-lop-xe47.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

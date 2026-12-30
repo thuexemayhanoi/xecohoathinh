@@ -1,0 +1,13 @@
+{
+  "id": "VFX-006",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh quán bánh đầu ngõ (XE02)",
+  "tap": "XE02",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "bong-bong",
+  "seed": 70185,
+  "png": "VFX-006_vfx-hieu-ung-chot-hai-quanh-quan-banh-dau-ngo-xe02.png",
+  "webm_alpha": "VFX-006_vfx-hieu-ung-chot-hai-quanh-quan-banh-dau-ngo-xe02.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VFX-150",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh chìa khóa bấm tìm xe (XE50)",
+  "tap": "XE50",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "sao-no",
+  "seed": 75513,
+  "png": "VFX-150_vfx-hieu-ung-chot-hai-quanh-chia-khoa-bam-tim-xe-xe50.png",
+  "webm_alpha": "VFX-150_vfx-hieu-ung-chot-hai-quanh-chia-khoa-bam-tim-xe-xe50.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VFX-102",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh đèn pha làm hành tinh mẹ (XE34)",
+  "tap": "XE34",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "confetti",
+  "seed": 73737,
+  "png": "VFX-102_vfx-hieu-ung-chot-hai-quanh-den-pha-lam-hanh-tinh-me-xe34.png",
+  "webm_alpha": "VFX-102_vfx-hieu-ung-chot-hai-quanh-den-pha-lam-hanh-tinh-me-xe34.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

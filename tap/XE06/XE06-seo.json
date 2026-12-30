@@ -1,0 +1,139 @@
+{
+  "episode": "XE06",
+  "language": "vi",
+  "duration_sec": 164,
+  "title_options": [
+    "Khách thuê xe là một cái bóng | Xe Cộ Hoạt Hình XE06",
+    "Tú và chiếc xe trên mũ: Khách thuê xe là một cái bóng",
+    "Khách thuê xe là một cái bóng — Tú, Na và Bắp đi phượt kỳ ảo"
+  ],
+  "description": "Một cái bóng dúi tiền qua khe cửa. Xe thuê của bóng chỉ chạy trên vùng tối nối liền nhau. Tú cùng Na (và Bắp mê ăn) gỡ rối ra sao? Xem tập XE06 «Khách thuê xe là một cái bóng» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "khách thuê xe là một cái bóng",
+    "tiệm thuê xe",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "KHÁCH THUÊ XE LÀ MỘT CÁI BÓNG",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Xe thuê của bóng chỉ chạy trên vùng tối nối liền nhau.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1 — Tú"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2 — Khách bóng"
+    },
+    {
+      "time": "0:12",
+      "label": "Cảnh 3 — Tú"
+    },
+    {
+      "time": "0:21",
+      "label": "Cảnh 4 — Na"
+    },
+    {
+      "time": "0:31",
+      "label": "Cảnh 5 — Khách bóng"
+    },
+    {
+      "time": "0:39",
+      "label": "Cảnh 6 — Tú"
+    },
+    {
+      "time": "0:48",
+      "label": "Cảnh 7 — Khách bóng"
+    },
+    {
+      "time": "0:56",
+      "label": "Cảnh 8 — Tú"
+    },
+    {
+      "time": "1:05",
+      "label": "Cảnh 9 — Na"
+    },
+    {
+      "time": "1:13",
+      "label": "Cảnh 10 — Tú"
+    },
+    {
+      "time": "1:22",
+      "label": "Cảnh 11 — Khách bóng"
+    },
+    {
+      "time": "1:30",
+      "label": "Cảnh 12 — Tú"
+    },
+    {
+      "time": "1:39",
+      "label": "Cảnh 13 — Na"
+    },
+    {
+      "time": "1:47",
+      "label": "Cảnh 14 — Khách bóng"
+    },
+    {
+      "time": "1:56",
+      "label": "Cảnh 15 — Tú"
+    },
+    {
+      "time": "2:04",
+      "label": "Cảnh 16 — Na"
+    },
+    {
+      "time": "2:13",
+      "label": "Cảnh 17 — Bắp"
+    },
+    {
+      "time": "2:21",
+      "label": "Cảnh 18 — Na"
+    },
+    {
+      "time": "2:29",
+      "label": "Cảnh 19 — Khách bóng"
+    },
+    {
+      "time": "2:37",
+      "label": "Cảnh 20 — Tú"
+    }
+  ],
+  "files": {
+    "mp4": "XE06.mp4",
+    "srt": "XE06.srt",
+    "thumbnail": "XE06.jpg",
+    "qa": "QA.md",
+    "script_json": "kich-ban/XE06.json",
+    "mp4_giong": "XE06-giong.mp4"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO cập nhật theo bản dựng XE06 164s; không bịa số liệu tìm kiếm/CTR; chưa đăng, quyết định khai báo của Tu",
+  "audio": {
+    "music_sfx": "synth numpy (nhạc nền đổi tâm trạng theo đoạn + tiếng động theo cảnh: tiền sột soạt, ve trưa, phanh két, gà gáy/cục tác, ô bung, máy bóng trầm)",
+    "target_lufs": -14,
+    "voice_status": "ĐÃ THU+MUX 30/12/2026: XE06-giong.mp4, 20 câu VieNeu-TTS v3 (Apache-2.0), -14.03 LUFS, Whisper mẫu 6 câu khớp 0.853; CHƯA người nghe — chờ Tu nghe duyệt",
+    "voice_note": "Giọng: Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Khách bóng=Thiện Minh (+ vang nhẹ aecho 55ms/0,22 theo sfx \"giọng vang nhẹ như trong hang\"). Bảng giọng assets/tts-thu/bang-giong.md. Khi đăng ghi công 'Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0' + nhãn nội dung tổng hợp."
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "render": "vẽ 540x960 @15fps, scale lanczos 1080x1920 @30fps",
+    "subtitles_burned": true
+  },
+  "voice_status": "ĐÃ THU+MUX 30/12/2026: XE06-giong.mp4, 20 câu VieNeu-TTS v3 (Apache-2.0), -14.03 LUFS, Whisper mẫu 6 câu khớp 0.853; CHƯA người nghe — chờ Tu nghe duyệt"
+}

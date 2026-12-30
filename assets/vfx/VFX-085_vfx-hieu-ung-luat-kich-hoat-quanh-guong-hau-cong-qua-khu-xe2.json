@@ -1,0 +1,13 @@
+{
+  "id": "VFX-085",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh gương hậu cổng quá khứ (XE29)",
+  "tap": "XE29",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "tia-lua",
+  "seed": 73108,
+  "png": "VFX-085_vfx-hieu-ung-luat-kich-hoat-quanh-guong-hau-cong-qua-khu-xe2.png",
+  "webm_alpha": "VFX-085_vfx-hieu-ung-luat-kich-hoat-quanh-guong-hau-cong-qua-khu-xe2.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

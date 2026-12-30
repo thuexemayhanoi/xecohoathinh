@@ -1,0 +1,13 @@
+{
+  "id": "VFX-062",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh lược chải tán dừa (XE21)",
+  "tap": "XE21",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "toc-do",
+  "seed": 72257,
+  "png": "VFX-062_vfx-hieu-ung-rac-roi-tang-cap-quanh-luoc-chai-tan-dua-xe21.png",
+  "webm_alpha": "VFX-062_vfx-hieu-ung-rac-roi-tang-cap-quanh-luoc-chai-tan-dua-xe21.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

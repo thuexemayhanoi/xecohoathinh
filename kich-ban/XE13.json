@@ -1,0 +1,389 @@
+{
+  "episode": "XE13",
+  "title": "Dốc trôi về sân nhà",
+  "theme": "Phượt đèo",
+  "place": "Bản trên núi",
+  "rule": "Chân chống neo được mặt đường vào xe.",
+  "duration_sec": 157,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 209,
+    "estimated_speech_sec": 80.4,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Bà chủ quán"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Cả con dốc đang cuộn về phía bánh xe kìa!",
+      "action": "Tú dựng xe, mặt dốc cuộn lại như thảm, kéo về phía chân chống.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Bản trên núi",
+      "props": [
+        "Chân chống xe",
+        "tấm ván"
+      ],
+      "sfx": "Chân chống kêu tách",
+      "fx": "Mặt đường cuộn sóng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Chân chống neo được mặt đường vào xe. Cậu vừa neo cả con dốc.",
+      "action": "Na chỉ chân chống cắm xuống đất, vệt sáng nối từ chân chống ra khắp dốc.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Bản trên núi",
+      "props": [
+        "tấm ván",
+        "xe máy"
+      ],
+      "sfx": "đất cuộn rì rào",
+      "fx": "vệt sáng neo đường",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 22,
+      "speaker": "Tú",
+      "text": "Mình chỉ dựng xe nghỉ một chút thôi mà!",
+      "action": "Tú nhấc chân chống lên, dốc vẫn dính theo bánh xe, cuộn thêm một vòng.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Bản trên núi",
+      "props": [
+        "xe máy",
+        "quán nước"
+      ],
+      "sfx": "tiếng suối xa",
+      "fx": "bụi đất bay",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 22,
+      "end": 31,
+      "speaker": "Bà chủ quán",
+      "text": "Cháu kéo dốc đi đâu thế, quán của bà ở trên dốc đấy!",
+      "action": "Quán nước trên dốc trượt dần về phía Tú, bà chủ bám cột quán.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Bản trên núi",
+      "props": [
+        "quán nước",
+        "Chân chống xe"
+      ],
+      "sfx": "Chân chống kêu tách",
+      "fx": "Mặt đường cuộn sóng",
+      "characters": [
+        "Tú",
+        "Bà chủ quán"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 31,
+      "end": 40,
+      "speaker": "Na",
+      "text": "Dắt xe về bản là kéo theo cả ruộng bậc thang đấy.",
+      "action": "Tú dắt xe vài bước, ruộng bậc thang phía sau cũng nhích theo từng bậc.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Bản trên núi",
+      "props": [
+        "Chân chống xe",
+        "tấm ván"
+      ],
+      "sfx": "đất cuộn rì rào",
+      "fx": "vệt sáng neo đường",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 40,
+      "end": 49,
+      "speaker": "Tú",
+      "text": "Ruộng ơi đừng theo mình, mình không mang nổi cả bản đâu!",
+      "action": "Tú dừng lại, ruộng bậc thang, quán nước và con dốc xếp hàng sau xe.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Bản trên núi",
+      "props": [
+        "tấm ván",
+        "xe máy"
+      ],
+      "sfx": "tiếng suối xa",
+      "fx": "bụi đất bay",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 49,
+      "end": 58,
+      "speaker": "Bắp",
+      "text": "Kéo thêm quán nước về bản thì tiện, khỏi đi xa mua ngô.",
+      "action": "Bắp nhìn nồi ngô luộc trong quán đang trượt tới gần, mắt sáng lên.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Dốc về bản",
+      "props": [
+        "xe máy",
+        "quán nước"
+      ],
+      "sfx": "Chân chống kêu tách",
+      "fx": "Mặt đường cuộn sóng",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 58,
+      "end": 67,
+      "speaker": "Bà chủ quán",
+      "text": "Ngô của bà sắp đổ hết rồi, giữ quán lại giúp bà!",
+      "action": "Nồi ngô nghiêng, Bắp đỡ nồi, Tú giữ xe, Na giữ cột quán.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Dốc về bản",
+      "props": [
+        "quán nước",
+        "Chân chống xe"
+      ],
+      "sfx": "đất cuộn rì rào",
+      "fx": "vệt sáng neo đường",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "Bà chủ quán"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 67,
+      "end": 76,
+      "speaker": "Na",
+      "text": "Phải tách mặt đường khỏi chân chống mà không làm dốc rơi.",
+      "action": "Na soi chân chống, vệt sáng neo đường rung rung như dây thun.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Dốc về bản",
+      "props": [
+        "Chân chống xe",
+        "tấm ván"
+      ],
+      "sfx": "tiếng suối xa",
+      "fx": "bụi đất bay",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 76,
+      "end": 85,
+      "speaker": "Tú",
+      "text": "Hay mình chạy thật nhanh để dốc không theo kịp?",
+      "action": "Tú nổ máy, dốc cuộn nhanh hơn, cả bản rung chuyển, Na lắc đầu.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Dốc về bản",
+      "props": [
+        "tấm ván",
+        "xe máy"
+      ],
+      "sfx": "Chân chống kêu tách",
+      "fx": "Mặt đường cuộn sóng",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 85,
+      "end": 94,
+      "speaker": "Na",
+      "text": "Không chạy được. Kê tấm ván riêng dưới chân chống, dốc sẽ neo vào ván.",
+      "action": "Na mang tấm ván gỗ tới, đặt dưới chân chống, vệt sáng chuyển sang ván.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Dốc về bản",
+      "props": [
+        "xe máy",
+        "quán nước"
+      ],
+      "sfx": "đất cuộn rì rào",
+      "fx": "vệt sáng neo đường",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 94,
+      "end": 103,
+      "speaker": "Tú",
+      "text": "Kê ván xong rồi, giờ nhấc chân chống lên nhé?",
+      "action": "Tú nhấc chân chống, con dốc từ từ duỗi ra, trượt về chỗ cũ như thảm trải lại.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Dốc về bản",
+      "props": [
+        "quán nước",
+        "Chân chống xe"
+      ],
+      "sfx": "tiếng suối xa",
+      "fx": "bụi đất bay",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 103,
+      "end": 112,
+      "speaker": "Bà chủ quán",
+      "text": "Quán của bà về đúng chỗ rồi, ngô vẫn còn nguyên!",
+      "action": "Quán nước dừng đúng vị trí cũ, ruộng bậc thang xếp lại từng bậc ngay ngắn.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Sân quán nước",
+      "props": [
+        "Chân chống xe",
+        "tấm ván"
+      ],
+      "sfx": "Chân chống kêu tách",
+      "fx": "Mặt đường cuộn sóng",
+      "characters": [
+        "Bà chủ quán",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 112,
+      "end": 121,
+      "speaker": "Na",
+      "text": "Dốc về chỗ cũ, xe cũng tự do rồi.",
+      "action": "Tú dắt xe đi vài bước, mặt đường nằm yên, không cuộn theo nữa.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Sân quán nước",
+      "props": [
+        "tấm ván",
+        "xe máy"
+      ],
+      "sfx": "đất cuộn rì rào",
+      "fx": "vệt sáng neo đường",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 121,
+      "end": 130,
+      "speaker": "Tú",
+      "text": "Từ nay dựng xe trên núi, mình kê ván trước rồi mới chống chân.",
+      "action": "Tú cất tấm ván lên xe, xe trên mũ kêu bip đồng ý.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Sân quán nước",
+      "props": [
+        "xe máy",
+        "quán nước"
+      ],
+      "sfx": "tiếng suối xa",
+      "fx": "bụi đất bay",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 130,
+      "end": 139,
+      "speaker": "Bắp",
+      "text": "Ngô luộc ngon quá, kéo quán về gần đúng là tiện thật.",
+      "action": "Bắp ăn ngô, bà chủ quán cười, dân bản quây quần trước quán.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Sân quán nước",
+      "props": [
+        "quán nước",
+        "Chân chống xe"
+      ],
+      "sfx": "Chân chống kêu tách",
+      "fx": "Mặt đường cuộn sóng",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 139,
+      "end": 148,
+      "speaker": "Bà chủ quán",
+      "text": "Cháu kéo thêm lần nữa được không?",
+      "action": "Bà chủ quán nhìn nồi ngô đã bán hết, mắt lấp lánh ý tưởng.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Sân quán nước",
+      "props": [
+        "Chân chống xe",
+        "tấm ván"
+      ],
+      "sfx": "đất cuộn rì rào",
+      "fx": "vệt sáng neo đường",
+      "characters": [
+        "Bà chủ quán",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 148,
+      "end": 157,
+      "speaker": "Na",
+      "text": "Bà xin kéo thêm lần nữa vì bán hết ngô rồi kìa Tú.",
+      "action": "Tú ôm tấm ván lắc đầu cười, cả bản cười theo, con dốc nằm yên dưới nắng.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Sân quán nước",
+      "props": [
+        "tấm ván",
+        "xe máy"
+      ],
+      "sfx": "tiếng suối xa",
+      "fx": "bụi đất bay",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    }
+  ]
+}

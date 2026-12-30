@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Hòn đảo kia... vừa nhấc chân chạy kìa!
+
+2
+00:00:03,250 --> 00:00:10,700
+Thuyền trưởng: Đảo này nhát lắm cháu ơi. Thấy đoàn xe là nó tưởng người ta mang tông đơ tới cắt cây.
+
+3
+00:00:11,250 --> 00:00:19,700
+Tú: Tụi cháu chỉ đi phượt thôi mà! Đảo ơi, đừng chạy nữa!
+
+4
+00:00:20,250 --> 00:00:29,700
+Na: Nó sợ tiếng máy. Mỗi lần phà nổ máy cập gần là nó lại lùi ra xa.
+
+5
+00:00:30,250 --> 00:00:38,700
+Bắp: Đảo chạy nhanh vậy, bánh của mình nguội hết rồi nè!
+
+6
+00:00:39,250 --> 00:00:48,700
+Tú: Thuyền trưởng ơi, tắt máy đi! Mình trôi nhẹ tới thôi, đừng làm đảo sợ.
+
+7
+00:00:49,250 --> 00:00:57,700
+Na: Nhìn tán dừa của nó kìa, rối tung như tóc chưa chải cả năm.
+
+8
+00:00:58,250 --> 00:01:07,700
+Tú: Đảo ơi, mình không cắt cây đâu! Mình chải tóc cho đảo nhé?
+
+9
+00:01:08,250 --> 00:01:16,700
+Thuyền trưởng: Trời đất, ba mươi năm lái phà, lần đầu thấy đảo chịu đứng yên cho chải tóc.
+
+10
+00:01:17,250 --> 00:01:26,700
+Na: Thấy chưa, đảo không ghét khách. Nó chỉ sợ bị cắt tóc thôi.
+
+11
+00:01:27,250 --> 00:01:35,700
+Bắp: Đảo ngoan vậy thì mình mời đảo ăn bánh nè!
+
+12
+00:01:36,250 --> 00:01:45,700
+Tú: Chải xong rồi! Tóc đảo mượt mà, đẹp trai nhất vùng biển luôn!
+
+13
+00:01:46,250 --> 00:01:54,700
+Na: Khoan, nó đang quay bên kia lại kìa. Hình như còn muốn gì nữa.
+
+14
+00:01:55,250 --> 00:02:04,700
+Tú: Muốn tết hai bím luôn hả? Được, đảo tóc dừa phải có hai bím mới xinh!
+
+15
+00:02:05,250 --> 00:02:13,700
+Bắp: Đảo có hai bím tóc rồi, giờ đảo là đảo xinh nhất biển, mình tặng thêm cái bánh nè!
+
+16
+00:02:14,250 --> 00:02:22,700
+Na: Nhớ nhé Tú, lần sau gặp đảo nhát, tắt máy trước, chải tóc sau, đừng rồ ga dọa nó.
+
+17
+00:02:23,250 --> 00:02:31,700
+Thuyền trưởng: Từ nay phà cập đảo, nhớ mang lược theo nhé các cháu!
+
+18
+00:02:32,250 --> 00:02:39,700
+Tú: Đi phượt nhớ nhé: gặp đảo nhát, đừng nổ máy, hãy chải tóc!

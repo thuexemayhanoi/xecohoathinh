@@ -1,0 +1,13 @@
+{
+  "id": "VFX-108",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh màn hình GPS bụng đói (XE36)",
+  "tap": "XE36",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "sao-no",
+  "seed": 73959,
+  "png": "VFX-108_vfx-hieu-ung-chot-hai-quanh-man-hinh-gps-bung-doi-xe36.png",
+  "webm_alpha": "VFX-108_vfx-hieu-ung-chot-hai-quanh-man-hinh-gps-bung-doi-xe36.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

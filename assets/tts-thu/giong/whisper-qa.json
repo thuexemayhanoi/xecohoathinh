@@ -1,0 +1,438 @@
+{
+  "XE01": {
+    "rows": [
+      {
+        "scene": 1,
+        "speaker": "Tú",
+        "file": "XE01-01.wav",
+        "script": "Ơ? Xe của mình đâu rồi?!",
+        "whisper": "Ờ, xe của mình đâu rồi?",
+        "match_diac": 0.833,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 3,
+        "speaker": "Tú",
+        "file": "XE01-03.wav",
+        "script": "Cháu chỉ nhấc mũ chào chú thôi! Nó tự chạy mất tiêu rồi!",
+        "whisper": "Cháu chỉ nhất mũ chào chú thôi. Nó tự chạy mất tiêu rồi.",
+        "match_diac": 0.923,
+        "match_nodiac": 0.923,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 4,
+        "speaker": "Na",
+        "file": "XE01-04.wav",
+        "script": "Khoan. Xe trên mũ của cậu chưa bao giờ chạy lung tung. Nó đang tìm cái gì đó.",
+        "whisper": "Hoan xe trên mũ của cậu chưa bao giờ chạy lung tung. Nó đang tìm cái gì đó.",
+        "match_diac": 0.944,
+        "match_nodiac": 0.944,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 6,
+        "speaker": "Na",
+        "file": "XE01-06.wav",
+        "script": "Nó tìm cái đầu có kiểu tóc giống chủ. Mà đầu cậu đang... nửa này nửa kia.",
+        "whisper": "Nó tìm cái đầu có kiểu tóc giống chủ mà đầu cậu đang nửa này nửa kia.",
+        "match_diac": 1.0,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 9,
+        "speaker": "Thợ cắt tóc",
+        "file": "XE01-09.wav",
+        "script": "Chết rồi, hôm nay chú cắt kiểu chỏm dựng cho cả đoàn khách!",
+        "whisper": "Chết rồi, hôm nay chú cắp kiểu chổm dựng cho cả đoàn khách.",
+        "match_diac": 0.846,
+        "match_nodiac": 0.923,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 12,
+        "speaker": "Khách tóc dựng",
+        "file": "XE01-12.wav",
+        "script": "Nó đậu đầu tôi thì tôi là chủ, đúng không? Cho tôi mượn chạy một vòng!",
+        "whisper": "Ráo đậu đầu tôi thì tôi là chủ, đúng không? Cho tôi mượn chạy một vàong.",
+        "match_diac": 0.875,
+        "match_nodiac": 0.875,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 18,
+        "speaker": "Bắp",
+        "file": "XE01-18.wav",
+        "script": "Mình tới cắt tóc mà thấy xe nhảy đầu này qua đầu kia, tưởng tiệm có xiếc luôn!",
+        "whisper": "Từng tới cắt tóc và thấy xe nhảy đầu này qua đầu kia, tưởng tiệm có giết luôn.",
+        "match_diac": 0.833,
+        "match_nodiac": 0.833,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 21,
+        "speaker": "Na",
+        "file": "XE01-21.wav",
+        "script": "Thì chổi cũng có chỏm dựng, lại còn không bao giờ đi cắt tóc.",
+        "whisper": "thì trồi cũng có trỏm dựng, lại còn không bao giờ đi cắt tóc.",
+        "match_diac": 0.857,
+        "match_nodiac": 0.857,
+        "lang_prob": 1.0
+      }
+    ],
+    "avg_match_diac": 0.889,
+    "avg_match_nodiac": 0.919
+  },
+  "XE12": {
+    "rows": [
+      {
+        "scene": 1,
+        "speaker": "Tú",
+        "file": "XE12-01.wav",
+        "script": "Ơ kìa! Biển 'đường tắt' đang dài ra trước mắt mình!",
+        "whisper": "Ok, biển đường tắt đang giải ra trước mặt mình.",
+        "match_diac": 0.667,
+        "match_nodiac": 0.762,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 2,
+        "speaker": "Bác dẫn đường",
+        "file": "XE12-02.wav",
+        "script": "Đường tắt này lạ lắm cháu ơi. Hỏi 'sắp tới chưa' là nó mọc thêm một cây số.",
+        "whisper": "Đường tác này là Lam Châu Ây. Hỏi sắp tới chưa là nó mọc thêm 1 cây số?",
+        "match_diac": 0.667,
+        "match_nodiac": 0.833,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 4,
+        "speaker": "Na",
+        "file": "XE12-04.wav",
+        "script": "Xuất phát thôi. Đường tắt mà không ai hỏi thì chắc ngắn lắm.",
+        "whisper": "xuất pha thôi. Đừng tắt mà không ai hỏi khi chấp ngắn lắm.",
+        "match_diac": 0.692,
+        "match_nodiac": 0.692,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 5,
+        "speaker": "Bắp",
+        "file": "XE12-05.wav",
+        "script": "Đi nãy giờ rồi... ủa, mình sắp tới chưa vậy?",
+        "whisper": "Đi nãy giờ rồi. Ủa, mình sắp tới chưa vậy?",
+        "match_diac": 1.0,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 8,
+        "speaker": "Bộ đàm",
+        "file": "XE12-08-out.wav",
+        "script": "Sắp tới chưa? Sắp tới chưa? Nghe rõ trả lời!",
+        "whisper": "Sắp tới chưa? Sắp tới chưa? Nghe rõ trả lời.",
+        "match_diac": 1.0,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 11,
+        "speaker": "Vẹt",
+        "file": "XE12-11-out.wav",
+        "script": "Sắp tới chưa? Sắp tới chưa?",
+        "whisper": "Sắp tới chưa? Sắp tới chưa?",
+        "match_diac": 1.0,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 14,
+        "speaker": "Vẹt",
+        "file": "XE12-14-out.wav",
+        "script": "Tới... rồi! Tới rồi!",
+        "whisper": "Tới, rồi tới rồi!",
+        "match_diac": 1.0,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 17,
+        "speaker": "Bắp",
+        "file": "XE12-17.wav",
+        "script": "Đi đường tắt mà dài vậy, bánh mình mang theo ăn hết sạch từ cây số thứ ba rồi!",
+        "whisper": "Thì điện tác mà dài vậy, bánh mịnh mang theo ăn hết sạch từ cây số thứ 3 rồi.",
+        "match_diac": 0.737,
+        "match_nodiac": 0.789,
+        "lang_prob": 1.0
+      }
+    ],
+    "avg_match_diac": 0.845,
+    "avg_match_nodiac": 0.884
+  },
+  "XE06": {
+    "rows": [
+      {
+        "scene": 1,
+        "speaker": "Tú",
+        "file": "XE06-01.wav",
+        "script": "Ai... ai đang dúi tiền qua khe cửa vậy?",
+        "whisper": "Ai? Ai đang dũ tiền qua khét cửa vậy?",
+        "match_diac": 0.778,
+        "match_nodiac": 0.778,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 2,
+        "speaker": "Khách bóng",
+        "file": "XE06-02-out.wav",
+        "script": "Cho tôi thuê một chiếc xe. Nhanh nhé, nắng sắp tới chân tôi rồi.",
+        "whisper": "Cho tôi thuê một chiếc xe, nhanh nhé, nắng sắt tứ trên tôi rồi.",
+        "match_diac": 0.786,
+        "match_nodiac": 0.786,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 4,
+        "speaker": "Na",
+        "file": "XE06-04.wav",
+        "script": "Đừng hỏi nhiều. Khách là khách. Nhưng nhớ luật của bóng: xe của bóng chỉ chạy trên vùng tối nối liền nhau.",
+        "whisper": "Đừng hỏi nhiều, khách là khách, nhưng nhớ luật của bóng xe của bóng chỉ chạy trên vùng tối nối liền nhau.",
+        "match_diac": 1.0,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 11,
+        "speaker": "Khách bóng",
+        "file": "XE06-11-out.wav",
+        "script": "Tốt quá! Tôi chạy đây... ủa, sao đường tối lại bé thế này?",
+        "whisper": "Tốt quá, tôi chạy đây, ủi, sau đường tối lại bé thế này.",
+        "match_diac": 0.846,
+        "match_nodiac": 0.846,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 17,
+        "speaker": "Bắp",
+        "file": "XE06-17.wav",
+        "script": "Khách bóng thuê xe, vậy mình bán bánh cho bóng thì bóng ăn kiểu gì ta?",
+        "whisper": "Khách bóng thuê xe. Vậy mình bán bánh cho bóng thì bóng ăn kiểu gì ta?",
+        "match_diac": 1.0,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 20,
+        "speaker": "Tú",
+        "file": "XE06-20.wav",
+        "script": "Ghi sổ: khách bóng, thuê xe bằng bóng, trả xe bằng bóng. Lãi mỗi cái ô!",
+        "whisper": "Vy sổ, khách bóng, thơi xe bằng bóng, trả xe bằng bóng, lại mỗi cao.",
+        "match_diac": 0.71,
+        "match_nodiac": 0.774,
+        "lang_prob": 1.0
+      }
+    ],
+    "avg_match_diac": 0.853,
+    "avg_match_nodiac": 0.864
+  },
+  "XE16": {
+    "rows": [
+      {
+        "scene": 1,
+        "speaker": "Tú",
+        "file": "XE16-01.wav",
+        "script": "Ơ? Đám mây kia đang giơ máy ảnh đuổi theo mình!",
+        "whisper": "Ờ, đám mây kia đang dưa máy ảnh đuổi theo mình.",
+        "match_diac": 0.818,
+        "match_nodiac": 0.909,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 2,
+        "speaker": "Mây nhiếp ảnh",
+        "file": "XE16-02.wav",
+        "script": "Đứng yên nào phượt thủ! Bình minh đẹp thế này không chụp là phí!",
+        "whisper": "Đừng yên nào phở thủ, bình minh đẹp thế này không chụp là phí.",
+        "match_diac": 0.857,
+        "match_nodiac": 0.929,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 4,
+        "speaker": "Na",
+        "file": "XE16-04.wav",
+        "script": "Luật ở đây ngược đời lắm: mây cũng đi săn ảnh phượt thủ lúc bình minh.",
+        "whisper": "Bột ở đây ngược đời lắm, may cũng đi xanh ảnh phụt thủ lúc đình mình.",
+        "match_diac": 0.625,
+        "match_nodiac": 0.75,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 5,
+        "speaker": "Mây trợ lý",
+        "file": "XE16-05-out.wav",
+        "script": "Anh ơi, phượt thủ áo vàng kia kìa! Chụp nhanh kẻo nắng lên!",
+        "whisper": "Anh ơi! Phụt thủ áo vàng kia kìa! Chụp nhanh kèo nắng lên!",
+        "match_diac": 0.846,
+        "match_nodiac": 0.923,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 7,
+        "speaker": "Bắp",
+        "file": "XE16-07.wav",
+        "script": "Tối thế này sao ăn sáng ngắm bình minh được nữa? Bánh của mình đâu rồi?",
+        "whisper": "Tối thế này sao ăn sáng ngắm bình minh được nữa, bánh của mình đâu rồi?",
+        "match_diac": 1.0,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 19,
+        "speaker": "Mây nhiếp ảnh",
+        "file": "XE16-19.wav",
+        "script": "Mai lại lên nhé! Nhớ đội mũ đẹp, tụi này chỉ chụp mũ thôi!",
+        "whisper": "Mai lại lên nhá, nhớ đợi mũ đẹp, tụi này chỉ chụp mũ thôi!",
+        "match_diac": 0.857,
+        "match_nodiac": 0.929,
+        "lang_prob": 1.0
+      }
+    ],
+    "avg_match_diac": 0.834,
+    "avg_match_nodiac": 0.907
+  },
+  "XE21": {
+    "rows": [
+      {
+        "scene": 2,
+        "speaker": "Thuyền trưởng",
+        "file": "XE21-02.wav",
+        "script": "Đảo này nhát lắm cháu ơi. Thấy đoàn xe là nó tưởng người ta mang tông đơ tới cắt cây.",
+        "whisper": "Đạo này nhát lắm cháu ơi. Thấy đoàn xe là nó tưởng người ta mang tông đo tới cách cây.",
+        "match_diac": 0.85,
+        "match_nodiac": 0.95,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 4,
+        "speaker": "Na",
+        "file": "XE21-04.wav",
+        "script": "Nó sợ tiếng máy. Mỗi lần phà nổ máy cập gần là nó lại lùi ra xa.",
+        "whisper": "Nó sợ tiếng máy, mỗi lần phà nổ máy cập gần là nó lại lùi ra xa.",
+        "match_diac": 1.0,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 5,
+        "speaker": "Bắp",
+        "file": "XE21-05.wav",
+        "script": "Đảo chạy nhanh vậy, bánh của mình nguội hết rồi nè!",
+        "whisper": "Bảo trả nhanh vậy, bánh của mình ngụi hết rồi nè.",
+        "match_diac": 0.727,
+        "match_nodiac": 0.727,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 8,
+        "speaker": "Tú",
+        "file": "XE21-08.wav",
+        "script": "Đảo ơi, mình không cắt cây đâu! Mình chải tóc cho đảo nhé?",
+        "whisper": "Đạo ơi, mình không cắt cây đâu, mình chảy tóc cho đạo nha!",
+        "match_diac": 0.692,
+        "match_nodiac": 0.846,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 16,
+        "speaker": "Na",
+        "file": "XE21-16.wav",
+        "script": "Nhớ nhé Tú, lần sau gặp đảo nhát, tắt máy trước, chải tóc sau, đừng rồ ga dọa nó.",
+        "whisper": "Nếu nhé tú, lần sau gặp đảo nhát, tắt máy trước, trải tóc sau, đừng dồ ca dọa nó.",
+        "match_diac": 0.789,
+        "match_nodiac": 0.789,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 18,
+        "speaker": "Tú",
+        "file": "XE21-18.wav",
+        "script": "Đi phượt nhớ nhé: gặp đảo nhát, đừng nổ máy, hãy chải tóc!",
+        "whisper": "Đi phần nhớ nhé, gặp đảo nhát, đừng nổ máy hay trải tốc.",
+        "match_diac": 0.692,
+        "match_nodiac": 0.846,
+        "lang_prob": 1.0
+      }
+    ],
+    "avg_match_diac": 0.792,
+    "avg_match_nodiac": 0.86
+  },
+  "XE28": {
+    "rows": [
+      {
+        "scene": 1,
+        "speaker": "Tú",
+        "file": "XE28-01.wav",
+        "script": "Sao hai mươi người giống hệt mình cùng chìa một bằng lái vậy?!",
+        "whisper": "Sau hai mấy người giống hệt mình cùng chia một bằng lái vậy.",
+        "match_diac": 0.769,
+        "match_nodiac": 0.846,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 4,
+        "speaker": "Người hẹn Tú",
+        "file": "XE28-04-out.wav",
+        "script": "Tú ơi, mình hẹn ở quán cà phê mà, sao cậu đứng cả đoàn ở ngã tư vậy?",
+        "whisper": "Tu ơi mình hẹn ở quán cà phê mà, sao cậu đứng cả đoàn ường ngã từ vậy?",
+        "match_diac": 0.833,
+        "match_nodiac": 0.944,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 6,
+        "speaker": "Na",
+        "file": "XE28-06.wav",
+        "script": "Thấy chưa? Ai cũng muốn đi trước để khỏi muộn, nên hàng xe chỉ dài thêm thôi.",
+        "whisper": "Thế chưa? Ai cũng muốn đi trước để khỏi muộn nên hàng xe chỉ dài thêm thôi.",
+        "match_diac": 0.941,
+        "match_nodiac": 0.941,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 7,
+        "speaker": "Bắp",
+        "file": "XE28-07.wav",
+        "script": "Đông Tú vậy thì chia bánh sao cho đủ đây trời?",
+        "whisper": "Trong túi vậy thì chia bánh sao cho đủ đây trời.",
+        "match_diac": 0.818,
+        "match_nodiac": 0.818,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 11,
+        "speaker": "Người hẹn Tú",
+        "file": "XE28-11.wav",
+        "script": "Được luôn! Mình đang ở gần ngã tư, tới ngay đây!",
+        "whisper": "Được luôn, mình đang ở gần ngã tư từ ngày đây.",
+        "match_diac": 0.818,
+        "match_nodiac": 0.909,
+        "lang_prob": 1.0
+      },
+      {
+        "scene": 18,
+        "speaker": "Tú bản sao",
+        "file": "XE28-18.wav",
+        "script": "Ủa, ngã tư này mới đúng chứ? Mình đứng nhầm ngã tư nãy giờ!",
+        "whisper": "Ủa, Nga Tư này mới đúng chứ? Mình đứng nhầm Nga Tư nãy giờ.",
+        "match_diac": 0.857,
+        "match_nodiac": 1.0,
+        "lang_prob": 1.0
+      }
+    ],
+    "avg_match_diac": 0.839,
+    "avg_match_nodiac": 0.91
+  }
+}

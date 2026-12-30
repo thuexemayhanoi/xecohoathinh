@@ -1,0 +1,384 @@
+{
+  "episode": "XE03",
+  "title": "Cái mũ đòi nghỉ phép",
+  "theme": "Mũ xe phép thuật",
+  "place": "Tiệm xe",
+  "rule": "Mỗi chuyến đi, xe được chọn một điểm nghỉ.",
+  "duration_sec": 159,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 190,
+    "estimated_speech_sec": 73.1,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Chủ tiệm rửa xe"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Xe trên mũ đang nằm võng ngủ kìa!",
+      "action": "Xe con nằm võng mini trên vành mũ, hai gương cụp xuống, chữ Zzz bay lên.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Tiệm xe",
+      "props": [
+        "Mũ xe vàng",
+        "võng mini"
+      ],
+      "sfx": "Máy nổ lụp bụp",
+      "fx": "Chữ Zzz bay lên",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Nó còn treo biển: xin nghỉ phép một ngày.",
+      "action": "Na gỡ tấm biển nhỏ xíu trên mũ, Tú tròn mắt nhìn xe ngáp.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Tiệm xe",
+      "props": [
+        "võng mini",
+        "phiếu đặt phòng"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "bong bóng bọt",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Tú",
+      "text": "Hôm nay mình phải giao xe khắp phố, nghỉ sao được?",
+      "action": "Tú chỉ hàng xe chờ giao, xe con quay gương đi, võng đung đưa.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Tiệm xe",
+      "props": [
+        "phiếu đặt phòng",
+        "lịch treo tường"
+      ],
+      "sfx": "bọt xà phòng",
+      "fx": "vệt sáng phiếu phòng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Na",
+      "text": "Mỗi chuyến đi, xe được chọn một điểm nghỉ. Hôm qua cậu chạy mười chuyến liền.",
+      "action": "Na đếm trên lịch: mười dấu tích, không một ngày nghỉ nào.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Tiệm xe",
+      "props": [
+        "lịch treo tường",
+        "Mũ xe vàng"
+      ],
+      "sfx": "Máy nổ lụp bụp",
+      "fx": "Chữ Zzz bay lên",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 42,
+      "speaker": "Tú",
+      "text": "Vậy mình cho nó nghỉ ở... sân tiệm này luôn!",
+      "action": "Tú đặt mũ xuống ghế, xe con lắc gương, chỉ vào tờ lịch du lịch.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Tiệm xe",
+      "props": [
+        "Mũ xe vàng",
+        "võng mini"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "bong bóng bọt",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "speaker": "Na",
+      "text": "Nó muốn điểm nghỉ thật sự: biển, núi hoặc hồ.",
+      "action": "Ba hình biển, núi, hồ hiện trong bong bóng mơ của xe con.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Tiệm xe",
+      "props": [
+        "võng mini",
+        "phiếu đặt phòng"
+      ],
+      "sfx": "bọt xà phòng",
+      "fx": "vệt sáng phiếu phòng",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "speaker": "Tú",
+      "text": "Biển xa, núi xa, hồ cũng xa. Gạch hết, chọn gần nhất!",
+      "action": "Tú gạch cả ba hình trên lịch, xe con tỉnh dậy, gương dựng đứng.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Phố trước tiệm",
+      "props": [
+        "phiếu đặt phòng",
+        "lịch treo tường"
+      ],
+      "sfx": "Máy nổ lụp bụp",
+      "fx": "Chữ Zzz bay lên",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 60,
+      "end": 69,
+      "speaker": "Na",
+      "text": "Cậu gạch điểm nghỉ của nó, nó tự đặt phòng luôn rồi này.",
+      "action": "Máy in trong tiệm nhả phiếu đặt phòng đôi, xe con kêu bip đắc ý.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Phố trước tiệm",
+      "props": [
+        "lịch treo tường",
+        "Mũ xe vàng"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "bong bóng bọt",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 69,
+      "end": 78,
+      "speaker": "Tú",
+      "text": "Phòng đôi? Ai đi với nó mà phòng đôi?",
+      "action": "Tú đọc phiếu, xe con chỉ gương vào Tú rồi chỉ vào chính nó.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Phố trước tiệm",
+      "props": [
+        "Mũ xe vàng",
+        "võng mini"
+      ],
+      "sfx": "bọt xà phòng",
+      "fx": "vệt sáng phiếu phòng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 78,
+      "end": 87,
+      "speaker": "Bắp",
+      "text": "Nghỉ phép mà có phòng đôi, cho mình đi ké với!",
+      "action": "Bắp ôm gối chạy tới, xe con lắc gương, phiếu chỉ ghi hai suất.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Phố trước tiệm",
+      "props": [
+        "võng mini",
+        "phiếu đặt phòng"
+      ],
+      "sfx": "Máy nổ lụp bụp",
+      "fx": "Chữ Zzz bay lên",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 87,
+      "end": 96,
+      "speaker": "Na",
+      "text": "Địa chỉ trong phiếu không phải khách sạn. Đọc kỹ đi Tú.",
+      "action": "Na soi phiếu: địa chỉ là tiệm rửa xe ở cuối phố, giờ nhận phòng là ngay bây giờ.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Phố trước tiệm",
+      "props": [
+        "phiếu đặt phòng",
+        "lịch treo tường"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "bong bóng bọt",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 96,
+      "end": 105,
+      "speaker": "Tú",
+      "text": "Nó đặt phòng ở tiệm rửa xe? Để làm gì chứ?",
+      "action": "Tú đội mũ lên, xe con lập tức chỉ đường, võng gấp gọn như chưa từng ngủ.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Phố trước tiệm",
+      "props": [
+        "lịch treo tường",
+        "Mũ xe vàng"
+      ],
+      "sfx": "bọt xà phòng",
+      "fx": "vệt sáng phiếu phòng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 105,
+      "end": 114,
+      "speaker": "Na",
+      "text": "Đi theo địa chỉ đi. Điểm nghỉ của xe máy, chắc chắn liên quan tới nước.",
+      "action": "Đoàn đi qua phố, xe con hát bip bip, Tú vẫn ngơ ngác ôm phiếu.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Tiệm rửa xe",
+      "props": [
+        "Mũ xe vàng",
+        "võng mini"
+      ],
+      "sfx": "Máy nổ lụp bụp",
+      "fx": "Chữ Zzz bay lên",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 114,
+      "end": 123,
+      "speaker": "Chủ tiệm rửa xe",
+      "text": "Hai suất tắm bọt đặt trước, mời vào!",
+      "action": "Chủ tiệm mở cửa, hai vòi bọt phun ra, một cho xe lớn, một mini cho xe trên mũ.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Tiệm rửa xe",
+      "props": [
+        "võng mini",
+        "phiếu đặt phòng"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "bong bóng bọt",
+      "characters": [
+        "Chủ tiệm rửa xe",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 123,
+      "end": 132,
+      "speaker": "Tú",
+      "text": "À, phòng đôi là hai suất tắm bọt!",
+      "action": "Xe con lao vào chậu bọt mini, lăn vòng vòng sung sướng, gương đầy bong bóng.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Tiệm rửa xe",
+      "props": [
+        "phiếu đặt phòng",
+        "lịch treo tường"
+      ],
+      "sfx": "bọt xà phòng",
+      "fx": "vệt sáng phiếu phòng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 132,
+      "end": 141,
+      "speaker": "Na",
+      "text": "Còn suất của cậu kìa, đừng trốn.",
+      "action": "Vòi bọt thứ hai quay sang Tú, bọt phủ kín áo vàng, chỉ còn chỏm tóc dựng thò ra.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Tiệm rửa xe",
+      "props": [
+        "lịch treo tường",
+        "Mũ xe vàng"
+      ],
+      "sfx": "Máy nổ lụp bụp",
+      "fx": "Chữ Zzz bay lên",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 141,
+      "end": 150,
+      "speaker": "Tú",
+      "text": "Nghỉ phép kiểu này... cũng mát thật!",
+      "action": "Tú cười trong đống bọt, xe con sạch bóng kêu bip, biển xin nghỉ phép tự rơi xuống.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Tiệm rửa xe",
+      "props": [
+        "Mũ xe vàng",
+        "võng mini"
+      ],
+      "sfx": "tiếng ngáp",
+      "fx": "bong bóng bọt",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 150,
+      "end": 159,
+      "speaker": "Bắp",
+      "text": "Lần sau xe nghỉ phép, nhớ đặt phòng ba suất nha!",
+      "action": "Bắp nhảy vào chậu bọt còn thừa, cả ba cùng cười, xe con treo biển: mai làm việc tiếp.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Tiệm rửa xe",
+      "props": [
+        "võng mini",
+        "phiếu đặt phòng"
+      ],
+      "sfx": "bọt xà phòng",
+      "fx": "vệt sáng phiếu phòng",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    }
+  ]
+}

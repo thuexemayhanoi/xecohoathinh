@@ -116,7 +116,8 @@
     "qa": "QA.md",
     "contact_sheet": "QA-contact8.jpg",
     "script_json": "kich-ban/XE12.json",
-    "engine": "engine/render_xe12.py"
+    "engine": "engine/render_xe12.py",
+    "mp4_giong": "XE12-giong.mp4"
   },
   "declarations": {
     "made_for_kids": null,
@@ -124,5 +125,5 @@
     "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
   },
   "note": "SEO JSON mẫu cho lô ưu tiên; không bịa số liệu tìm kiếm/CTR",
-  "voice_status": "HOLD — chờ TTS tiếng Việt; bản này có nhạc + SFX synth + phụ đề đốt/SRT, không dùng giọng giả"
+  "voice_status": "ĐÃ THU+MUX 30/12/2026: XE12-giong.mp4, 20 câu VieNeu-TTS v3 (Apache-2.0), -14.04 LUFS, Whisper mẫu 8 câu khớp 0.845; CHƯA người nghe — chờ Tu nghe duyệt"
 }

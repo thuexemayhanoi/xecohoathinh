@@ -1,0 +1,13 @@
+{
+  "id": "VFX-019",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh hộp xe chưa bóc (XE07)",
+  "tap": "XE07",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "giot-nuoc",
+  "seed": 70666,
+  "png": "VFX-019_vfx-hieu-ung-luat-kich-hoat-quanh-hop-xe-chua-boc-xe07.png",
+  "webm_alpha": "VFX-019_vfx-hieu-ung-luat-kich-hoat-quanh-hop-xe-chua-boc-xe07.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

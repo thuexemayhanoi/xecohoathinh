@@ -1,0 +1,13 @@
+{
+  "id": "VFX-104",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh khóa chống trộm ôm như gấu bông (XE35)",
+  "tap": "XE35",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "bui-banh-xe",
+  "seed": 73811,
+  "png": "VFX-104_vfx-hieu-ung-rac-roi-tang-cap-quanh-khoa-chong-trom-om-nhu-g.png",
+  "webm_alpha": "VFX-104_vfx-hieu-ung-rac-roi-tang-cap-quanh-khoa-chong-trom-om-nhu-g.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

@@ -1,0 +1,387 @@
+{
+  "episode": "XE35",
+  "title": "Trạm sạc bằng lời ru",
+  "theme": "Phượt vũ trụ",
+  "place": "Khách sạn sao",
+  "rule": "Xe chỉ tích điện trong lúc ngủ mơ.",
+  "duration_sec": 167,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 216,
+    "estimated_speech_sec": 83.1,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Chủ khách sạn sao"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Xe điện ngáp một cái rồi sáng đủ pin kìa!",
+      "action": "Xe điện của đoàn ngáp dài, đèn pin sáng đầy, mọi người tròn mắt.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Khách sạn sao",
+      "props": [
+        "Xe điện",
+        "khóa chống trộm"
+      ],
+      "sfx": "Tiếng ngáp xe điện",
+      "fx": "Pin đầy phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Chủ khách sạn sao",
+      "text": "Xe ở khách sạn này chỉ tích điện trong lúc ngủ mơ.",
+      "action": "Chủ khách sạn chỉ biển trạm sạc bằng lời ru ở sảnh, giường nhỏ cho từng xe.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Khách sạn sao",
+      "props": [
+        "khóa chống trộm",
+        "gối ôm"
+      ],
+      "sfx": "lời ru êm",
+      "fx": "bong bóng giấc mơ",
+      "characters": [
+        "Chủ khách sạn sao",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Na",
+      "text": "Xe ngủ mơ càng sâu, pin càng đầy. Ru xe ngủ là cách sạc.",
+      "action": "Na thử hát ru khe khẽ, xe điện lim dim, vạch pin nhích lên.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Khách sạn sao",
+      "props": [
+        "gối ôm",
+        "đèn ngủ sao"
+      ],
+      "sfx": "pin sạc kêu bíp",
+      "fx": "sao lấp lánh",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Tú",
+      "text": "Đêm nay đoàn mình ru xe ngủ, sáng mai pin đầy đi tiếp.",
+      "action": "Đoàn xếp xe vào giường sạc, tắt đèn sảnh, sao ngoài cửa sổ lấp lánh.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Khách sạn sao",
+      "props": [
+        "đèn ngủ sao",
+        "Xe điện"
+      ],
+      "sfx": "Tiếng ngáp xe điện",
+      "fx": "Pin đầy phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 43,
+      "speaker": "Bắp",
+      "text": "Mình ru xe bằng bài hát về bánh nướng, xe mơ thấy bánh là no pin.",
+      "action": "Bắp hát ru, xe điện của Bắp ngủ ngon, pin đầy dần, bong bóng mơ hình bánh bay lên.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Khách sạn sao",
+      "props": [
+        "Xe điện",
+        "khóa chống trộm"
+      ],
+      "sfx": "lời ru êm",
+      "fx": "bong bóng giấc mơ",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 53,
+      "speaker": "Na",
+      "text": "Ru cả đoàn ngủ rồi, riêng xe của Tú cứ thức canh.",
+      "action": "Cả sảnh ngủ yên, xe Tú mở đèn pha canh chừng, pin không nhích lên chút nào.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Khách sạn sao",
+      "props": [
+        "khóa chống trộm",
+        "gối ôm"
+      ],
+      "sfx": "pin sạc kêu bíp",
+      "fx": "sao lấp lánh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 53,
+      "end": 63,
+      "speaker": "Tú",
+      "text": "Xe ơi, ngủ đi, không ai trộm xe trong khách sạn sao đâu.",
+      "action": "Xe lắc gương, chỉ khóa chống trộm, sợ mất trộm nên không dám ngủ.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Sảnh khách sạn sao",
+      "props": [
+        "gối ôm",
+        "đèn ngủ sao"
+      ],
+      "sfx": "Tiếng ngáp xe điện",
+      "fx": "Pin đầy phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 63,
+      "end": 73,
+      "speaker": "Chủ khách sạn sao",
+      "text": "Xe sợ mất trộm thì không mơ được, pin không đầy đâu cháu.",
+      "action": "Chủ khách sạn đưa gối ôm hình khóa chống trộm, Tú nảy ra ý tưởng.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Sảnh khách sạn sao",
+      "props": [
+        "đèn ngủ sao",
+        "Xe điện"
+      ],
+      "sfx": "lời ru êm",
+      "fx": "bong bóng giấc mơ",
+      "characters": [
+        "Tú",
+        "Chủ khách sạn sao"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 73,
+      "end": 83,
+      "speaker": "Na",
+      "text": "Cho xe ôm khóa chống trộm như gấu bông, xe sẽ yên tâm ngủ.",
+      "action": "Tú đặt khóa chống trộm vào lòng xe, xe ôm khóa, đèn pha lim dim dần.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Sảnh khách sạn sao",
+      "props": [
+        "Xe điện",
+        "khóa chống trộm"
+      ],
+      "sfx": "pin sạc kêu bíp",
+      "fx": "sao lấp lánh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 83,
+      "end": 93,
+      "speaker": "Tú",
+      "text": "Ngủ ngoan nhé xe, khóa ở đây, mình ở ngay cạnh.",
+      "action": "Tú hát ru khe khẽ, xe điện ngủ sâu, bong bóng giấc mơ hiện đường về đích.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Sảnh khách sạn sao",
+      "props": [
+        "khóa chống trộm",
+        "gối ôm"
+      ],
+      "sfx": "Tiếng ngáp xe điện",
+      "fx": "Pin đầy phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 93,
+      "end": 103,
+      "speaker": "Bắp",
+      "text": "Xe mơ thấy về đích kìa, pin đầy nhanh thật.",
+      "action": "Trong bong bóng mơ, xe chạy trên đường sao, vạch pin đầy dần từng nấc.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Sảnh khách sạn sao",
+      "props": [
+        "gối ôm",
+        "đèn ngủ sao"
+      ],
+      "sfx": "lời ru êm",
+      "fx": "bong bóng giấc mơ",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 103,
+      "end": 113,
+      "speaker": "Na",
+      "text": "Pin đầy rồi, sáng mai đoàn đi tiếp không lo hết điện.",
+      "action": "Đèn pin sáng xanh, cả sảnh xe ngủ yên, lời ru êm vang khắp khách sạn.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Sảnh khách sạn sao",
+      "props": [
+        "đèn ngủ sao",
+        "Xe điện"
+      ],
+      "sfx": "pin sạc kêu bíp",
+      "fx": "sao lấp lánh",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 113,
+      "end": 122,
+      "speaker": "Chủ khách sạn sao",
+      "text": "Khách sạn sao chúc đoàn ngủ ngon, xe mơ đẹp.",
+      "action": "Chủ khách sạn tắt đèn sảnh, sao ngoài cửa sổ nhấp nháy như đèn ngủ.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Bãi xe khách sạn sao",
+      "props": [
+        "Xe điện",
+        "khóa chống trộm"
+      ],
+      "sfx": "Tiếng ngáp xe điện",
+      "fx": "Pin đầy phát sáng",
+      "characters": [
+        "Chủ khách sạn sao",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 122,
+      "end": 131,
+      "speaker": "Tú",
+      "text": "Sáng rồi, pin đầy, đoàn mình lên đường thôi!",
+      "action": "Nắng sao chiếu vào sảnh, đoàn dắt xe ra, xe Tú vẫn ôm khóa ngủ ngon.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Bãi xe khách sạn sao",
+      "props": [
+        "khóa chống trộm",
+        "gối ôm"
+      ],
+      "sfx": "lời ru êm",
+      "fx": "bong bóng giấc mơ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 131,
+      "end": 140,
+      "speaker": "Bắp",
+      "text": "Xe Tú chưa dậy kìa, nó ngủ say quá rồi.",
+      "action": "Xe điện ngáy khò khò, ôm khóa chống trộm, pin đầy sáng rực.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Bãi xe khách sạn sao",
+      "props": [
+        "gối ôm",
+        "đèn ngủ sao"
+      ],
+      "sfx": "pin sạc kêu bíp",
+      "fx": "sao lấp lánh",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 140,
+      "end": 149,
+      "speaker": "Na",
+      "text": "Đánh thức nhẹ thôi, xe đang mơ đoạn hay nhất đấy.",
+      "action": "Tú gõ nhẹ yên xe, xe hé đèn pha, bong bóng mơ hiện vạch đích gần kề.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Bãi xe khách sạn sao",
+      "props": [
+        "đèn ngủ sao",
+        "Xe điện"
+      ],
+      "sfx": "Tiếng ngáp xe điện",
+      "fx": "Pin đầy phát sáng",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 149,
+      "end": 158,
+      "speaker": "Tú",
+      "text": "Xe ơi dậy đi, mình về đích thật còn vui hơn mơ.",
+      "action": "Xe lắc gương, ôm khóa chặt hơn, đèn pha nhắm lại ngủ tiếp.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Bãi xe khách sạn sao",
+      "props": [
+        "Xe điện",
+        "khóa chống trộm"
+      ],
+      "sfx": "lời ru êm",
+      "fx": "bong bóng giấc mơ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 158,
+      "end": 167,
+      "speaker": "Chủ khách sạn sao",
+      "text": "Sáng pin đầy, xe xin ngủ thêm vì mơ sắp về đích rồi.",
+      "action": "Cả đoàn cười, ngồi chờ xe ngủ nốt giấc mơ, Bắp ăn sáng ngay tại sảnh.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Bãi xe khách sạn sao",
+      "props": [
+        "khóa chống trộm",
+        "gối ôm"
+      ],
+      "sfx": "pin sạc kêu bíp",
+      "fx": "sao lấp lánh",
+      "characters": [
+        "Bắp",
+        "Chủ khách sạn sao",
+        "Tú"
+      ]
+    }
+  ]
+}

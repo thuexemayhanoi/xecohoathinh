@@ -1,0 +1,64 @@
+{
+  "episode": "XE22",
+  "language": "vi",
+  "duration_sec": 166,
+  "title_options": [
+    "Xe máy bị say sóng | Xe Cộ Hoạt Hình XE22",
+    "Tú và chiếc xe trên mũ: Xe máy bị say sóng",
+    "Xe máy bị say sóng — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Xe trên mũ tái xanh, ợ ra bong bóng. Xe say sóng sẽ biến mọi thứ trong giỏ thành đồ biển. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE22 «Xe máy bị say sóng» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "xe máy bị say sóng",
+    "biển đảo",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "XE MÁY BỊ SAY SÓNG",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Xe say sóng sẽ biến mọi thứ trong giỏ thành đồ biển.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4"
+    },
+    {
+      "time": "0:33",
+      "label": "Cảnh 5"
+    }
+  ],
+  "files": {
+    "mp4": "XE22.mp4",
+    "srt": "XE22.srt",
+    "thumbnail": "XE22.jpg",
+    "script_json": "kich-ban/XE22.json",
+    "mp4_giong": "XE22-giong.mp4"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR"
+}

@@ -117,7 +117,8 @@
     "srt": "XE01.srt",
     "thumbnail": "XE01.jpg",
     "qa": "QA.md",
-    "script_json": "kich-ban/XE01.json"
+    "script_json": "kich-ban/XE01.json",
+    "mp4_giong": "XE01-giong.mp4"
   },
   "declarations": {
     "made_for_kids": null,
@@ -128,8 +129,8 @@
   "audio": {
     "music_sfx": "synth numpy (nhạc nền + tiếng động theo cảnh)",
     "target_lufs": -14,
-    "voice_status": "HOLD — chờ TTS tiếng Việt",
-    "voice_note": "Chưa có giọng thoại: không có TTS Việt local (VieNeu/espeak/piper không cài sẵn); edge-tts cài free nhưng speech.platform.bing.com bị proxy chặn SSL nên không dùng. Bản hiện tại có nhạc+SFX, phụ đề đốt theo thoại + SRT kèm; gắn giọng TTS sau rồi mux lại, không cần render lại hình."
+    "voice_status": "ĐÃ THU+MUX 30/12/2026: XE01-giong.mp4, 21 câu VieNeu-TTS v3 (Apache-2.0), -14.02 LUFS, Whisper mẫu 8 câu khớp 0.889; CHƯA người nghe — chờ Tu nghe duyệt",
+    "voice_note": "Giọng: Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Thợ cắt tóc=Phạm Tuyên, Khách tóc dựng=Xuân Vĩnh. Bảng giọng assets/tts-thu/bang-giong.md. Khi đăng ghi công 'Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0' + nhãn nội dung tổng hợp."
   },
   "video": {
     "width": 1080,
@@ -137,5 +138,6 @@
     "fps": 30,
     "render": "vẽ 540x960 @15fps, scale lanczos 1080x1920 @30fps",
     "subtitles_burned": true
-  }
+  },
+  "voice_status": "ĐÃ THU+MUX 30/12/2026: XE01-giong.mp4, 21 câu VieNeu-TTS v3 (Apache-2.0), -14.02 LUFS, Whisper mẫu 8 câu khớp 0.889; CHƯA người nghe — chờ Tu nghe duyệt"
 }

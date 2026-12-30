@@ -1,0 +1,79 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ai... ai đang dúi tiền qua khe cửa vậy?
+
+2
+00:00:03,250 --> 00:00:11,700
+Khách bóng: Cho tôi thuê một chiếc xe. Nhanh nhé, nắng sắp tới chân tôi rồi.
+
+3
+00:00:12,250 --> 00:00:20,700
+Tú: Thuê xe thì được, nhưng anh... anh là cái bóng thật hả?
+
+4
+00:00:21,250 --> 00:00:30,700
+Na: Đừng hỏi nhiều. Khách là khách. Nhưng nhớ luật của bóng: xe của bóng chỉ chạy trên vùng tối nối liền nhau.
+
+5
+00:00:31,250 --> 00:00:38,700
+Khách bóng: Cảm ơn! Tôi đi một vòng rồi trả ngay trước giờ nắng gắt!
+
+6
+00:00:39,250 --> 00:00:47,700
+Tú: Na ơi, trưa rồi! Nắng chia phố thành từng mảng, đường tối đứt hết rồi!
+
+7
+00:00:48,250 --> 00:00:55,700
+Khách bóng: Cứu tôi với! Tôi kẹt ở đây, nắng vây bốn phía rồi!
+
+8
+00:00:56,250 --> 00:01:04,700
+Tú: Đợi đó! Mình chạy ra dắt anh về!
+
+9
+00:01:05,250 --> 00:01:12,700
+Na: Không dắt được đâu. Bóng chỉ đi trên tối. Muốn cứu, phải nối đường tối từ đây tới chỗ anh ấy.
+
+10
+00:01:13,250 --> 00:01:21,700
+Tú: Ô! Bung hết ô ra, mình làm cầu bóng cho anh ấy chạy về!
+
+11
+00:01:22,250 --> 00:01:29,700
+Khách bóng: Tốt quá! Tôi chạy đây... ủa, sao đường tối lại bé thế này?
+
+12
+00:01:30,250 --> 00:01:38,700
+Tú: Anh kẹt dưới bóng một con gà! Gà ơi, đi chỗ khác chơi đi mà!
+
+13
+00:01:39,250 --> 00:01:46,700
+Na: Đừng đuổi. Dời ô theo gà, nối lại đường cho khách chạy tiếp.
+
+14
+00:01:47,250 --> 00:01:55,700
+Khách bóng: Về tới nơi rồi! Cảm ơn hai bạn, nắng trưa đáng sợ thật đấy!
+
+15
+00:01:56,250 --> 00:02:03,700
+Tú: Anh trả xe nhé, để em ghi sổ. Ủa... sao xe nhẹ thế này?
+
+16
+00:02:04,250 --> 00:02:12,700
+Na: Anh ấy trả bóng xe. Còn xe thật của mình... vẫn đang phơi nắng ngoài kia kìa.
+
+17
+00:02:13,250 --> 00:02:20,700
+Bắp: Khách bóng thuê xe, vậy mình bán bánh cho bóng thì bóng ăn kiểu gì ta?
+
+18
+00:02:21,250 --> 00:02:28,700
+Na: Bắp, đừng dụ khách ra nắng. Bóng mà gặp nắng gắt là tan như kem vậy đó.
+
+19
+00:02:29,250 --> 00:02:36,700
+Khách bóng: Mai tôi lại thuê nhé! Nhưng cho tôi thuê sớm, trước khi nắng dậy.
+
+20
+00:02:37,250 --> 00:02:43,700
+Tú: Ghi sổ: khách bóng, thuê xe bằng bóng, trả xe bằng bóng. Lãi mỗi cái ô!

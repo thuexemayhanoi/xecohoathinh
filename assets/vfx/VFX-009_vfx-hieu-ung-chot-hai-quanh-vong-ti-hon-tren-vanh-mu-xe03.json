@@ -1,0 +1,13 @@
+{
+  "id": "VFX-009",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh võng tí hon trên vành mũ (XE03)",
+  "tap": "XE03",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "sao-no",
+  "seed": 70296,
+  "png": "VFX-009_vfx-hieu-ung-chot-hai-quanh-vong-ti-hon-tren-vanh-mu-xe03.png",
+  "webm_alpha": "VFX-009_vfx-hieu-ung-chot-hai-quanh-vong-ti-hon-tren-vanh-mu-xe03.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

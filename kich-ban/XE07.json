@@ -1,0 +1,389 @@
+{
+  "episode": "XE07",
+  "title": "Trả xe trước khi thuê",
+  "theme": "Tiệm thuê xe",
+  "place": "Quầy thuê xe",
+  "rule": "Cửa trả xe đi trước cửa cho thuê đúng một ngày.",
+  "duration_sec": 169,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 218,
+    "estimated_speech_sec": 83.8,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Khách trả xe",
+    "Chủ tiệm"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Anh trả chiếc xe em còn chưa bóc hộp?!",
+      "action": "Khách dắt chiếc xe còn nguyên hộp giấy tới quầy, Tú cầm phiếu thuê chưa ghi tên.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Xe còn nguyên hộp",
+        "phiếu thuê xe"
+      ],
+      "sfx": "Tiếng bóc hộp",
+      "fx": "Vệt sáng một ngày",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Khách trả xe",
+      "text": "Anh thuê hôm qua, nay trả đúng hẹn nhé.",
+      "action": "Khách chìa chìa khóa, Tú nhìn hộp xe chưa mở, ngơ ngác.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "phiếu thuê xe",
+        "dấu móng vịt"
+      ],
+      "sfx": "còi xe mới",
+      "fx": "dấu móng phát sáng",
+      "characters": [
+        "Tú",
+        "Khách trả xe"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Na",
+      "text": "Khoan, xe này trong kho vẫn còn nguyên niêm phong mà.",
+      "action": "Na kiểm tra kho: chiếc xe giống hệt vẫn nằm trong hộp, hai xe cùng kêu bip.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "dấu móng vịt",
+        "bản đồ phố"
+      ],
+      "sfx": "tiếng vịt kêu xa",
+      "fx": "mũi tên bản đồ",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Chủ tiệm",
+      "text": "Cửa trả xe của tiệm mình đi trước cửa cho thuê đúng một ngày đấy cháu.",
+      "action": "Chủ tiệm chỉ hai cửa: cửa trả sáng đèn hôm nay, cửa thuê sáng đèn ngày mai.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "bản đồ phố",
+        "Xe còn nguyên hộp"
+      ],
+      "sfx": "Tiếng bóc hộp",
+      "fx": "Vệt sáng một ngày",
+      "characters": [
+        "Chủ tiệm",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 43,
+      "speaker": "Tú",
+      "text": "Nghĩa là khách trả xe hôm nay, mai mới tới thuê ạ?",
+      "action": "Tú vẽ dòng thời gian, khách gật đầu như chuyện thường ngày.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "Xe còn nguyên hộp",
+        "phiếu thuê xe"
+      ],
+      "sfx": "còi xe mới",
+      "fx": "dấu móng phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 53,
+      "speaker": "Na",
+      "text": "Vậy chiếc xe anh trả chính là xe ngày mai anh sẽ thuê.",
+      "action": "Na soi yên xe: đầy dấu móng vịt nhỏ xíu in trên yên.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Quầy thuê xe",
+      "props": [
+        "phiếu thuê xe",
+        "dấu móng vịt"
+      ],
+      "sfx": "tiếng vịt kêu xa",
+      "fx": "mũi tên bản đồ",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 53,
+      "end": 63,
+      "speaker": "Tú",
+      "text": "Yên xe đầy dấu móng vịt! Mai anh đi qua ao à?",
+      "action": "Khách gãi đầu, dấu móng vịt phát sáng mờ trên yên xe.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Sân tiệm thuê xe",
+      "props": [
+        "dấu móng vịt",
+        "bản đồ phố"
+      ],
+      "sfx": "Tiếng bóc hộp",
+      "fx": "Vệt sáng một ngày",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 63,
+      "end": 73,
+      "speaker": "Khách trả xe",
+      "text": "Mai anh định đi đường tắt qua bờ ao cho nhanh.",
+      "action": "Khách chỉ bản đồ đường qua ao, Tú lắc đầu quầy quậy.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Sân tiệm thuê xe",
+      "props": [
+        "bản đồ phố",
+        "Xe còn nguyên hộp"
+      ],
+      "sfx": "còi xe mới",
+      "fx": "dấu móng phát sáng",
+      "characters": [
+        "Tú",
+        "Khách trả xe"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 73,
+      "end": 83,
+      "speaker": "Na",
+      "text": "Nếu mai anh tránh ao, dấu móng này sẽ không xuất hiện.",
+      "action": "Na khoanh tròn đường qua phố trên bản đồ, dài hơn nhưng khô ráo.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Sân tiệm thuê xe",
+      "props": [
+        "Xe còn nguyên hộp",
+        "phiếu thuê xe"
+      ],
+      "sfx": "tiếng vịt kêu xa",
+      "fx": "mũi tên bản đồ",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 83,
+      "end": 93,
+      "speaker": "Tú",
+      "text": "Anh hứa nhé: mai đi đường qua phố, né sạch ao hồ.",
+      "action": "Tú bắt khách ký cam kết tránh ao, khách ký, dấu móng mờ đi một nửa.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Sân tiệm thuê xe",
+      "props": [
+        "phiếu thuê xe",
+        "dấu móng vịt"
+      ],
+      "sfx": "Tiếng bóc hộp",
+      "fx": "Vệt sáng một ngày",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 93,
+      "end": 103,
+      "speaker": "Bắp",
+      "text": "Đường qua phố có quán bánh, đi đường đó là đúng bài rồi.",
+      "action": "Bắp chỉ quán bánh trên bản đồ, khách cười, gật đầu chắc chắn.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Sân tiệm thuê xe",
+      "props": [
+        "dấu móng vịt",
+        "bản đồ phố"
+      ],
+      "sfx": "còi xe mới",
+      "fx": "dấu móng phát sáng",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 103,
+      "end": 113,
+      "speaker": "Khách trả xe",
+      "text": "Nhưng nếu anh không qua ao, sao yên xe lại có dấu móng?",
+      "action": "Khách nhìn dấu móng còn mờ, cả nhóm cùng nhìn ra cửa tiệm.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Sân tiệm thuê xe",
+      "props": [
+        "bản đồ phố",
+        "Xe còn nguyên hộp"
+      ],
+      "sfx": "tiếng vịt kêu xa",
+      "fx": "mũi tên bản đồ",
+      "characters": [
+        "Khách trả xe",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 113,
+      "end": 123,
+      "speaker": "Na",
+      "text": "Vì tương lai chưa chốt. Mình vừa đổi đường đi của ngày mai.",
+      "action": "Dấu móng vịt trên yên nhạt dần rồi biến mất, xe kêu bip nhẹ nhõm.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Đường qua phố",
+      "props": [
+        "Xe còn nguyên hộp",
+        "phiếu thuê xe"
+      ],
+      "sfx": "Tiếng bóc hộp",
+      "fx": "Vệt sáng một ngày",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 123,
+      "end": 133,
+      "speaker": "Tú",
+      "text": "Vậy mai anh tới thuê xe, em giao đúng chiếc này, yên sạch bong.",
+      "action": "Tú cất xe vào kho, ghi phiếu thuê ngày mai, khách vẫy tay ra về.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Đường qua phố",
+      "props": [
+        "phiếu thuê xe",
+        "dấu móng vịt"
+      ],
+      "sfx": "còi xe mới",
+      "fx": "dấu móng phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 133,
+      "end": 142,
+      "speaker": "Chủ tiệm",
+      "text": "Giỏi lắm. Trả xe trước khi thuê mà vẫn xử lý được.",
+      "action": "Chủ tiệm vỗ vai Tú, Na đóng sổ, Bắp ăn mừng bằng cái bánh.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Đường qua phố",
+      "props": [
+        "dấu móng vịt",
+        "bản đồ phố"
+      ],
+      "sfx": "tiếng vịt kêu xa",
+      "fx": "mũi tên bản đồ",
+      "characters": [
+        "Tú",
+        "Na",
+        "Bắp",
+        "Chủ tiệm"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 142,
+      "end": 151,
+      "speaker": "Na",
+      "text": "Ngày mai nhớ nhắc anh ấy đi đường qua phố đấy.",
+      "action": "Tú dán giấy nhắc lên hộp xe: tránh ao, đi đường phố.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Đường qua phố",
+      "props": [
+        "bản đồ phố",
+        "Xe còn nguyên hộp"
+      ],
+      "sfx": "Tiếng bóc hộp",
+      "fx": "Vệt sáng một ngày",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 151,
+      "end": 160,
+      "speaker": "Tú",
+      "text": "Yên tâm, mai phố mình yên bình, không ao không vịt.",
+      "action": "Tú chống nạnh tự tin, xe trên mũ kêu bip như đang cười.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Đường qua phố",
+      "props": [
+        "Xe còn nguyên hộp",
+        "phiếu thuê xe"
+      ],
+      "sfx": "còi xe mới",
+      "fx": "dấu móng phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 160,
+      "end": 169,
+      "speaker": "Khách trả xe",
+      "text": "Tú ơi! Mai phố tổ chức diễu hành vịt ngay đường qua phố!",
+      "action": "Khách chạy lại giơ tờ rơi diễu hành vịt, cả nhóm nhìn nhau, dấu móng vịt hiện lại trên yên.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Đường qua phố",
+      "props": [
+        "phiếu thuê xe",
+        "dấu móng vịt"
+      ],
+      "sfx": "tiếng vịt kêu xa",
+      "fx": "mũi tên bản đồ",
+      "characters": [
+        "Tú",
+        "Khách trả xe"
+      ]
+    }
+  ]
+}

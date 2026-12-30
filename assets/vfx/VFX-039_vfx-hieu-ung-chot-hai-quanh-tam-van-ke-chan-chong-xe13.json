@@ -1,0 +1,13 @@
+{
+  "id": "VFX-039",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh tấm ván kê chân chống (XE13)",
+  "tap": "XE13",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "lua-hai",
+  "seed": 71406,
+  "png": "VFX-039_vfx-hieu-ung-chot-hai-quanh-tam-van-ke-chan-chong-xe13.png",
+  "webm_alpha": "VFX-039_vfx-hieu-ung-chot-hai-quanh-tam-van-ke-chan-chong-xe13.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

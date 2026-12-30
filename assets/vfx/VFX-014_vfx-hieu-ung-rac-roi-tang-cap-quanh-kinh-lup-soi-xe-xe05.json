@@ -1,0 +1,13 @@
+{
+  "id": "VFX-014",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh kính lúp soi xe (XE05)",
+  "tap": "XE05",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "banh-rang",
+  "seed": 70481,
+  "png": "VFX-014_vfx-hieu-ung-rac-roi-tang-cap-quanh-kinh-lup-soi-xe-xe05.png",
+  "webm_alpha": "VFX-014_vfx-hieu-ung-rac-roi-tang-cap-quanh-kinh-lup-soi-xe-xe05.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

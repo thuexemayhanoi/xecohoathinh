@@ -1,0 +1,13 @@
+{
+  "id": "VFX-003",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh cây chổi dựng (XE01)",
+  "tap": "XE01",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "confetti",
+  "seed": 70074,
+  "png": "VFX-003_vfx-hieu-ung-chot-hai-quanh-cay-choi-dung-xe01.png",
+  "webm_alpha": "VFX-003_vfx-hieu-ung-chot-hai-quanh-cay-choi-dung-xe01.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

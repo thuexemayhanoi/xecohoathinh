@@ -1,0 +1,13 @@
+{
+  "id": "VFX-054",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh quạt gió trên mũ (XE18)",
+  "tap": "XE18",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "la-bay",
+  "seed": 71961,
+  "png": "VFX-054_vfx-hieu-ung-chot-hai-quanh-quat-gio-tren-mu-xe18.png",
+  "webm_alpha": "VFX-054_vfx-hieu-ung-chot-hai-quanh-quat-gio-tren-mu-xe18.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

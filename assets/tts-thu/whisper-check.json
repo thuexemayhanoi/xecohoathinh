@@ -1,0 +1,26 @@
+[
+  {
+    "file": "tts-thu-01.wav",
+    "ref": "Mũ ơi, xe trên mũ chạy mất rồi, chờ Tú với!",
+    "whisper_base_vi": "Mũ ơi sẽ trên mũ chạy mất rồi, trở tú với.",
+    "lang": "vi",
+    "lang_prob": 1,
+    "note": "decode numpy 16kHz do PyAV trong venv oddstick loi metadata_errors khi mo file truc tiep"
+  },
+  {
+    "file": "tts-thu-02.wav",
+    "ref": "Đừng hoảng, mình gỡ rối từng bước một nhé.",
+    "whisper_base_vi": "Đừng hoàng, mình có rồi từng bước một nhé.",
+    "lang": "vi",
+    "lang_prob": 1,
+    "note": "decode numpy 16kHz do PyAV trong venv oddstick loi metadata_errors khi mo file truc tiep"
+  },
+  {
+    "file": "tts-thu-03.wav",
+    "ref": "Phượt xa thế này mà không có bánh mì thì Bắp xỉu mất!",
+    "whisper_base_vi": "Phật xa thế này mà không có bánh mì thì bắp xử mất.",
+    "lang": "vi",
+    "lang_prob": 1,
+    "note": "decode numpy 16kHz do PyAV trong venv oddstick loi metadata_errors khi mo file truc tiep"
+  }
+]

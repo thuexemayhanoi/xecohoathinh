@@ -1,0 +1,13 @@
+{
+  "id": "VFX-142",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh tấm bưu thiếp dán tem (XE48)",
+  "tap": "XE48",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "vong-song",
+  "seed": 75217,
+  "png": "VFX-142_vfx-hieu-ung-luat-kich-hoat-quanh-tam-buu-thiep-dan-tem-xe48.png",
+  "webm_alpha": "VFX-142_vfx-hieu-ung-luat-kich-hoat-quanh-tam-buu-thiep-dan-tem-xe48.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

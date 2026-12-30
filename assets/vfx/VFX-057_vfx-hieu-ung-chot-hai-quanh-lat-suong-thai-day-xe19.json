@@ -1,0 +1,13 @@
+{
+  "id": "VFX-057",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh lát sương thái dày (XE19)",
+  "tap": "XE19",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "lua-hai",
+  "seed": 72072,
+  "png": "VFX-057_vfx-hieu-ung-chot-hai-quanh-lat-suong-thai-day-xe19.png",
+  "webm_alpha": "VFX-057_vfx-hieu-ung-chot-hai-quanh-lat-suong-thai-day-xe19.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

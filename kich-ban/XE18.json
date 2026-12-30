@@ -1,0 +1,387 @@
+{
+  "episode": "XE18",
+  "title": "Gió có số lùi",
+  "theme": "Săn mây và nắng",
+  "place": "Đồng cỏ",
+  "rule": "Quạt trên mũ lưu gió rồi phát ngược khi quay ngược chiều.",
+  "duration_sec": 156,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 205,
+    "estimated_speech_sec": 78.8,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Bác trưởng đoàn"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Khăn mình bay ngược, kéo đàn diều xuống đất kìa!",
+      "action": "Khăn xanh ngọc của Tú bay ngược về phía trước, đàn diều trên đồng cỏ rơi dần.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Đồng cỏ",
+      "props": [
+        "Quạt trên mũ",
+        "diều giấy"
+      ],
+      "sfx": "Gió vù vù ngược",
+      "fx": "Vệt gió xoáy ngược",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 12,
+      "speaker": "Na",
+      "text": "Quạt trên mũ của cậu đang quay ngược chiều.",
+      "action": "Na chỉ quạt mini trên mũ Tú quay ngược, gió thổi ngược ra sau.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Đồng cỏ",
+      "props": [
+        "diều giấy",
+        "bao đựng lá"
+      ],
+      "sfx": "diều rơi phành phạch",
+      "fx": "lá bay ngược",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 12,
+      "end": 21,
+      "speaker": "Tú",
+      "text": "Mình chỉ quay quạt cho mát thôi mà, sao gió ngược thế?",
+      "action": "Gió ngược thổi tóc Tú dựng ngược, xe trên mũ bám chặt vành mũ.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Đồng cỏ",
+      "props": [
+        "bao đựng lá",
+        "khăn xanh ngọc"
+      ],
+      "sfx": "lá xào xạc",
+      "fx": "bụi sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 21,
+      "end": 30,
+      "speaker": "Na",
+      "text": "Quạt trên mũ lưu gió rồi phát ngược khi quay ngược chiều.",
+      "action": "Na vẽ vòng xoáy gió: gió hôm qua bị lưu lại, nay phát ngược ra.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Đồng cỏ",
+      "props": [
+        "khăn xanh ngọc",
+        "Quạt trên mũ"
+      ],
+      "sfx": "Gió vù vù ngược",
+      "fx": "Vệt gió xoáy ngược",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 30,
+      "end": 39,
+      "speaker": "Bắp",
+      "text": "Diều của lũ trẻ rơi hết rồi, chúng nó đang khóc kìa.",
+      "action": "Lũ trẻ ôm diều rơi, nhìn Tú với ánh mắt trách móc.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Đồng cỏ",
+      "props": [
+        "Quạt trên mũ",
+        "diều giấy"
+      ],
+      "sfx": "diều rơi phành phạch",
+      "fx": "lá bay ngược",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 39,
+      "end": 48,
+      "speaker": "Tú",
+      "text": "Để mình trả gió cho các em, quay quạt xuôi lại nhé!",
+      "action": "Tú quay quạt xuôi, gió phát ra mạnh, diều bay lên nhưng lá khô cũng bay ngược về sân vừa quét.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Đồng cỏ",
+      "props": [
+        "diều giấy",
+        "bao đựng lá"
+      ],
+      "sfx": "lá xào xạc",
+      "fx": "bụi sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 48,
+      "end": 57,
+      "speaker": "Na",
+      "text": "Cậu trả gió cho diều, vô tình thổi ngược cả đám lá về sân.",
+      "action": "Đám lá khô bay ngược qua đồng cỏ, phủ kín sân vừa quét sạch của bác trưởng đoàn.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Sân vừa quét",
+      "props": [
+        "bao đựng lá",
+        "khăn xanh ngọc"
+      ],
+      "sfx": "Gió vù vù ngược",
+      "fx": "Vệt gió xoáy ngược",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 57,
+      "end": 66,
+      "speaker": "Bác trưởng đoàn",
+      "text": "Sân bác vừa quét xong, lá lại về đầy sân rồi!",
+      "action": "Bác trưởng đoàn cầm chổi ngơ ngác, lá xếp thành đống ngay giữa sân.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Sân vừa quét",
+      "props": [
+        "khăn xanh ngọc",
+        "Quạt trên mũ"
+      ],
+      "sfx": "diều rơi phành phạch",
+      "fx": "lá bay ngược",
+      "characters": [
+        "Bác trưởng đoàn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 66,
+      "end": 75,
+      "speaker": "Tú",
+      "text": "Cháu xin lỗi, quạt còn lưu gió, cháu chưa xả hết.",
+      "action": "Quạt trên mũ vẫn quay, lá quanh sân rung rung sắp bay tiếp.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Sân vừa quét",
+      "props": [
+        "Quạt trên mũ",
+        "diều giấy"
+      ],
+      "sfx": "lá xào xạc",
+      "fx": "bụi sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 75,
+      "end": 84,
+      "speaker": "Bắp",
+      "text": "Xả gió vào đâu cho khỏi bay lá bây giờ?",
+      "action": "Bắp ôm bao đựng lá, lá trong bao cũng rung theo gió ngược.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Sân vừa quét",
+      "props": [
+        "diều giấy",
+        "bao đựng lá"
+      ],
+      "sfx": "Gió vù vù ngược",
+      "fx": "Vệt gió xoáy ngược",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 84,
+      "end": 93,
+      "speaker": "Na",
+      "text": "Hướng quạt vào bao đựng lá rồi mở nốt số gió còn lại.",
+      "action": "Na mở miệng bao, Tú cúi đầu hướng quạt vào bao, gió thổi lá vào trong.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Sân vừa quét",
+      "props": [
+        "bao đựng lá",
+        "khăn xanh ngọc"
+      ],
+      "sfx": "diều rơi phành phạch",
+      "fx": "lá bay ngược",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 93,
+      "end": 102,
+      "speaker": "Tú",
+      "text": "Gió vào bao rồi, lá cũng chui vào bao luôn!",
+      "action": "Lá khô quanh sân bay ngược vào bao, sân sạch dần, bao phồng lên.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Sân vừa quét",
+      "props": [
+        "khăn xanh ngọc",
+        "Quạt trên mũ"
+      ],
+      "sfx": "lá xào xạc",
+      "fx": "bụi sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 102,
+      "end": 111,
+      "speaker": "Bác trưởng đoàn",
+      "text": "Sân sạch hơn cả lúc bác quét, giỏi lắm các cháu.",
+      "action": "Bác trưởng đoàn buộc miệng bao, sân bóng loáng không một chiếc lá.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Góc sân có bao lá",
+      "props": [
+        "Quạt trên mũ",
+        "diều giấy"
+      ],
+      "sfx": "Gió vù vù ngược",
+      "fx": "Vệt gió xoáy ngược",
+      "characters": [
+        "Bác trưởng đoàn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 111,
+      "end": 120,
+      "speaker": "Na",
+      "text": "Quạt hết gió lưu rồi, giờ quay xuôi chỉ mát thôi.",
+      "action": "Tú quay quạt, gió mát nhẹ thổi khăn bay đúng chiều, diều bay cao trở lại.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Góc sân có bao lá",
+      "props": [
+        "diều giấy",
+        "bao đựng lá"
+      ],
+      "sfx": "diều rơi phành phạch",
+      "fx": "lá bay ngược",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 120,
+      "end": 129,
+      "speaker": "Tú",
+      "text": "Diều bay rồi, sân sạch rồi, gió cũng ngoan rồi!",
+      "action": "Lũ trẻ thả diều reo hò, Tú chống nạnh tự hào, xe trên mũ kêu bip.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Góc sân có bao lá",
+      "props": [
+        "bao đựng lá",
+        "khăn xanh ngọc"
+      ],
+      "sfx": "lá xào xạc",
+      "fx": "bụi sáng",
+      "characters": [
+        "Tú",
+        "Lũ trẻ thả diều"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 129,
+      "end": 138,
+      "speaker": "Bắp",
+      "text": "Trong bao lá có gì cộm cộm thế này?",
+      "action": "Bắp sờ bao lá, lôi ra một vật mềm mềm màu xám.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Góc sân có bao lá",
+      "props": [
+        "khăn xanh ngọc",
+        "Quạt trên mũ"
+      ],
+      "sfx": "Gió vù vù ngược",
+      "fx": "Vệt gió xoáy ngược",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 138,
+      "end": 147,
+      "speaker": "Bác trưởng đoàn",
+      "text": "Ấy, tóc giả của bác! Gió ngược thổi bay lúc nào không biết.",
+      "action": "Bác trưởng đoàn đội lại tóc giả, cả nhóm cười, diều bay trên đầu bác.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Góc sân có bao lá",
+      "props": [
+        "Quạt trên mũ",
+        "diều giấy"
+      ],
+      "sfx": "diều rơi phành phạch",
+      "fx": "lá bay ngược",
+      "characters": [
+        "Bác trưởng đoàn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 147,
+      "end": 156,
+      "speaker": "Na",
+      "text": "Gió có số lùi, nhưng tóc giả thì không có số lùi đâu bác.",
+      "action": "Bác giữ chặt tóc giả, Tú tắt quạt trên mũ, đồng cỏ yên bình trở lại.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Góc sân có bao lá",
+      "props": [
+        "diều giấy",
+        "bao đựng lá"
+      ],
+      "sfx": "lá xào xạc",
+      "fx": "bụi sáng",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VFX-065",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh bong bóng ợ của xe trên mũ (XE22)",
+  "tap": "XE22",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "bui-banh-xe",
+  "seed": 72368,
+  "png": "VFX-065_vfx-hieu-ung-rac-roi-tang-cap-quanh-bong-bong-o-cua-xe-tren-.png",
+  "webm_alpha": "VFX-065_vfx-hieu-ung-rac-roi-tang-cap-quanh-bong-bong-o-cua-xe-tren-.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

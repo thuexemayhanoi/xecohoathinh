@@ -1,0 +1,389 @@
+{
+  "episode": "XE26",
+  "title": "Cây xăng bán ngày hôm qua",
+  "theme": "Du hành thời gian",
+  "place": "Trạm xăng",
+  "rule": "Mỗi lít xăng đưa xe và người về trạng thái sáng hôm trước.",
+  "duration_sec": 158,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 215,
+    "estimated_speech_sec": 82.7,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Bác bán xăng",
+    "Bác thợ vá lốp"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Bơm xong xe sạch bong, bụng mình réo ầm kìa!",
+      "action": "Tú vừa bơm xăng, xe bóng loáng như mới, bụng Tú réo to dù vừa ăn sáng.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Trạm xăng",
+      "props": [
+        "Vòi bơm xăng",
+        "bánh bao"
+      ],
+      "sfx": "Bơm xăng kêu rì rì",
+      "fx": "Vệt sáng ngày hôm qua",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Bác bán xăng",
+      "text": "Trạm này bán xăng ngày hôm qua, bơm vào là về trạng thái sáng hôm trước.",
+      "action": "Bác chỉ biển trạm xăng ngày hôm qua, vòi bơm tỏa vệt sáng lạ.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Trạm xăng",
+      "props": [
+        "bánh bao",
+        "lốp xe vá"
+      ],
+      "sfx": "bụng réo ầm",
+      "fx": "bong bóng hồi tưởng",
+      "characters": [
+        "Bác bán xăng",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Na",
+      "text": "Mỗi lít xăng đưa xe và người về trạng thái sáng hôm trước.",
+      "action": "Na nhìn Tú: áo sạch như hôm qua, nhưng bụng đói như chưa ăn sáng hôm qua.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Trạm xăng",
+      "props": [
+        "lốp xe vá",
+        "hóa đơn"
+      ],
+      "sfx": "tiếng vá lốp",
+      "fx": "số lít phát sáng",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 32,
+      "speaker": "Tú",
+      "text": "Sáng hôm qua mình chưa ăn gì, bảo sao đói thế này!",
+      "action": "Tú ôm bụng, Bắp đưa bánh bao, Tú ăn ngấu nghiến.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Trạm xăng",
+      "props": [
+        "hóa đơn",
+        "Vòi bơm xăng"
+      ],
+      "sfx": "Bơm xăng kêu rì rì",
+      "fx": "Vệt sáng ngày hôm qua",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 32,
+      "end": 41,
+      "speaker": "Bắp",
+      "text": "Ăn xong lại đói nữa kìa, xăng ngày hôm qua mạnh thật.",
+      "action": "Tú vừa ăn xong bụng lại réo, xe cũng sạch thêm một lớp bụi hôm qua.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Trạm xăng",
+      "props": [
+        "Vòi bơm xăng",
+        "bánh bao"
+      ],
+      "sfx": "bụng réo ầm",
+      "fx": "bong bóng hồi tưởng",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 41,
+      "end": 50,
+      "speaker": "Na",
+      "text": "Xe đang quay về sáng hôm qua, lúc đó lốp xe cậu bị thủng.",
+      "action": "Na chỉ lốp xe: vết vá hôm qua mờ dần, lốp bắt đầu xì hơi.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Trạm xăng",
+      "props": [
+        "bánh bao",
+        "lốp xe vá"
+      ],
+      "sfx": "tiếng vá lốp",
+      "fx": "số lít phát sáng",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 50,
+      "end": 59,
+      "speaker": "Tú",
+      "text": "Đúng rồi, sáng hôm qua mình thủng lốp, trưa mới vá xong!",
+      "action": "Lốp xe xẹp dần, Tú dắt xe, vệt sáng ngày hôm qua lan khắp xe.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Đường về tiệm vá",
+      "props": [
+        "lốp xe vá",
+        "hóa đơn"
+      ],
+      "sfx": "Bơm xăng kêu rì rì",
+      "fx": "Vệt sáng ngày hôm qua",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 59,
+      "end": 68,
+      "speaker": "Bác bán xăng",
+      "text": "Bơm càng nhiều lít, càng về sâu ngày hôm qua.",
+      "action": "Bác chỉ đồng hồ lít xăng, Tú đã bơm đầy bình, xe sắp về lúc thủng lốp hẳn.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Đường về tiệm vá",
+      "props": [
+        "hóa đơn",
+        "Vòi bơm xăng"
+      ],
+      "sfx": "bụng réo ầm",
+      "fx": "bong bóng hồi tưởng",
+      "characters": [
+        "Tú",
+        "Bác bán xăng"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 68,
+      "end": 77,
+      "speaker": "Na",
+      "text": "Mua đúng nửa lít xăng nữa để trở lại lúc vừa vá xong.",
+      "action": "Na tính toán: nửa lít đưa xe tới trưa hôm qua, lúc lốp vừa vá xong.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Đường về tiệm vá",
+      "props": [
+        "Vòi bơm xăng",
+        "bánh bao"
+      ],
+      "sfx": "tiếng vá lốp",
+      "fx": "số lít phát sáng",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 77,
+      "end": 86,
+      "speaker": "Tú",
+      "text": "Bác bơm cho cháu đúng nửa lít, không hơn không kém ạ!",
+      "action": "Bác bán xăng bơm nửa lít, vệt sáng xoáy quanh xe, lốp căng lại dần.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Đường về tiệm vá",
+      "props": [
+        "bánh bao",
+        "lốp xe vá"
+      ],
+      "sfx": "Bơm xăng kêu rì rì",
+      "fx": "Vệt sáng ngày hôm qua",
+      "characters": [
+        "Tú",
+        "Bác bán xăng"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 86,
+      "end": 95,
+      "speaker": "Bắp",
+      "text": "Lốp căng rồi, bụng Tú cũng no như trưa hôm qua!",
+      "action": "Tú vỗ bụng no nê, xe sạch bóng, lốp vá chắc chắn như vừa vá xong.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Đường về tiệm vá",
+      "props": [
+        "lốp xe vá",
+        "hóa đơn"
+      ],
+      "sfx": "bụng réo ầm",
+      "fx": "bong bóng hồi tưởng",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 95,
+      "end": 104,
+      "speaker": "Na",
+      "text": "Đúng mốc rồi: trưa hôm qua, lốp vá xong, người ăn no.",
+      "action": "Na kiểm tra xe: mọi thứ đúng trạng thái trưa hôm qua, Tú thở phào.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Đường về tiệm vá",
+      "props": [
+        "hóa đơn",
+        "Vòi bơm xăng"
+      ],
+      "sfx": "tiếng vá lốp",
+      "fx": "số lít phát sáng",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 104,
+      "end": 113,
+      "speaker": "Tú",
+      "text": "Về nhà thôi, lần sau mình đọc kỹ biển trạm xăng.",
+      "action": "Tú nổ máy, xe chạy êm, bác bán xăng vẫy tay chào.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Tiệm vá lốp",
+      "props": [
+        "Vòi bơm xăng",
+        "bánh bao"
+      ],
+      "sfx": "Bơm xăng kêu rì rì",
+      "fx": "Vệt sáng ngày hôm qua",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 113,
+      "end": 122,
+      "speaker": "Bác thợ vá lốp",
+      "text": "Tú ơi, dừng lại, bác có chuyện này!",
+      "action": "Bác thợ vá lốp chạy ra đường vẫy Tú, tay cầm hóa đơn vá lốp hôm qua.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Tiệm vá lốp",
+      "props": [
+        "bánh bao",
+        "lốp xe vá"
+      ],
+      "sfx": "bụng réo ầm",
+      "fx": "bong bóng hồi tưởng",
+      "characters": [
+        "Tú",
+        "Bác thợ vá lốp"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 122,
+      "end": 131,
+      "speaker": "Tú",
+      "text": "Bác thợ, lốp cháu vá xong từ hôm qua rồi mà bác?",
+      "action": "Tú dừng xe, bác thợ chỉ hóa đơn chưa thanh toán, cười tủm tỉm.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Tiệm vá lốp",
+      "props": [
+        "lốp xe vá",
+        "hóa đơn"
+      ],
+      "sfx": "tiếng vá lốp",
+      "fx": "số lít phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 131,
+      "end": 140,
+      "speaker": "Na",
+      "text": "Mình quay về đúng lúc vừa vá xong, lúc đó cậu chưa trả tiền.",
+      "action": "Na nhìn hóa đơn, Tú gãi đầu nhớ lại: hôm qua vội đi nên quên trả.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Tiệm vá lốp",
+      "props": [
+        "hóa đơn",
+        "Vòi bơm xăng"
+      ],
+      "sfx": "Bơm xăng kêu rì rì",
+      "fx": "Vệt sáng ngày hôm qua",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 140,
+      "end": 149,
+      "speaker": "Bác thợ vá lốp",
+      "text": "Đúng lúc cháu chưa trả tiền, trả bác đi nào!",
+      "action": "Bác thợ chìa tay, Tú móc túi trả tiền, cả nhóm cười ầm giữa đường.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Tiệm vá lốp",
+      "props": [
+        "Vòi bơm xăng",
+        "bánh bao"
+      ],
+      "sfx": "bụng réo ầm",
+      "fx": "bong bóng hồi tưởng",
+      "characters": [
+        "Tú",
+        "Bác thợ vá lốp"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 149,
+      "end": 158,
+      "speaker": "Bắp",
+      "text": "Xăng ngày hôm qua nhắc nợ giỏi hơn cả sổ sách luôn.",
+      "action": "Tú trả xong, xe kêu bip, đoàn chạy về phía hoàng hôn, bụng Tú lại réo nhẹ.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Tiệm vá lốp",
+      "props": [
+        "bánh bao",
+        "lốp xe vá"
+      ],
+      "sfx": "tiếng vá lốp",
+      "fx": "số lít phát sáng",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    }
+  ]
+}

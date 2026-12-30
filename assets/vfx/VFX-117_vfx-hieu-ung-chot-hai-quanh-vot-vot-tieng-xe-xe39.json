@@ -1,0 +1,13 @@
+{
+  "id": "VFX-117",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh vợt vớt tiếng xe (XE39)",
+  "tap": "XE39",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "lua-hai",
+  "seed": 74292,
+  "png": "VFX-117_vfx-hieu-ung-chot-hai-quanh-vot-vot-tieng-xe-xe39.png",
+  "webm_alpha": "VFX-117_vfx-hieu-ung-chot-hai-quanh-vot-vot-tieng-xe-xe39.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

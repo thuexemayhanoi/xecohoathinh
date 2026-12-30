@@ -1,0 +1,13 @@
+{
+  "id": "VFX-010",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh máy in tem giao hàng (XE04)",
+  "tap": "XE04",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "cau-vong",
+  "seed": 70333,
+  "png": "VFX-010_vfx-hieu-ung-luat-kich-hoat-quanh-may-in-tem-giao-hang-xe04.png",
+  "webm_alpha": "VFX-010_vfx-hieu-ung-luat-kich-hoat-quanh-may-in-tem-giao-hang-xe04.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

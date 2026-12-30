@@ -1,0 +1,13 @@
+{
+  "id": "VFX-129",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh nồi nấu ra bugi (XE43)",
+  "tap": "XE43",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "sao-no",
+  "seed": 74736,
+  "png": "VFX-129_vfx-hieu-ung-chot-hai-quanh-noi-nau-ra-bugi-xe43.png",
+  "webm_alpha": "VFX-129_vfx-hieu-ung-chot-hai-quanh-noi-nau-ra-bugi-xe43.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

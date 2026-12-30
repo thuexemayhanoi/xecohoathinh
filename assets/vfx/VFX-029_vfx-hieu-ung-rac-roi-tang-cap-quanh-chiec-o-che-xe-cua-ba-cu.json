@@ -1,0 +1,13 @@
+{
+  "id": "VFX-029",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh chiếc ô che xe của bà cụ (XE10)",
+  "tap": "XE10",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "tia-lua",
+  "seed": 71036,
+  "png": "VFX-029_vfx-hieu-ung-rac-roi-tang-cap-quanh-chiec-o-che-xe-cua-ba-cu.png",
+  "webm_alpha": "VFX-029_vfx-hieu-ung-rac-roi-tang-cap-quanh-chiec-o-che-xe-cua-ba-cu.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

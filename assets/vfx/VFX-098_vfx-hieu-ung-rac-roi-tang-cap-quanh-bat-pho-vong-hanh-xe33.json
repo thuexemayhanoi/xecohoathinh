@@ -1,0 +1,13 @@
+{
+  "id": "VFX-098",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh bát phở vòng hành (XE33)",
+  "tap": "XE33",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "dau-hoi-than",
+  "seed": 73589,
+  "png": "VFX-098_vfx-hieu-ung-rac-roi-tang-cap-quanh-bat-pho-vong-hanh-xe33.png",
+  "webm_alpha": "VFX-098_vfx-hieu-ung-rac-roi-tang-cap-quanh-bat-pho-vong-hanh-xe33.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

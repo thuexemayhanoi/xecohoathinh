@@ -4,7 +4,7 @@ Kiểm thật: mở xem stills 21 cảnh trước render, trích 8 khung từ MP
 (`QA-contact8.jpg`, t=2/22/47/72/90/115/140/160s) mở xem, ffprobe,
 loudnorm đo lại trên file cuối, blackdetect + freezedetect. Ngưỡng PASS ≥ 7/10.
 
-## ⚠️ GIỌNG THOẠI: HOLD — CHỜ TTS TIẾNG VIỆT
+## ⚠️ GIỌNG THOẠI: HOLD — CHỜ TTS TIẾNG VIỆT (đã gỡ 30/12/2026, xem mục cuối file)
 - Không có TTS Việt local trên máy: VieNeu / espeak / piper đều không cài sẵn,
   không có torch/onnxruntime/model .onnx nào trong workspace.
 - Đã thử edge-tts: cài free vào venv /tmp (30 MB, không trả phí, không model lớn)
@@ -54,3 +54,36 @@ loudnorm đo lại trên file cuối, blackdetect + freezedetect. Ngưỡng PASS
 - Khách ngồi hàng loạt giống hệt nhau (đúng gag "cả đoàn chỏm dựng" nhưng ít biến thể mặt).
 - Chuyển động 15fps; muốn mượt hơn render lại 30fps duy nhất (gấp đôi thời gian vẽ).
 - Chưa có giọng thoại — mục HOLD lớn nhất, chờ TTS tiếng Việt.
+
+## Giọng thoại — ĐÃ THU + MUX (30/12/2026, thay mục HOLD ở trên)
+- File mới: `XE01-giong.mp4` (bản cũ `XE01.mp4` giữ nguyên). Hình copy nguyên
+  (không render lại), audio AAC 48kHz stereo 192kbps.
+- Giọng VieNeu-TTS v3 Turbo CPU, preset Apache-2.0 (không giọng CC BY-NC):
+  Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Thợ cắt tóc=Phạm Tuyên, Khách tóc dựng=Xuân Vĩnh. Bảng giọng: `assets/tts-thu/bang-giong.md`.
+- 21 câu thu từng câu theo `kich-ban/XE01.json`
+  (`assets/tts-thu/giong/XE01-NN.wav`), đặt start+0,15s từng cảnh; mọi câu ngắn
+  hơn cửa sổ cảnh nên **không câu nào phải tăng tốc** (tempo=1,0, tràn 0s — log
+  `assets/tts-thu/giong/mix-log.json`). Thoại chiếm ~2–4,7s đầu mỗi cảnh 7–10s.
+- Nhạc/SFX gốc hạ −5 dB + sidechaincompress ducking theo thoại; loudnorm 2-pass:
+  đo lại file cuối **-14.02 LUFS** integrated, true peak -1.45 dBTP,
+  LRA 5.50 (mục tiêu −14 LUFS đạt). volumedetect max −1,5 dB → không clipping.
+- Whisper small (faster-whisper CPU int8, vi) nghe lại mẫu 8 câu,
+  khớp từ trung bình **0.889** (giữ dấu) / 0.919 (bỏ dấu),
+  lang_prob 1,0 mọi câu. Chi tiết `assets/tts-thu/giong/whisper-qa.json`:
+
+| Cảnh | Vai | Kịch bản | Whisper nghe | Khớp |
+|---:|---|---|---|---:|
+| 1 | Tú | Ơ? Xe của mình đâu rồi?! | Ờ, xe của mình đâu rồi? | 0.833 |
+| 3 | Tú | Cháu chỉ nhấc mũ chào chú thôi! Nó tự chạy mất tiêu rồi! | Cháu chỉ nhất mũ chào chú thôi. Nó tự chạy mất tiêu rồi. | 0.923 |
+| 4 | Na | Khoan. Xe trên mũ của cậu chưa bao giờ chạy lung tung. Nó đang tìm cái gì đó. | Hoan xe trên mũ của cậu chưa bao giờ chạy lung tung. Nó đang tìm cái gì đó. | 0.944 |
+| 6 | Na | Nó tìm cái đầu có kiểu tóc giống chủ. Mà đầu cậu đang... nửa này nửa kia. | Nó tìm cái đầu có kiểu tóc giống chủ mà đầu cậu đang nửa này nửa kia. | 1.000 |
+| 9 | Thợ cắt tóc | Chết rồi, hôm nay chú cắt kiểu chỏm dựng cho cả đoàn khách! | Chết rồi, hôm nay chú cắp kiểu chổm dựng cho cả đoàn khách. | 0.846 |
+| 12 | Khách tóc dựng | Nó đậu đầu tôi thì tôi là chủ, đúng không? Cho tôi mượn chạy một vòng! | Ráo đậu đầu tôi thì tôi là chủ, đúng không? Cho tôi mượn chạy một vàong. | 0.875 |
+| 18 | Bắp | Mình tới cắt tóc mà thấy xe nhảy đầu này qua đầu kia, tưởng tiệm có xiếc luôn! | Từng tới cắt tóc và thấy xe nhảy đầu này qua đầu kia, tưởng tiệm có giết luôn. | 0.833 |
+| 21 | Na | Thì chổi cũng có chỏm dựng, lại còn không bao giờ đi cắt tóc. | thì trồi cũng có trỏm dựng, lại còn không bao giờ đi cắt tóc. | 0.857 |
+
+- ⚠️ **CHƯA CÓ NGƯỜI NGHE**: chất giọng (trẻ/vui/trầm), cảm xúc và độ rõ thật
+  chưa được tai người xác nhận; điểm giọng chưa chấm PASS. Cần Tu nghe
+  `XE01-giong.mp4` trước khi khóa giọng/đăng. Khi đăng: ghi công
+  "Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0" + nhãn nội dung
+  tổng hợp (quyết định khai báo của Tu).

@@ -1,0 +1,13 @@
+{
+  "id": "VFX-123",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh cốp xe nối hành lang khách sạn (XE41)",
+  "tap": "XE41",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "confetti",
+  "seed": 74514,
+  "png": "VFX-123_vfx-hieu-ung-chot-hai-quanh-cop-xe-noi-hanh-lang-khach-san-x.png",
+  "webm_alpha": "VFX-123_vfx-hieu-ung-chot-hai-quanh-cop-xe-noi-hanh-lang-khach-san-x.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

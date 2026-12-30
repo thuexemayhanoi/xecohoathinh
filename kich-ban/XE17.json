@@ -1,0 +1,390 @@
+{
+  "episode": "XE17",
+  "title": "Mưa riêng cho từng xe",
+  "theme": "Săn mây và nắng",
+  "place": "Trạm nghỉ",
+  "rule": "Áo mưa có mã xe nào thì mưa theo xe đó.",
+  "duration_sec": 167,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 215,
+    "estimated_speech_sec": 82.7,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Ông chủ vườn"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Mưa rơi đúng một ô bằng cái yên xe kìa!",
+      "action": "Một ô mưa vuông vức rơi đúng trên yên xe Tú, xung quanh nắng chang chang.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Trạm nghỉ",
+      "props": [
+        "Áo mưa có mã xe",
+        "cốp xe"
+      ],
+      "sfx": "Mưa rào trên yên",
+      "fx": "Ô mưa vuông trên yên",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Áo mưa của cậu có mã xe nào thì mưa theo xe đó.",
+      "action": "Na soi áo mưa trong cốp Tú: mã số trùng biển số xe của Tú.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Trạm nghỉ",
+      "props": [
+        "cốp xe",
+        "xe đoàn"
+      ],
+      "sfx": "tiếng sấm nhỏ",
+      "fx": "tia chớp mini",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Tú",
+      "text": "Mình chưa mặc áo mưa mà mưa đã tìm tới xe rồi!",
+      "action": "Ô mưa bám theo xe khi Tú dắt xe đi vòng quanh trạm nghỉ.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Trạm nghỉ",
+      "props": [
+        "xe đoàn",
+        "vòi tưới"
+      ],
+      "sfx": "nước chảy róc rách",
+      "fx": "cầu vồng nhỏ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Bác trưởng đoàn",
+      "text": "Cả đoàn khô ráo, mỗi xe Tú có mưa riêng.",
+      "action": "Đoàn phượt đứng nắng nhìn ô mưa nhỏ xíu trên yên xe Tú.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Trạm nghỉ",
+      "props": [
+        "vòi tưới",
+        "Áo mưa có mã xe"
+      ],
+      "sfx": "Mưa rào trên yên",
+      "fx": "Ô mưa vuông trên yên",
+      "characters": [
+        "Bác trưởng đoàn",
+        "Tú",
+        "Đoàn phượt"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 43,
+      "speaker": "Na",
+      "text": "Gom hết áo mưa vào một cốp xem mưa dồn về đâu.",
+      "action": "Na gom áo mưa của cả đoàn bỏ vào cốp xe Tú, mây đen kéo tới trên đầu Tú.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Trạm nghỉ",
+      "props": [
+        "Áo mưa có mã xe",
+        "cốp xe"
+      ],
+      "sfx": "tiếng sấm nhỏ",
+      "fx": "tia chớp mini",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 53,
+      "speaker": "Tú",
+      "text": "Na ơi, một mình mình hứng cả trận bão rồi!",
+      "action": "Mưa trút xuống quanh Tú như thác, áo vàng ướt sũng, xe trên mũ đội lá che mưa.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Trạm nghỉ",
+      "props": [
+        "cốp xe",
+        "xe đoàn"
+      ],
+      "sfx": "nước chảy róc rách",
+      "fx": "cầu vồng nhỏ",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 53,
+      "end": 63,
+      "speaker": "Bắp",
+      "text": "Bão riêng của Tú mát thật, cho mình đứng ké một góc.",
+      "action": "Bắp thò tay vào ô mưa rửa mặt, Tú run cầm cập vì lạnh.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Đường qua vườn rau",
+      "props": [
+        "xe đoàn",
+        "vòi tưới"
+      ],
+      "sfx": "Mưa rào trên yên",
+      "fx": "Ô mưa vuông trên yên",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 63,
+      "end": 73,
+      "speaker": "Na",
+      "text": "Lấy áo mưa ra chia lại đi, bão sẽ tách thành mưa nhỏ.",
+      "action": "Na chia áo mưa về từng xe, bão lớn tách thành nhiều ô mưa nhỏ trên từng yên.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Đường qua vườn rau",
+      "props": [
+        "vòi tưới",
+        "Áo mưa có mã xe"
+      ],
+      "sfx": "tiếng sấm nhỏ",
+      "fx": "tia chớp mini",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 73,
+      "end": 83,
+      "speaker": "Tú",
+      "text": "Mỗi xe một ô mưa, đoàn mình như mang theo đám mây riêng.",
+      "action": "Đoàn xe chạy, mỗi xe một ô mưa vuông bám theo, người đi đường tròn mắt.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Đường qua vườn rau",
+      "props": [
+        "Áo mưa có mã xe",
+        "cốp xe"
+      ],
+      "sfx": "nước chảy róc rách",
+      "fx": "cầu vồng nhỏ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 83,
+      "end": 93,
+      "speaker": "Bắp",
+      "text": "Mưa theo xe thế này, cây cối ven đường khát khô hết.",
+      "action": "Ven đường, vườn rau khô nứt nẻ, ông chủ vườn nhìn đoàn xe đầy mưa thèm thuồng.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Đường qua vườn rau",
+      "props": [
+        "cốp xe",
+        "xe đoàn"
+      ],
+      "sfx": "Mưa rào trên yên",
+      "fx": "Ô mưa vuông trên yên",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 93,
+      "end": 103,
+      "speaker": "Ông chủ vườn",
+      "text": "Các cháu mang mưa đi đâu thế, vườn của bác khô cả tháng rồi!",
+      "action": "Ông chủ vườn chỉ luống rau héo, đất nứt chân chim.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Đường qua vườn rau",
+      "props": [
+        "xe đoàn",
+        "vòi tưới"
+      ],
+      "sfx": "tiếng sấm nhỏ",
+      "fx": "tia chớp mini",
+      "characters": [
+        "Ông chủ vườn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 103,
+      "end": 113,
+      "speaker": "Na",
+      "text": "Mang chồng áo mưa đến vườn rau, mưa sẽ theo áo tới vườn.",
+      "action": "Na chất chồng áo mưa lên xe Tú, ô mưa lớn dần hướng về vườn rau.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Đường qua vườn rau",
+      "props": [
+        "vòi tưới",
+        "Áo mưa có mã xe"
+      ],
+      "sfx": "nước chảy róc rách",
+      "fx": "cầu vồng nhỏ",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 113,
+      "end": 122,
+      "speaker": "Tú",
+      "text": "Đi nào, mang mưa tới vườn rau đang khô!",
+      "action": "Tú chạy xe vào vườn, mưa trút xuống luống rau, đất ẩm dần, rau ngẩng lá.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Vườn rau khô",
+      "props": [
+        "Áo mưa có mã xe",
+        "cốp xe"
+      ],
+      "sfx": "Mưa rào trên yên",
+      "fx": "Ô mưa vuông trên yên",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 122,
+      "end": 131,
+      "speaker": "Ông chủ vườn",
+      "text": "Mưa tới rồi! Rau của bác sống lại rồi!",
+      "action": "Ông chủ vườn nhảy cẫng, rau xanh mướt dưới mưa, cầu vồng nhỏ hiện lên.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Vườn rau khô",
+      "props": [
+        "cốp xe",
+        "xe đoàn"
+      ],
+      "sfx": "tiếng sấm nhỏ",
+      "fx": "tia chớp mini",
+      "characters": [
+        "Ông chủ vườn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 131,
+      "end": 140,
+      "speaker": "Na",
+      "text": "Áo mưa để ở vườn một lúc, mưa tưới đủ rồi mình lấy lại.",
+      "action": "Đoàn ngồi nghỉ dưới mái hiên, mưa tưới vườn đều đều từ chồng áo mưa.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Vườn rau khô",
+      "props": [
+        "xe đoàn",
+        "vòi tưới"
+      ],
+      "sfx": "nước chảy róc rách",
+      "fx": "cầu vồng nhỏ",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 140,
+      "end": 149,
+      "speaker": "Tú",
+      "text": "Hết mưa rồi, áo mưa khô, xe mình cũng khô.",
+      "action": "Mây tan, Tú cất áo mưa vào cốp, yên xe khô ráo, nắng lên.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Vườn rau khô",
+      "props": [
+        "vòi tưới",
+        "Áo mưa có mã xe"
+      ],
+      "sfx": "Mưa rào trên yên",
+      "fx": "Ô mưa vuông trên yên",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 149,
+      "end": 158,
+      "speaker": "Ông chủ vườn",
+      "text": "Cảm ơn các cháu, mùa khô nào bác cũng cần mưa thế này.",
+      "action": "Ông chủ vườn tặng đoàn giỏ rau tươi, Bắp ôm giỏ cười tít mắt.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Vườn rau khô",
+      "props": [
+        "Áo mưa có mã xe",
+        "cốp xe"
+      ],
+      "sfx": "tiếng sấm nhỏ",
+      "fx": "tia chớp mini",
+      "characters": [
+        "Bắp",
+        "Ông chủ vườn",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 158,
+      "end": 167,
+      "speaker": "Na",
+      "text": "Ông chủ vườn xin thuê xe theo vụ để mang mưa về vườn kìa Tú.",
+      "action": "Tú ghi lịch thuê xe mùa khô, xe trên mũ kêu bip, một giọt mưa cuối rơi đúng yên xe.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Vườn rau khô",
+      "props": [
+        "cốp xe",
+        "xe đoàn"
+      ],
+      "sfx": "nước chảy róc rách",
+      "fx": "cầu vồng nhỏ",
+      "characters": [
+        "Tú",
+        "Na",
+        "Ông chủ vườn"
+      ]
+    }
+  ]
+}

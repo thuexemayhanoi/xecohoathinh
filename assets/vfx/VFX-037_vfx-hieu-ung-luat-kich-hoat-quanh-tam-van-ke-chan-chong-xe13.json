@@ -1,0 +1,13 @@
+{
+  "id": "VFX-037",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh tấm ván kê chân chống (XE13)",
+  "tap": "XE13",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "mu-xe-mini",
+  "seed": 71332,
+  "png": "VFX-037_vfx-hieu-ung-luat-kich-hoat-quanh-tam-van-ke-chan-chong-xe13.png",
+  "webm_alpha": "VFX-037_vfx-hieu-ung-luat-kich-hoat-quanh-tam-van-ke-chan-chong-xe13.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

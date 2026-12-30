@@ -1,0 +1,13 @@
+{
+  "id": "VFX-089",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh kính lão của xe già (XE30)",
+  "tap": "XE30",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "tia-lua",
+  "seed": 73256,
+  "png": "VFX-089_vfx-hieu-ung-rac-roi-tang-cap-quanh-kinh-lao-cua-xe-gia-xe30.png",
+  "webm_alpha": "VFX-089_vfx-hieu-ung-rac-roi-tang-cap-quanh-kinh-lao-cua-xe-gia-xe30.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

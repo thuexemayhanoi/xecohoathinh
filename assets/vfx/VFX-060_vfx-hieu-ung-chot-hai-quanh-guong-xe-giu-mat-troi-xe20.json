@@ -1,0 +1,13 @@
+{
+  "id": "VFX-060",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh gương xe giữ mặt trời (XE20)",
+  "tap": "XE20",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "tim-bay",
+  "seed": 72183,
+  "png": "VFX-060_vfx-hieu-ung-chot-hai-quanh-guong-xe-giu-mat-troi-xe20.png",
+  "webm_alpha": "VFX-060_vfx-hieu-ung-chot-hai-quanh-guong-xe-giu-mat-troi-xe20.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

@@ -1,0 +1,386 @@
+{
+  "episode": "XE25",
+  "title": "Bản đồ kho báu trên lốp",
+  "theme": "Biển đảo",
+  "place": "Đảo Cát",
+  "rule": "Hoa lốp chỉ in bản đồ đầy đủ khi bánh quay đúng một vòng.",
+  "duration_sec": 169,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 222,
+    "estimated_speech_sec": 85.4,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)",
+    "Bác ngư dân"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Vệt bánh trên cát hiện một dấu X kìa!",
+      "action": "Vệt bánh xe Tú trên cát đảo hiện dấu X đỏ, đoàn dừng lại tròn mắt.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Đảo Cát",
+      "props": [
+        "Lốp xe có hoa văn",
+        "van bánh xe"
+      ],
+      "sfx": "Bánh xe lăn trên cát",
+      "fx": "Dấu X phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Hoa lốp chỉ in bản đồ đầy đủ khi bánh quay đúng một vòng.",
+      "action": "Na soi hoa lốp: các rãnh hoa văn ghép thành bản đồ kho báu.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Đảo Cát",
+      "props": [
+        "van bánh xe",
+        "xẻng nhỏ"
+      ],
+      "sfx": "gió biển",
+      "fx": "vệt bánh in bản đồ",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Tú",
+      "text": "Một vòng bánh in một bản đồ, vậy mình lăn thêm vài vòng nữa!",
+      "action": "Tú lăn xe liên tục trên bãi cát, dấu X xuất hiện khắp nơi.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Đảo Cát",
+      "props": [
+        "xẻng nhỏ",
+        "rương gỗ"
+      ],
+      "sfx": "tiếng bơm xe",
+      "fx": "cát bay lấp lánh",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Bắp",
+      "text": "Hàng trăm dấu X rồi, kho báu ở dấu nào đây?",
+      "action": "Bãi cát đầy dấu X chồng chéo, đoàn ngơ ngác, bác ngư dân lắc đầu cười.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Đảo Cát",
+      "props": [
+        "rương gỗ",
+        "Lốp xe có hoa văn"
+      ],
+      "sfx": "Bánh xe lăn trên cát",
+      "fx": "Dấu X phát sáng",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 43,
+      "speaker": "Bác ngư dân",
+      "text": "Lăn quá đà thì bản đồ rối tung, đảo này ai cũng mắc lỗi đó.",
+      "action": "Bác chỉ bãi cát đầy dấu X của những đoàn trước, gió thổi cát mờ dần.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Đảo Cát",
+      "props": [
+        "Lốp xe có hoa văn",
+        "van bánh xe"
+      ],
+      "sfx": "gió biển",
+      "fx": "vệt bánh in bản đồ",
+      "characters": [
+        "Bác ngư dân",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 53,
+      "speaker": "Na",
+      "text": "Đánh dấu van bánh rồi in riêng một vòng lên cát ẩm.",
+      "action": "Na chấm sơn lên van bánh, chọn bãi cát ẩm phẳng, Tú lăn xe đúng một vòng.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Đảo Cát",
+      "props": [
+        "van bánh xe",
+        "xẻng nhỏ"
+      ],
+      "sfx": "tiếng bơm xe",
+      "fx": "cát bay lấp lánh",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 53,
+      "end": 63,
+      "speaker": "Tú",
+      "text": "Một vòng đúng chuẩn, bản đồ hiện rõ rồi này!",
+      "action": "Vệt bánh in bản đồ hoàn chỉnh: đường cong, cây dừa, dấu X ở cuối.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Bãi cát ẩm",
+      "props": [
+        "xẻng nhỏ",
+        "rương gỗ"
+      ],
+      "sfx": "Bánh xe lăn trên cát",
+      "fx": "Dấu X phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 63,
+      "end": 73,
+      "speaker": "Bắp",
+      "text": "Dấu X ở cạnh cây dừa nghiêng, đào ở đó thôi!",
+      "action": "Đoàn chạy tới cây dừa nghiêng, Bắp cầm xẻng đào cát hăng hái.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Bãi cát ẩm",
+      "props": [
+        "rương gỗ",
+        "Lốp xe có hoa văn"
+      ],
+      "sfx": "gió biển",
+      "fx": "vệt bánh in bản đồ",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 73,
+      "end": 83,
+      "speaker": "Na",
+      "text": "Đào nhẹ thôi, rương kho báu có thể dễ vỡ.",
+      "action": "Xẻng chạm vật cứng, rương gỗ nhỏ hiện dần dưới cát, cả nhóm nín thở.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Bãi cát ẩm",
+      "props": [
+        "Lốp xe có hoa văn",
+        "van bánh xe"
+      ],
+      "sfx": "tiếng bơm xe",
+      "fx": "cát bay lấp lánh",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 83,
+      "end": 93,
+      "speaker": "Tú",
+      "text": "Rương kho báu thật này, mở ra xem có vàng không!",
+      "action": "Tú mở rương, bên trong không có vàng, chỉ có một cái bơm xe và tờ giấy nhắn.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Bãi cát ẩm",
+      "props": [
+        "van bánh xe",
+        "xẻng nhỏ"
+      ],
+      "sfx": "Bánh xe lăn trên cát",
+      "fx": "Dấu X phát sáng",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 93,
+      "end": 103,
+      "speaker": "Bác ngư dân",
+      "text": "Đọc lời nhắn đi cháu, đảo Cát gửi cho người tìm kho báu đấy.",
+      "action": "Tú đọc giấy nhắn: lốp non đấy, cả đoàn nhìn lốp xe Tú xẹp lép.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Bãi cát ẩm",
+      "props": [
+        "xẻng nhỏ",
+        "rương gỗ"
+      ],
+      "sfx": "gió biển",
+      "fx": "vệt bánh in bản đồ",
+      "characters": [
+        "Tú",
+        "Bác ngư dân"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 103,
+      "end": 113,
+      "speaker": "Bắp",
+      "text": "Kho báu là cái bơm, vì lốp xe Tú non thật kìa.",
+      "action": "Lốp xe Tú xẹp, vành xe chạm cát, xe trên mũ kêu bip yếu ớt.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Bãi cát ẩm",
+      "props": [
+        "rương gỗ",
+        "Lốp xe có hoa văn"
+      ],
+      "sfx": "tiếng bơm xe",
+      "fx": "cát bay lấp lánh",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 113,
+      "end": 123,
+      "speaker": "Na",
+      "text": "Bản đồ trên lốp chỉ hiện khi lốp đủ hơi, bơm lên là rõ nhất.",
+      "action": "Tú bơm lốp căng tròn, hoa lốp rõ nét, bản đồ in thử sắc như tranh.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Chỗ rương kho báu",
+      "props": [
+        "Lốp xe có hoa văn",
+        "van bánh xe"
+      ],
+      "sfx": "Bánh xe lăn trên cát",
+      "fx": "Dấu X phát sáng",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 123,
+      "end": 133,
+      "speaker": "Tú",
+      "text": "Bơm xong rồi, xe chạy nhẹ hẳn, cảm ơn kho báu đảo Cát!",
+      "action": "Tú chạy thử một vòng, dấu X hiện gọn gàng một chỗ, đoàn reo hò.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Chỗ rương kho báu",
+      "props": [
+        "van bánh xe",
+        "xẻng nhỏ"
+      ],
+      "sfx": "gió biển",
+      "fx": "vệt bánh in bản đồ",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 133,
+      "end": 142,
+      "speaker": "Bác ngư dân",
+      "text": "Kho báu thật là chiếc xe an toàn để về nhà đấy cháu.",
+      "action": "Bác ngư dân vẫy tay, đoàn dắt xe ra bến, rương gỗ được chôn lại cho đoàn sau.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Chỗ rương kho báu",
+      "props": [
+        "xẻng nhỏ",
+        "rương gỗ"
+      ],
+      "sfx": "tiếng bơm xe",
+      "fx": "cát bay lấp lánh",
+      "characters": [
+        "Bác ngư dân",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 142,
+      "end": 151,
+      "speaker": "Na",
+      "text": "Để lại bơm và lời nhắn cho người tìm kho báu tiếp theo nhé.",
+      "action": "Na đặt bơm và giấy nhắn vào rương, chôn lại đúng dấu X, cát phẳng như cũ.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Chỗ rương kho báu",
+      "props": [
+        "rương gỗ",
+        "Lốp xe có hoa văn"
+      ],
+      "sfx": "Bánh xe lăn trên cát",
+      "fx": "Dấu X phát sáng",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 151,
+      "end": 160,
+      "speaker": "Bắp",
+      "text": "Mình viết thêm: nhớ mang bánh theo, đào cát đói lắm.",
+      "action": "Bắp nhét thêm mẩu giấy vào rương, cả nhóm cười, xe nổ máy rời đảo.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Chỗ rương kho báu",
+      "props": [
+        "Lốp xe có hoa văn",
+        "van bánh xe"
+      ],
+      "sfx": "gió biển",
+      "fx": "vệt bánh in bản đồ",
+      "characters": [
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 160,
+      "end": 169,
+      "speaker": "Tú",
+      "text": "Về thôi, lốp căng, bản đồ rõ, kho báu đã tìm thấy!",
+      "action": "Đoàn chạy xe dọc bãi cát, vệt bánh in một dấu X cuối cùng chào đảo Cát.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Chỗ rương kho báu",
+      "props": [
+        "van bánh xe",
+        "xẻng nhỏ"
+      ],
+      "sfx": "tiếng bơm xe",
+      "fx": "cát bay lấp lánh",
+      "characters": [
+        "Tú"
+      ]
+    }
+  ]
+}

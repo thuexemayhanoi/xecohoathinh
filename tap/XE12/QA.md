@@ -4,7 +4,7 @@ Kiểm thật: mở xem stills 20 cảnh trước render (3 vòng sửa), trích
 (`QA-contact8.jpg`, t=2/26/52/77/94/112/137/162s) mở xem, ffprobe,
 loudnorm đo lại trên file cuối, blackdetect + freezedetect. Ngưỡng PASS ≥ 7/10.
 
-## ⚠️ GIỌNG THOẠI: HOLD — CHỜ TTS TIẾNG VIỆT
+## ⚠️ GIỌNG THOẠI: HOLD — CHỜ TTS TIẾNG VIỆT (đã gỡ 30/12/2026, xem mục cuối file)
 - Cùng tình trạng XE01: không có TTS Việt local dùng được trên máy.
 - KHÔNG dùng giọng beep/formant giả thoại. Bản này có nhạc nền + tiếng động synth
   (gỗ kẽo kẹt, đường mọc rầm rầm, rè bộ đàm + bip mở kênh, tiếng vẹt kêu chất chim,
@@ -53,3 +53,36 @@ loudnorm đo lại trên file cuối, blackdetect + freezedetect. Ngưỡng PASS
 - Người lái xe chân bị thân xe che, trông hơi giống ngồi xe đồ chơi ở vài khung.
 - Đáy biển km đôi lúc chạm pill phụ đề khi camera zoom sâu; số km vẫn đọc được.
 - Chưa có giọng thoại — mục HOLD lớn nhất, chờ TTS tiếng Việt.
+
+## Giọng thoại — ĐÃ THU + MUX (30/12/2026, thay mục HOLD ở trên)
+- File mới: `XE12-giong.mp4` (bản cũ `XE12.mp4` giữ nguyên). Hình copy nguyên
+  (không render lại), audio AAC 48kHz stereo 192kbps.
+- Giọng VieNeu-TTS v3 Turbo CPU, preset Apache-2.0 (không giọng CC BY-NC):
+  Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Bác dẫn đường=Thanh Bình, Vẹt=Trúc Ly (cao độ ×1,06), Bộ đàm=Minh Đức (EQ 400Hz–3kHz). Bảng giọng: `assets/tts-thu/bang-giong.md`.
+- 20 câu thu từng câu theo `kich-ban/XE12.json`
+  (`assets/tts-thu/giong/XE12-NN.wav`), đặt start+0,15s từng cảnh; mọi câu ngắn
+  hơn cửa sổ cảnh nên **không câu nào phải tăng tốc** (tempo=1,0, tràn 0s — log
+  `assets/tts-thu/giong/mix-log.json`). Thoại chiếm ~2–4,7s đầu mỗi cảnh 7–10s.
+- Nhạc/SFX gốc hạ −5 dB + sidechaincompress ducking theo thoại; loudnorm 2-pass:
+  đo lại file cuối **-14.04 LUFS** integrated, true peak -1.46 dBTP,
+  LRA 5.40 (mục tiêu −14 LUFS đạt). volumedetect max −1,5 dB → không clipping.
+- Whisper small (faster-whisper CPU int8, vi) nghe lại mẫu 8 câu,
+  khớp từ trung bình **0.845** (giữ dấu) / 0.884 (bỏ dấu),
+  lang_prob 1,0 mọi câu. Chi tiết `assets/tts-thu/giong/whisper-qa.json`:
+
+| Cảnh | Vai | Kịch bản | Whisper nghe | Khớp |
+|---:|---|---|---|---:|
+| 1 | Tú | Ơ kìa! Biển 'đường tắt' đang dài ra trước mắt mình! | Ok, biển đường tắt đang giải ra trước mặt mình. | 0.667 |
+| 2 | Bác dẫn đường | Đường tắt này lạ lắm cháu ơi. Hỏi 'sắp tới chưa' là nó mọc thêm một cây số. | Đường tác này là Lam Châu Ây. Hỏi sắp tới chưa là nó mọc thêm 1 cây số? | 0.667 |
+| 4 | Na | Xuất phát thôi. Đường tắt mà không ai hỏi thì chắc ngắn lắm. | xuất pha thôi. Đừng tắt mà không ai hỏi khi chấp ngắn lắm. | 0.692 |
+| 5 | Bắp | Đi nãy giờ rồi... ủa, mình sắp tới chưa vậy? | Đi nãy giờ rồi. Ủa, mình sắp tới chưa vậy? | 1.000 |
+| 8 | Bộ đàm | Sắp tới chưa? Sắp tới chưa? Nghe rõ trả lời! | Sắp tới chưa? Sắp tới chưa? Nghe rõ trả lời. | 1.000 |
+| 11 | Vẹt | Sắp tới chưa? Sắp tới chưa? | Sắp tới chưa? Sắp tới chưa? | 1.000 |
+| 14 | Vẹt | Tới... rồi! Tới rồi! | Tới, rồi tới rồi! | 1.000 |
+| 17 | Bắp | Đi đường tắt mà dài vậy, bánh mình mang theo ăn hết sạch từ cây số thứ ba rồi! | Thì điện tác mà dài vậy, bánh mịnh mang theo ăn hết sạch từ cây số thứ 3 rồi. | 0.737 |
+
+- ⚠️ **CHƯA CÓ NGƯỜI NGHE**: chất giọng (trẻ/vui/trầm), cảm xúc và độ rõ thật
+  chưa được tai người xác nhận; điểm giọng chưa chấm PASS. Cần Tu nghe
+  `XE12-giong.mp4` trước khi khóa giọng/đăng. Khi đăng: ghi công
+  "Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0" + nhãn nội dung
+  tổng hợp (quyết định khai báo của Tu).

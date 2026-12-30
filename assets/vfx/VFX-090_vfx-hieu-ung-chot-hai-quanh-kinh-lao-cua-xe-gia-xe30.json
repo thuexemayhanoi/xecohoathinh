@@ -1,0 +1,13 @@
+{
+  "id": "VFX-090",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh kính lão của xe già (XE30)",
+  "tap": "XE30",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "sao-no",
+  "seed": 73293,
+  "png": "VFX-090_vfx-hieu-ung-chot-hai-quanh-kinh-lao-cua-xe-gia-xe30.png",
+  "webm_alpha": "VFX-090_vfx-hieu-ung-chot-hai-quanh-kinh-lao-cua-xe-gia-xe30.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

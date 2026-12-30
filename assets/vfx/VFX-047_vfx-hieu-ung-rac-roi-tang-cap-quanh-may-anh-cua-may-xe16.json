@@ -1,0 +1,13 @@
+{
+  "id": "VFX-047",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh máy ảnh của mây (XE16)",
+  "tap": "XE16",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "bui-banh-xe",
+  "seed": 71702,
+  "png": "VFX-047_vfx-hieu-ung-rac-roi-tang-cap-quanh-may-anh-cua-may-xe16.png",
+  "webm_alpha": "VFX-047_vfx-hieu-ung-rac-roi-tang-cap-quanh-may-anh-cua-may-xe16.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

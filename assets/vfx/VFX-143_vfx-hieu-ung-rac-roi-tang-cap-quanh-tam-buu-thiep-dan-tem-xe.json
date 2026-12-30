@@ -1,0 +1,13 @@
+{
+  "id": "VFX-143",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh tấm bưu thiếp dán tem (XE48)",
+  "tap": "XE48",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "toc-do",
+  "seed": 75254,
+  "png": "VFX-143_vfx-hieu-ung-rac-roi-tang-cap-quanh-tam-buu-thiep-dan-tem-xe.png",
+  "webm_alpha": "VFX-143_vfx-hieu-ung-rac-roi-tang-cap-quanh-tam-buu-thiep-dan-tem-xe.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

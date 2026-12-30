@@ -1,0 +1,13 @@
+{
+  "id": "VFX-114",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh ổ bánh mì dài qua ba phố (XE38)",
+  "tap": "XE38",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "la-bay",
+  "seed": 74181,
+  "png": "VFX-114_vfx-hieu-ung-chot-hai-quanh-o-banh-mi-dai-qua-ba-pho-xe38.png",
+  "webm_alpha": "VFX-114_vfx-hieu-ung-chot-hai-quanh-o-banh-mi-dai-qua-ba-pho-xe38.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 8.5
+}

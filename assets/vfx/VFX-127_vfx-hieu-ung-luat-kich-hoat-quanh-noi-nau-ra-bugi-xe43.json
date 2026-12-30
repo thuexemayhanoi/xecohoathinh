@@ -1,0 +1,13 @@
+{
+  "id": "VFX-127",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh nồi nấu ra bugi (XE43)",
+  "tap": "XE43",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "mu-xe-mini",
+  "seed": 74662,
+  "png": "VFX-127_vfx-hieu-ung-luat-kich-hoat-quanh-noi-nau-ra-bugi-xe43.png",
+  "webm_alpha": "VFX-127_vfx-hieu-ung-luat-kich-hoat-quanh-noi-nau-ra-bugi-xe43.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

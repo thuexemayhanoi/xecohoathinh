@@ -1,0 +1,13 @@
+{
+  "id": "VFX-059",
+  "ten_matrix": "VFX hiệu ứng rắc rối tăng cấp quanh gương xe giữ mặt trời (XE20)",
+  "tap": "XE20",
+  "giai_doan": "Hiệu ứng rắc rối tăng cấp",
+  "hieu_ung_code": "khoi-puff",
+  "seed": 72146,
+  "png": "VFX-059_vfx-hieu-ung-rac-roi-tang-cap-quanh-guong-xe-giu-mat-troi-xe.png",
+  "webm_alpha": "VFX-059_vfx-hieu-ung-rac-roi-tang-cap-quanh-guong-xe-giu-mat-troi-xe.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

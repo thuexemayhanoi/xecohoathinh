@@ -1,0 +1,13 @@
+{
+  "id": "VFX-118",
+  "ten_matrix": "VFX hiệu ứng luật kích hoạt quanh giọt cà phê vào lịch trình (XE40)",
+  "tap": "XE40",
+  "giai_doan": "Hiệu ứng luật kích hoạt",
+  "hieu_ung_code": "vong-song",
+  "seed": 74329,
+  "png": "VFX-118_vfx-hieu-ung-luat-kich-hoat-quanh-giot-ca-phe-vao-lich-trinh.png",
+  "webm_alpha": "VFX-118_vfx-hieu-ung-luat-kich-hoat-quanh-giot-ca-phe-vao-lich-trinh.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

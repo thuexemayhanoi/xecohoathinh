@@ -1,0 +1,145 @@
+{
+  "engine": "vieneu pip package, mode=v3turbo (default), CPU ONNX",
+  "results": [
+    {
+      "file": "assets/tts-thu/tts-thu-01.wav",
+      "preset": "Thiện Minh",
+      "text": "Mũ ơi, xe trên mũ chạy mất rồi, chờ Tú với!",
+      "sr": 48000,
+      "duration_s": 2.96,
+      "infer_s": 6.83,
+      "rtf": 2.307,
+      "peak": 0.5924190878868103
+    },
+    {
+      "file": "assets/tts-thu/tts-thu-02.wav",
+      "preset": "Ngọc Huyền",
+      "text": "Đừng hoảng, mình gỡ rối từng bước một nhé.",
+      "sr": 48000,
+      "duration_s": 2.4,
+      "infer_s": 3.66,
+      "rtf": 1.523,
+      "peak": 0.5383824110031128
+    },
+    {
+      "file": "assets/tts-thu/tts-thu-03.wav",
+      "preset": "Trúc Ly",
+      "text": "Phượt xa thế này mà không có bánh mì thì Bắp xỉu mất!",
+      "sr": 48000,
+      "duration_s": 2.48,
+      "infer_s": 4.0,
+      "rtf": 1.612,
+      "peak": 0.6677365303039551
+    }
+  ],
+  "load_s": 134.12,
+  "sample_rate": 48000,
+  "presets": [
+    [
+      "⭐ Adam bựa — Nam · Bắc · Phong cách tự nhiên",
+      "Adam bựa"
+    ],
+    [
+      "⭐ Trúc Ly — Nữ · Bắc · Phong cách tự nhiên",
+      "Trúc Ly"
+    ],
+    [
+      "⭐ Thiện Minh — Nam · Bắc · Phong cách kể chuyện",
+      "Thiện Minh"
+    ],
+    [
+      "⭐ Mai Anh — Nữ · Bắc · Phong cách tin tức",
+      "Mai Anh"
+    ],
+    [
+      "⭐ Hải Đăng — Nam · Bắc · Phong cách tự nhiên",
+      "Hải Đăng"
+    ],
+    [
+      "⭐ Thùy Dung — Nữ · Nam · Phong cách tin tức",
+      "Thùy Dung"
+    ],
+    [
+      "⭐ Thiền Tâm Đức — Nam · Bắc · Phong cách kể chuyện",
+      "Thiền Tâm Đức"
+    ],
+    [
+      "⭐ Ngọc Huyền — Nữ · Bắc · Giọng đọc tự nhiên",
+      "Ngọc Huyền"
+    ],
+    [
+      "⭐ Quang Sơn — Nam · Trung · Phong cách tự nhiên",
+      "Quang Sơn"
+    ],
+    [
+      "⭐ Ngọc Trân — Nữ · Trung · Phong cách tự nhiên",
+      "Ngọc Trân"
+    ],
+    [
+      "Minh Đức — Nam · Bắc · Phong cách tin tức",
+      "Minh Đức"
+    ],
+    [
+      "Phạm Tuyên — Nam · Bắc · Phong cách tự nhiên",
+      "Phạm Tuyên"
+    ],
+    [
+      "Thái Sơn — Nam · Nam · Phong cách kể chuyện",
+      "Thái Sơn"
+    ],
+    [
+      "Xuân Vĩnh — Nam · Bắc · Phong cách tự nhiên",
+      "Xuân Vĩnh"
+    ],
+    [
+      "Thanh Bình — Nam · Bắc · Phong cách kể chuyện",
+      "Thanh Bình"
+    ],
+    [
+      "Ngọc Linh — Nữ · Bắc · Phong cách kể chuyện",
+      "Ngọc Linh"
+    ],
+    [
+      "Đoan Trang — Nữ · Bắc · Phong cách tự nhiên",
+      "Đoan Trang"
+    ],
+    [
+      "Thục Đoan — Nữ · Nam · Phong cách kể chuyện",
+      "Thục Đoan"
+    ],
+    [
+      "Minh Triết — Nam · Nam · Phong cách tin tức",
+      "Minh Triết"
+    ],
+    [
+      "Mỹ Duyên — Nữ · Nam · Phong cách đọc truyện",
+      "Mỹ Duyên"
+    ],
+    [
+      "Quỳnh Anh — Nữ · Bắc · Phong cách đọc truyện",
+      "Quỳnh Anh"
+    ],
+    [
+      "Đức Trí — Nam · Nam · Phong cách đọc truyện",
+      "Đức Trí"
+    ],
+    [
+      "Kim Thanh — Nữ · Nam · Phong cách đọc truyện",
+      "Kim Thanh"
+    ],
+    [
+      "Adam — Nam · Nam · Giọng đọc tự nhiên",
+      "Adam"
+    ],
+    [
+      "Quốc Tuấn — Nam · Bắc · Phong cách tự nhiên",
+      "Quốc Tuấn"
+    ]
+  ],
+  "chosen": [
+    "Thiện Minh",
+    "Ngọc Huyền",
+    "Trúc Ly"
+  ],
+  "ok": true
+}

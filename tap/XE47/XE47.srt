@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Bánh trước qua biên giới rồi, bánh sau bị giữ lại là sao?!
+
+2
+00:00:03,250 --> 00:00:10,700
+Cán bộ cửa khẩu: Mỗi bánh phải có hộ chiếu riêng. Ảnh chân dung phải trùng từng rãnh lốp.
+
+3
+00:00:11,250 --> 00:00:19,700
+Tú: Hộ chiếu cho bánh xe luôn hả chú? Bánh trước qua rồi, cho bánh sau qua nốt đi mà!
+
+4
+00:00:20,250 --> 00:00:29,700
+Na: Luật ở đây rõ ràng lắm: bánh nào cũng phải có ảnh trùng vân lốp mới được qua.
+
+5
+00:00:30,250 --> 00:00:38,700
+Cán bộ cửa khẩu: Bánh sau đâu? Đưa ảnh chân dung bánh sau ra kiểm tra.
+
+6
+00:00:39,250 --> 00:00:48,700
+Tú: Ảnh đây ạ! Bánh sau nhà cháu, đẹp trai nhất bãi xe luôn!
+
+7
+00:00:49,250 --> 00:00:57,700
+Cán bộ cửa khẩu: Không trùng. Bánh sau vừa thay lốp mới, vân lốp khác hẳn trong ảnh.
+
+8
+00:00:58,250 --> 00:01:07,700
+Bắp: Thay lốp mới mà quên chụp ảnh mới, giờ kẹt ở biên giới luôn rồi!
+
+9
+00:01:08,250 --> 00:01:16,700
+Na: Không sao. Ảnh không trùng thì chụp lại ảnh mới ngay tại đây.
+
+10
+00:01:17,250 --> 00:01:26,700
+Tú: Lăn bánh qua mực để in vân lốp hả Na? Ý hay đó, làm luôn!
+
+11
+00:01:27,250 --> 00:01:35,700
+Na: Đây, ảnh chân dung mới của bánh sau, trùng từng rãnh một.
+
+12
+00:01:36,250 --> 00:01:45,700
+Cán bộ cửa khẩu: Trùng khớp hoàn toàn. Bánh sau được phép qua biên giới.
+
+13
+00:01:46,250 --> 00:01:54,700
+Tú: Qua rồi! Cả hai bánh đều có hộ chiếu, xe mình chính thức xuất ngoại!
+
+14
+00:01:55,250 --> 00:02:04,700
+Cán bộ cửa khẩu: Khoan đã. Hai cháu trên mũ kia, giấy tờ đâu?
+
+15
+00:02:05,250 --> 00:02:13,700
+Bắp: Bánh xe còn có hộ chiếu, vậy hộp bánh của mình qua biên giới có cần giấy tờ không?
+
+16
+00:02:14,250 --> 00:02:22,700
+Cán bộ cửa khẩu: Bánh thì không cần hộ chiếu. Nhưng thơm thế này, cho tôi kiểm tra một miếng.
+
+17
+00:02:23,250 --> 00:02:31,700
+Tú: Dạ... hai cháu này đi theo cháu từ nhỏ, chưa ai hỏi giấy tờ bao giờ ạ.
+
+18
+00:02:32,250 --> 00:02:39,700
+Na: Thôi, về nhà làm hộ chiếu cho cả mũ lẫn xe, lần sau qua cửa khẩu cho đủ bộ.

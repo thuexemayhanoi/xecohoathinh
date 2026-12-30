@@ -1,0 +1,13 @@
+{
+  "id": "VFX-132",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh ổ sạc muỗi cắm vòi (XE44)",
+  "tap": "XE44",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "not-nhac",
+  "seed": 74847,
+  "png": "VFX-132_vfx-hieu-ung-chot-hai-quanh-o-sac-muoi-cam-voi-xe44.png",
+  "webm_alpha": "VFX-132_vfx-hieu-ung-chot-hai-quanh-o-sac-muoi-cam-voi-xe44.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

@@ -1,0 +1,391 @@
+{
+  "episode": "XE29",
+  "title": "Tour ngắm khủng long bằng gương hậu",
+  "theme": "Du hành thời gian",
+  "place": "Rừng cổ",
+  "rule": "Gương hiện quá khứ, vật chạm mặt kính có thể bước qua.",
+  "duration_sec": 161,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "orientation": "vertical"
+  },
+  "audio": {
+    "language": "vi",
+    "target_lufs": -14,
+    "note": "Đo thời lượng theo âm thanh thật, căn khẩu hình và SRT"
+  },
+  "dialogue": {
+    "words": 215,
+    "estimated_speech_sec": 82.7,
+    "rate_words_per_sec": 2.6
+  },
+  "characters": [
+    "Tú (chính)",
+    "Na (gỡ rối)",
+    "Bắp (mê ăn, khi cần)"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Tú",
+      "text": "Ơ? Cái lưỡi khổng lồ liếm sạch gương hậu kìa!",
+      "action": "Một cái lưỡi khổng lồ thò ra từ gương hậu, liếm sạch bụi trên gương, Tú giật mình.",
+      "camera": "Cận mặt Tú rồi lia nhanh theo hành động",
+      "bg": "Rừng cổ",
+      "props": [
+        "Gương hậu xe",
+        "xe vàng trên mũ"
+      ],
+      "sfx": "Tiếng liếm gương",
+      "fx": "Vệt sáng quá khứ trong gương",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 2,
+      "start": 3,
+      "end": 13,
+      "speaker": "Na",
+      "text": "Gương hậu của cậu đang hiện quá khứ: rừng cổ thời khủng long.",
+      "action": "Trong gương là rừng dương xỉ khổng lồ, khủng long đi lại phía sau xe.",
+      "camera": "Trung cảnh hai nhân vật",
+      "bg": "Rừng cổ",
+      "props": [
+        "xe vàng trên mũ",
+        "lá dương xỉ khổng lồ"
+      ],
+      "sfx": "khủng long kêu chít chít",
+      "fx": "bong bóng thời gian",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 3,
+      "start": 13,
+      "end": 23,
+      "speaker": "Tú",
+      "text": "Tour ngắm khủng long bằng gương hậu, nghe hay đấy chứ!",
+      "action": "Tú lái xe chậm, cả đoàn ngắm khủng long qua gương hậu như xem phim.",
+      "camera": "Cận đạo cụ, kéo ra toàn cảnh",
+      "bg": "Rừng cổ",
+      "props": [
+        "lá dương xỉ khổng lồ",
+        "mũ xe vàng"
+      ],
+      "sfx": "bước chân khổng lồ",
+      "fx": "lá bay",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "speaker": "Bắp",
+      "text": "Khủng long con trong gương dễ thương quá, nó nhìn mình kìa.",
+      "action": "Đàn khủng long con trong gương tiến lại gần mặt kính, mắt tròn xoe.",
+      "camera": "Toàn cảnh bối cảnh, máy tĩnh",
+      "bg": "Rừng cổ",
+      "props": [
+        "mũ xe vàng",
+        "Gương hậu xe"
+      ],
+      "sfx": "Tiếng liếm gương",
+      "fx": "Vệt sáng quá khứ trong gương",
+      "characters": [
+        "Bắp",
+        "Đàn khủng long con",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 43,
+      "speaker": "Na",
+      "text": "Vật chạm mặt kính có thể bước qua. Đừng để chúng chạm gương!",
+      "action": "Na cảnh báo, một khủng long con đã chạm mũi vào mặt kính, gương rung lên.",
+      "camera": "Máy quay bám theo nhân vật",
+      "bg": "Rừng cổ",
+      "props": [
+        "Gương hậu xe",
+        "xe vàng trên mũ"
+      ],
+      "sfx": "khủng long kêu chít chít",
+      "fx": "bong bóng thời gian",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 53,
+      "speaker": "Tú",
+      "text": "Chúng chui ra ngoài rồi! Đàn khủng long con bám theo xe mình!",
+      "action": "Đàn khủng long con chui qua gương, chạy theo xe vàng, kêu chít chít gọi mẹ.",
+      "camera": "Cận biểu cảm, cắt sang phản ứng",
+      "bg": "Rừng cổ",
+      "props": [
+        "xe vàng trên mũ",
+        "lá dương xỉ khổng lồ"
+      ],
+      "sfx": "bước chân khổng lồ",
+      "fx": "lá bay",
+      "characters": [
+        "Tú",
+        "Đàn khủng long con"
+      ]
+    },
+    {
+      "scene": 7,
+      "start": 53,
+      "end": 62,
+      "speaker": "Bắp",
+      "text": "Chúng tưởng xe vàng là mẹ vì cùng màu vàng xanh kìa.",
+      "action": "Đàn khủng long con vây quanh xe Tú, cọ đầu vào yên xe nũng nịu.",
+      "camera": "Góc thấp hài, máy hơi rung nhẹ",
+      "bg": "Đường mòn rừng cổ",
+      "props": [
+        "lá dương xỉ khổng lồ",
+        "mũ xe vàng"
+      ],
+      "sfx": "Tiếng liếm gương",
+      "fx": "Vệt sáng quá khứ trong gương",
+      "characters": [
+        "Tú",
+        "Bắp",
+        "Đàn khủng long con"
+      ]
+    },
+    {
+      "scene": 8,
+      "start": 62,
+      "end": 71,
+      "speaker": "Na",
+      "text": "Phải dụ cả đàn trở lại rừng cổ qua gương, trước khi mẹ chúng tìm tới.",
+      "action": "Mặt đất rung nhẹ, tiếng bước chân khổng lồ vọng từ trong gương ra.",
+      "camera": "Pan ngang theo chuyển động",
+      "bg": "Đường mòn rừng cổ",
+      "props": [
+        "mũ xe vàng",
+        "Gương hậu xe"
+      ],
+      "sfx": "khủng long kêu chít chít",
+      "fx": "bong bóng thời gian",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 9,
+      "start": 71,
+      "end": 80,
+      "speaker": "Tú",
+      "text": "Mẹ khủng long sắp bước qua gương rồi, nhanh lên Na!",
+      "action": "Bóng khủng long mẹ khổng lồ hiện trong gương, tiến dần về mặt kính.",
+      "camera": "Zoom nhanh vào điểm lạ",
+      "bg": "Đường mòn rừng cổ",
+      "props": [
+        "Gương hậu xe",
+        "xe vàng trên mũ"
+      ],
+      "sfx": "bước chân khổng lồ",
+      "fx": "lá bay",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 10,
+      "start": 80,
+      "end": 89,
+      "speaker": "Bắp",
+      "text": "Đàn con không chịu rời xe vàng, chúng bám chặt yên xe.",
+      "action": "Khủng long con leo lên yên xe, Tú dắt xe đi đâu chúng theo đó.",
+      "camera": "Trung cảnh nhóm, máy lia theo tay chỉ",
+      "bg": "Đường mòn rừng cổ",
+      "props": [
+        "xe vàng trên mũ",
+        "lá dương xỉ khổng lồ"
+      ],
+      "sfx": "Tiếng liếm gương",
+      "fx": "Vệt sáng quá khứ trong gương",
+      "characters": [
+        "Tú",
+        "Bắp"
+      ]
+    },
+    {
+      "scene": 11,
+      "start": 89,
+      "end": 98,
+      "speaker": "Na",
+      "text": "Đặt xe trên mũ sát gương, dụ cả đàn trở lại rừng.",
+      "action": "Na chỉ xe vàng mini trên mũ Tú: nhỏ, vàng, giống mẹ khủng long con hơn.",
+      "camera": "Toàn cảnh hài, giữ khung dọc",
+      "bg": "Đường mòn rừng cổ",
+      "props": [
+        "lá dương xỉ khổng lồ",
+        "mũ xe vàng"
+      ],
+      "sfx": "khủng long kêu chít chít",
+      "fx": "bong bóng thời gian",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 12,
+      "start": 98,
+      "end": 107,
+      "speaker": "Tú",
+      "text": "Xe con ơi, giúp mình dụ đàn khủng long về nhà nhé!",
+      "action": "Tú đặt mũ sát gương, xe con kêu bip bip, đàn khủng long con quay đầu nhìn.",
+      "camera": "Cận chi tiết đạo cụ",
+      "bg": "Đường mòn rừng cổ",
+      "props": [
+        "mũ xe vàng",
+        "Gương hậu xe"
+      ],
+      "sfx": "bước chân khổng lồ",
+      "fx": "lá bay",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 13,
+      "start": 107,
+      "end": 116,
+      "speaker": "Bắp",
+      "text": "Chúng theo xe trên mũ rồi, đi về phía gương kìa!",
+      "action": "Đàn khủng long con xếp hàng đi theo tiếng bip, tiến về mặt gương sáng.",
+      "camera": "Máy quay vòng nhẹ quanh nhân vật",
+      "bg": "Cổng gương quá khứ",
+      "props": [
+        "Gương hậu xe",
+        "xe vàng trên mũ"
+      ],
+      "sfx": "Tiếng liếm gương",
+      "fx": "Vệt sáng quá khứ trong gương",
+      "characters": [
+        "Bắp",
+        "Đàn khủng long con",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 14,
+      "start": 116,
+      "end": 125,
+      "speaker": "Na",
+      "text": "Từng con một bước qua gương, về rừng cổ an toàn.",
+      "action": "Khủng long con lần lượt chui qua gương, vẫy đuôi chào đoàn.",
+      "camera": "Cắt nhanh hai góc đối đáp",
+      "bg": "Cổng gương quá khứ",
+      "props": [
+        "xe vàng trên mũ",
+        "lá dương xỉ khổng lồ"
+      ],
+      "sfx": "khủng long kêu chít chít",
+      "fx": "bong bóng thời gian",
+      "characters": [
+        "Na",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 15,
+      "start": 125,
+      "end": 134,
+      "speaker": "Tú",
+      "text": "Con cuối cùng qua rồi, đóng gương lại thôi!",
+      "action": "Tú gập gương hậu, rừng cổ biến mất, đường mòn yên bình trở lại.",
+      "camera": "Góc cao nhìn xuống bối cảnh",
+      "bg": "Cổng gương quá khứ",
+      "props": [
+        "lá dương xỉ khổng lồ",
+        "mũ xe vàng"
+      ],
+      "sfx": "bước chân khổng lồ",
+      "fx": "lá bay",
+      "characters": [
+        "Tú"
+      ]
+    },
+    {
+      "scene": 16,
+      "start": 134,
+      "end": 143,
+      "speaker": "Bắp",
+      "text": "Tour khủng long kết thúc, tim mình vẫn đập thình thịch.",
+      "action": "Bắp ôm ngực, Na ghi vào sổ: không chạm mặt kính gương quá khứ.",
+      "camera": "Bám theo chuyển động chính",
+      "bg": "Cổng gương quá khứ",
+      "props": [
+        "mũ xe vàng",
+        "Gương hậu xe"
+      ],
+      "sfx": "Tiếng liếm gương",
+      "fx": "Vệt sáng quá khứ trong gương",
+      "characters": [
+        "Na",
+        "Bắp",
+        "Tú"
+      ]
+    },
+    {
+      "scene": 17,
+      "start": 143,
+      "end": 152,
+      "speaker": "Na",
+      "text": "Gương lại rung kìa Tú, có gì đang tới từ phía bên kia.",
+      "action": "Gương hậu rung nhẹ, một cái đầu khổng lồ hiện dần trong gương.",
+      "camera": "Slow-motion ngắn ở khoảnh khắc căng",
+      "bg": "Cổng gương quá khứ",
+      "props": [
+        "Gương hậu xe",
+        "xe vàng trên mũ"
+      ],
+      "sfx": "khủng long kêu chít chít",
+      "fx": "bong bóng thời gian",
+      "characters": [
+        "Tú",
+        "Na"
+      ]
+    },
+    {
+      "scene": 18,
+      "start": 152,
+      "end": 161,
+      "speaker": "Tú",
+      "text": "Khủng long mẹ thò đầu ra xin địa chỉ mua mũ luôn rồi!",
+      "action": "Khủng long mẹ thò đầu qua gương, chỉ mũ xe vàng của Tú, cả nhóm cười, Tú viết địa chỉ lên lá dương xỉ.",
+      "camera": "Trung cảnh kết cảnh, giữ nhịp hài",
+      "bg": "Cổng gương quá khứ",
+      "props": [
+        "xe vàng trên mũ",
+        "lá dương xỉ khổng lồ"
+      ],
+      "sfx": "bước chân khổng lồ",
+      "fx": "lá bay",
+      "characters": [
+        "Tú",
+        "Khủng long mẹ"
+      ]
+    }
+  ]
+}

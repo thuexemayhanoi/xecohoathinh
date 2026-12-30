@@ -1,0 +1,13 @@
+{
+  "id": "VFX-078",
+  "ten_matrix": "VFX hiệu ứng chốt hài quanh cột bơm xăng quá khứ (XE26)",
+  "tap": "XE26",
+  "giai_doan": "Hiệu ứng chốt hài",
+  "hieu_ung_code": "lua-hai",
+  "seed": 72849,
+  "png": "VFX-078_vfx-hieu-ung-chot-hai-quanh-cot-bom-xang-qua-khu-xe26.png",
+  "webm_alpha": "VFX-078_vfx-hieu-ung-chot-hai-quanh-cot-bom-xang-qua-khu-xe26.webm",
+  "webm": "VP9 yuva420p 256x256 12fps 18 khung 1.5s",
+  "nguon": "code PIL nguyen ban cong-cu-am-vfx/render_vfx.py",
+  "qa_may": 10.0
+}

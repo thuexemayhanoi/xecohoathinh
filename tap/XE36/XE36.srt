@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Màn hình chỉ đường hiện một cái bụng đói là sao vậy trời?
+
+2
+00:00:03,250 --> 00:00:12,700
+GPS háu ăn: Rẽ trái sau ba mươi mét. Có hàng bánh thơm lắm, tin tôi đi!
+
+3
+00:00:13,250 --> 00:00:21,700
+Na: GPS này lạ lắm. Bản đồ của nó chọn đường theo món nó ngửi thấy.
+
+4
+00:00:22,250 --> 00:00:31,700
+Bắp: GPS mê ăn giống mình ghê! Đi theo nó là không bao giờ đói!
+
+5
+00:00:32,250 --> 00:00:40,700
+Tú: Nhưng mình cần ra khỏi phố cổ, không phải đi ăn vòng quanh phố!
+
+6
+00:00:41,250 --> 00:00:50,700
+Cô bán bánh rong: Các cháu đi ngang hàng cô bốn lần rồi đó! Mua bánh ủng hộ cô đi!
+
+7
+00:00:51,250 --> 00:00:59,700
+GPS háu ăn: Tiếp tục thẳng. Phía trước có chè thơm, rồi rẽ phải ăn phở nhé!
+
+8
+00:01:00,250 --> 00:01:09,700
+Na: Cãi với nó không được. Nó bám theo mùi bánh, vậy mình treo bánh ở xe dẫn đoàn.
+
+9
+00:01:10,250 --> 00:01:18,700
+Tú: Rồi, giờ mình đi thẳng ra khỏi phố, GPS cứ bám theo bánh mà chỉ đường!
+
+10
+00:01:19,250 --> 00:01:28,700
+Bắp: Na ơi, treo bánh vậy lỡ GPS ăn hết bánh của mình thì sao?
+
+11
+00:01:29,250 --> 00:01:37,700
+GPS háu ăn: Sắp tới nơi rồi. Mùi bánh thơm quá, tôi chỉ đường hết mình luôn!
+
+12
+00:01:38,250 --> 00:01:47,700
+Tú: Tới nơi rồi! Cảm ơn GPS, cảm ơn túi bánh, cảm ơn Na cứu cả đoàn!
+
+13
+00:01:48,250 --> 00:01:56,700
+Na: Chia bánh ăn mừng đi Bắp. GPS dẫn đường giỏi vậy cũng có công.
+
+14
+00:01:57,250 --> 00:02:06,700
+GPS háu ăn: Đánh giá chuyến đi: một sao. Tài xế không mời tôi ăn miếng nào!
+
+15
+00:02:07,250 --> 00:02:15,700
+Bắp: GPS chỉ toàn hàng ngon, mình với GPS mà đi chung là thành đội ăn vặt vô địch!
+
+16
+00:02:16,250 --> 00:02:24,700
+Na: Đội ăn vặt thì vui, nhưng nhớ đội trưởng vẫn phải đưa cả đoàn tới nơi đúng giờ.
+
+17
+00:02:25,250 --> 00:02:33,700
+Bắp: Thôi để mình mời GPS một miếng bánh nè, đừng giận nữa nha!
+
+18
+00:02:34,250 --> 00:02:41,700
+Tú: GPS mê ăn vặt, gặp Bắp mê ăn, đúng là trời sinh một cặp!
