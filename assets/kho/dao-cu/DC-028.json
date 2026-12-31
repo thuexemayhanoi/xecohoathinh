@@ -1,0 +1,369 @@
+{
+ "animation": {
+  "duration_s": 1.93,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.203,
+     0.075,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.386
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.217,
+     0.205,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.772
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.096,
+     0.131,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 1.158
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.281,
+     0.107,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.544
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.93
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 51,
+  "shot": "pov"
+ },
+ "category": "Đạo cụ",
+ "description": "Đạo cụ «Đội nhầm mũ xe giao hàng» tại Phố cổ giao hàng: bản nhỏ cầm tay cho cận cảnh thoại; hình khối bo góc, đọc rõ ở khung dọc",
+ "episode": "XE04",
+ "id": "DC-028",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.39,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Máy in tem giao hàng — cầm tay/phụ trợ cảnh (XE04)",
+ "palette": [
+  "#FFC8DD",
+  "#FFAFCC",
+  "#BDE0FE",
+  "#A2D2FF",
+  "#6D6875"
+ ],
+ "parts": [
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.101,
+   "material": "fabric",
+   "name": "phan-1",
+   "pos": [
+    -0.016,
+    0.771,
+    -0.025
+   ],
+   "rot_deg": [
+    0,
+    -13.6,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.986,
+    1.205,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.136,
+   "material": "metal",
+   "name": "phan-2",
+   "pos": [
+    -0.522,
+    0.419,
+    0.024
+   ],
+   "rot_deg": [
+    0,
+    6.9,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.351,
+    0.703,
+    0.4
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.138,
+   "material": "fabric",
+   "name": "phan-3",
+   "pos": [
+    0.573,
+    0.5,
+    -0.019
+   ],
+   "rot_deg": [
+    0,
+    3.5,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.358,
+    0.716,
+    0.4
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.14,
+   "material": "glossy",
+   "name": "phan-4",
+   "pos": [
+    -0.042,
+    1.483,
+    0.048
+   ],
+   "rot_deg": [
+    0,
+    -6.2,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.774,
+    0.387,
+    0.5
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.128,
+   "material": "matte",
+   "name": "phan-5",
+   "pos": [
+    0.014,
+    0.152,
+    -0.049
+   ],
+   "rot_deg": [
+    0,
+    17.4,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.255,
+    0.209,
+    0.8
+   ]
+  },
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.054,
+   "material": "glossy",
+   "name": "phan-6",
+   "pos": [
+    0.396,
+    1.076,
+    0.319
+   ],
+   "rot_deg": [
+    0,
+    -17.6,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.29,
+    0.29,
+    0.2
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới theo đề cương XE04",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

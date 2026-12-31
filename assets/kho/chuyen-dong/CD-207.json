@@ -1,0 +1,530 @@
+{
+ "animation": {
+  "duration_s": 1.98,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.055,
+     0.066,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.396
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.185,
+     0.059,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.792
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.127,
+     0.033,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 1.188
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.465,
+     0.149,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.584
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.98
+   }
+  ],
+  "loop": true
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 42,
+  "shot": "pov"
+ },
+ "category": "Chuyển động cơ thể",
+ "description": "Tài sản mở rộng cho tập tương lai chủ đề phượt đèo: trượt tự hào, phong cách Blocky 3D bo góc, dùng lại được nhiều tập, không trùng 1.609 gốc",
+ "episode": "CHUNG",
+ "id": "CD-207",
+ "license": "Tự tạo nội bộ dự án",
+ "lighting": {
+  "fill_ratio": 0.42,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Trượt tự hào — phượt đèo (mở rộng 57)",
+ "palette": [
+  "#FFC8DD",
+  "#FFAFCC",
+  "#BDE0FE",
+  "#A2D2FF",
+  "#6D6875"
+ ],
+ "parts": [
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.057,
+   "material": "metal",
+   "name": "phan-1",
+   "pos": [
+    -0.058,
+    0.759,
+    -0.013
+   ],
+   "rot_deg": [
+    0,
+    -1.6,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.832,
+    1.017,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.091,
+   "material": "glossy",
+   "name": "phan-2",
+   "pos": [
+    -0.554,
+    0.457,
+    -0.032
+   ],
+   "rot_deg": [
+    0,
+    -4.6,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.368,
+    0.736,
+    0.4
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.045,
+   "material": "glossy",
+   "name": "phan-3",
+   "pos": [
+    0.535,
+    0.467,
+    0.031
+   ],
+   "rot_deg": [
+    0,
+    14.1,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.383,
+    0.766,
+    0.4
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.087,
+   "material": "glass",
+   "name": "phan-4",
+   "pos": [
+    0.018,
+    1.534,
+    0.025
+   ],
+   "rot_deg": [
+    0,
+    12.3,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.706,
+    0.353,
+    0.5
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.118,
+   "material": "wood",
+   "name": "phan-5",
+   "pos": [
+    0.014,
+    0.227,
+    -0.044
+   ],
+   "rot_deg": [
+    0,
+    -16.3,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.077,
+    0.18,
+    0.8
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "hips",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "spine",
+    "parent": "hips",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "chest",
+    "parent": "spine",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "neck",
+    "parent": "chest",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "head",
+    "parent": "neck",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "shoulder.L",
+    "parent": "head",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "elbow.L",
+    "parent": "shoulder.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "wrist.L",
+    "parent": "elbow.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "shoulder.R",
+    "parent": "wrist.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "elbow.R",
+    "parent": "shoulder.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "wrist.R",
+    "parent": "elbow.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "hip.L",
+    "parent": "wrist.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "knee.L",
+    "parent": "hip.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "ankle.L",
+    "parent": "knee.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "hip.R",
+    "parent": "ankle.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "knee.R",
+    "parent": "hip.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "ankle.R",
+    "parent": "knee.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "jaw",
+    "parent": "ankle.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "brow.L",
+    "parent": "jaw",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "brow.R",
+    "parent": "brow.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "lid.L",
+    "parent": "brow.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "lid.R",
+    "parent": "lid.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": [
+   [
+    "shoulder.L",
+    "elbow.L",
+    "wrist.L"
+   ],
+   [
+    "shoulder.R",
+    "elbow.R",
+    "wrist.R"
+   ],
+   [
+    "hip.L",
+    "knee.L",
+    "ankle.L"
+   ],
+   [
+    "hip.R",
+    "knee.R",
+    "ankle.R"
+   ]
+  ]
+ },
+ "source": "Tạo mới code CPU 31/12/2026",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}
