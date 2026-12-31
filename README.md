@@ -1,5 +1,7 @@
 # Xe Cộ Hoạt Hình — 50 tập (XE01–XE50)
 
+> **Kênh đăng:** Thuê xe máy Hà Nội - Nguyễn Tú (@thuexemayhanoi, UCmVzjo7Itg_BVoK46eFbOhA) — kênh này cho web **thuexemaynguyentu.com** (Tu ghi nhớ 31/12/2026). Xe Cộ Hoạt Hình XE01–XE50 hẹn 01–25/01/2027 18:00+21:00, 10 trailer 26–30/01/2027.
+
 Hoạt hình dọc 1080×1920, mỗi tập 150–175s, nhân vật chính Tú (áo khoác vàng, khăn xanh ngọc, mũ lưỡi trai xanh ngọc có xe tay ga vàng kem trên đỉnh). Repo: thuexemayhanoi/xecohoathinh, nhánh ghi duy nhất `production/tu-50`.
 
 ## Trạng thái 31/12/2026 (đồng bộ cuối theo file thực)
