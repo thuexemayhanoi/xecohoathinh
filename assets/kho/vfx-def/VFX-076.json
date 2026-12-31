@@ -1,0 +1,353 @@
+{
+ "animation": {
+  "duration_s": 1.99,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.163,
+     0.062,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.398
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.113,
+     0.036,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.796
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.145,
+     0.096,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 1.194
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.315,
+     0.07,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.592
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.99
+   }
+  ],
+  "loop": false
+ },
+ "binary_file": "assets/vfx/VFX-076_vfx-hieu-ung-luat-kich-hoat-quanh-cot-bom-xang-qua-khu-xe26.png",
+ "binary_files": [
+  "assets/vfx/VFX-076_vfx-hieu-ung-luat-kich-hoat-quanh-cot-bom-xang-qua-khu-xe26.png",
+  "assets/vfx/VFX-076_vfx-hieu-ung-luat-kich-hoat-quanh-cot-bom-xang-qua-khu-xe26.webm",
+  "assets/vfx/VFX-076_vfx-hieu-ung-luat-kich-hoat-quanh-cot-bom-xang-qua-khu-xe26.json"
+ ],
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 60,
+  "shot": "toan"
+ },
+ "category": "VFX",
+ "description": "«Cây xăng bán ngày hôm qua»: tia sáng/vệt chuyển động khi luật tập bắt đầu tác động; phong cách blocky tươi sáng, không che mặt Tú/phụ đề",
+ "episode": "XE26",
+ "id": "VFX-076",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.57,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "VFX hiệu ứng luật kích hoạt quanh cột bơm xăng quá khứ (XE26)",
+ "palette": [
+  "#F5C518",
+  "#0E7C7B",
+  "#FFF6E5",
+  "#374151",
+  "#E4572E"
+ ],
+ "parts": [
+  {
+   "color": "#F5C518",
+   "corner_radius": 0.119,
+   "material": "glossy",
+   "name": "phan-1",
+   "pos": [
+    -0.028,
+    0.732,
+    -0.006
+   ],
+   "rot_deg": [
+    0,
+    -10.5,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.913,
+    1.116,
+    0.6
+   ]
+  },
+  {
+   "color": "#0E7C7B",
+   "corner_radius": 0.138,
+   "material": "matte",
+   "name": "phan-2",
+   "pos": [
+    -0.561,
+    0.464,
+    -0.022
+   ],
+   "rot_deg": [
+    0,
+    9.2,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.311,
+    0.622,
+    0.4
+   ]
+  },
+  {
+   "color": "#FFF6E5",
+   "corner_radius": 0.063,
+   "material": "glass",
+   "name": "phan-3",
+   "pos": [
+    0.581,
+    0.43,
+    0.01
+   ],
+   "rot_deg": [
+    0,
+    7.3,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.367,
+    0.734,
+    0.4
+   ]
+  },
+  {
+   "color": "#374151",
+   "corner_radius": 0.132,
+   "material": "fabric",
+   "name": "phan-4",
+   "pos": [
+    -0.023,
+    1.549,
+    0.041
+   ],
+   "rot_deg": [
+    0,
+    17.7,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.719,
+    0.359,
+    0.5
+   ]
+  },
+  {
+   "color": "#E4572E",
+   "corner_radius": 0.051,
+   "material": "glass",
+   "name": "phan-5",
+   "pos": [
+    0.057,
+    0.196,
+    -0.005
+   ],
+   "rot_deg": [
+    0,
+    -9.6,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.212,
+    0.202,
+    0.8
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Kế thừa kỹ thuật VFX xalo2097 (chỉ đọc nguồn, sao chép sang) + tạo mới theo tập",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

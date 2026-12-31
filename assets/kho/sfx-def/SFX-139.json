@@ -1,0 +1,363 @@
+{
+ "animation": {
+  "duration_s": 1.68,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.396,
+     0.143,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.336
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.267,
+     0.078,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.672
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.082,
+     0.085,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 1.008
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.091,
+     0.052,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.344
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.68
+   }
+  ],
+  "loop": false
+ },
+ "binary_file": "assets/sfx/SFX-139_sfx-tieng-rac-roi-leo-thang-khoa-chong-trom-om-nhu-gau-bong-.wav",
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 54,
+  "shot": "toan"
+ },
+ "category": "SFX",
+ "description": "«Trạm sạc bằng lời ru»: âm thanh tăng nhịp khi rắc rối nhân lên gắn khóa chống trộm ôm như gấu bông; tổng âm lượng tập mục tiêu −14 LUFS",
+ "episode": "XE35",
+ "id": "SFX-139",
+ "license": "Kế thừa xalo2097: kiểm tra giấy phép nguồn trước khi xuất bản; bản tổng hợp mới là nội bộ",
+ "lighting": {
+  "fill_ratio": 0.43,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "SFX tiếng rắc rối leo thang — khóa chống trộm ôm như gấu bông (XE35)",
+ "palette": [
+  "#F5C518",
+  "#0E7C7B",
+  "#FFF6E5",
+  "#374151",
+  "#E4572E"
+ ],
+ "parts": [
+  {
+   "color": "#F5C518",
+   "corner_radius": 0.135,
+   "material": "matte",
+   "name": "phan-1",
+   "pos": [
+    0.038,
+    0.79,
+    -0.03
+   ],
+   "rot_deg": [
+    0,
+    8.9,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.976,
+    1.193,
+    0.6
+   ]
+  },
+  {
+   "color": "#0E7C7B",
+   "corner_radius": 0.107,
+   "material": "metal",
+   "name": "phan-2",
+   "pos": [
+    -0.522,
+    0.462,
+    0.0
+   ],
+   "rot_deg": [
+    0,
+    9.1,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.363,
+    0.725,
+    0.4
+   ]
+  },
+  {
+   "color": "#FFF6E5",
+   "corner_radius": 0.073,
+   "material": "matte",
+   "name": "phan-3",
+   "pos": [
+    0.58,
+    0.458,
+    -0.039
+   ],
+   "rot_deg": [
+    0,
+    -8.7,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.33,
+    0.659,
+    0.4
+   ]
+  },
+  {
+   "color": "#374151",
+   "corner_radius": 0.052,
+   "material": "wood",
+   "name": "phan-4",
+   "pos": [
+    0.044,
+    1.537,
+    0.007
+   ],
+   "rot_deg": [
+    0,
+    13.4,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.627,
+    0.313,
+    0.5
+   ]
+  },
+  {
+   "color": "#E4572E",
+   "corner_radius": 0.092,
+   "material": "fabric",
+   "name": "phan-5",
+   "pos": [
+    0.042,
+    0.199,
+    0.029
+   ],
+   "rot_deg": [
+    0,
+    -6.1,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.247,
+    0.208,
+    0.8
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Kế thừa SFX xalo2097 (chỉ đọc nguồn, sao chép sang) + tổng hợp mới",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": {
+  "dur_s": 0.64,
+  "envelope": [
+   0.01,
+   0.08,
+   0.25,
+   0.4
+  ],
+  "freq_hz": [
+   1986,
+   1630
+  ],
+  "sample_rate": 48000,
+  "type": "sfx",
+  "wave": "noise"
+ }
+}
