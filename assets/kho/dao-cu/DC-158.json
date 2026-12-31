@@ -1,0 +1,369 @@
+{
+ "animation": {
+  "duration_s": 2.3,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.199,
+     0.087,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.46
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.19,
+     0.142,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.92
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.041,
+     0.04,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 1.38
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.462,
+     0.205,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.84
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 2.3
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 55,
+  "shot": "trung"
+ },
+ "category": "Đạo cụ",
+ "description": "Đạo cụ «Bãi đỗ xe dưới đáy biển» tại Rạn san hô: trạng thái quá đà đẩy cao trào; hình khối bo góc, đọc rõ ở khung dọc",
+ "episode": "XE23",
+ "id": "DC-158",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.41,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Vé giữ xe vỏ sò — rắc rối tăng cấp (XE23)",
+ "palette": [
+  "#2EC4B6",
+  "#FFBF69",
+  "#FFFFFF",
+  "#011627",
+  "#E71D36"
+ ],
+ "parts": [
+  {
+   "color": "#2EC4B6",
+   "corner_radius": 0.136,
+   "material": "wood",
+   "name": "phan-1",
+   "pos": [
+    -0.018,
+    0.761,
+    -0.046
+   ],
+   "rot_deg": [
+    0,
+    2.5,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.893,
+    1.092,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFBF69",
+   "corner_radius": 0.051,
+   "material": "glass",
+   "name": "phan-2",
+   "pos": [
+    -0.574,
+    0.486,
+    0.039
+   ],
+   "rot_deg": [
+    0,
+    7.5,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.39,
+    0.78,
+    0.4
+   ]
+  },
+  {
+   "color": "#FFFFFF",
+   "corner_radius": 0.078,
+   "material": "glossy",
+   "name": "phan-3",
+   "pos": [
+    0.575,
+    0.458,
+    -0.022
+   ],
+   "rot_deg": [
+    0,
+    2.8,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.357,
+    0.713,
+    0.4
+   ]
+  },
+  {
+   "color": "#011627",
+   "corner_radius": 0.124,
+   "material": "metal",
+   "name": "phan-4",
+   "pos": [
+    -0.029,
+    1.48,
+    -0.044
+   ],
+   "rot_deg": [
+    0,
+    -7.0,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.759,
+    0.379,
+    0.5
+   ]
+  },
+  {
+   "color": "#E71D36",
+   "corner_radius": 0.111,
+   "material": "glass",
+   "name": "phan-5",
+   "pos": [
+    -0.039,
+    0.135,
+    0.046
+   ],
+   "rot_deg": [
+    0,
+    -4.4,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.068,
+    0.178,
+    0.8
+   ]
+  },
+  {
+   "color": "#2EC4B6",
+   "corner_radius": 0.091,
+   "material": "wood",
+   "name": "phan-6",
+   "pos": [
+    0.376,
+    1.023,
+    0.254
+   ],
+   "rot_deg": [
+    0,
+    16.5,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.322,
+    0.322,
+    0.2
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới theo đề cương XE23",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

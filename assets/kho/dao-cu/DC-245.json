@@ -1,0 +1,369 @@
+{
+ "animation": {
+  "duration_s": 1.56,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.098,
+     0.037,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.312
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.21,
+     0.222,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.624
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.15,
+     0.243,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.936
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.182,
+     0.069,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.248
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.56
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 49,
+  "shot": "toan"
+ },
+ "category": "Đạo cụ",
+ "description": "Đạo cụ «Trạm sạc bằng lời ru» tại Khách sạn sao: bản nhỏ cầm tay cho cận cảnh thoại; hình khối bo góc, đọc rõ ở khung dọc",
+ "episode": "XE35",
+ "id": "DC-245",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.27,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Khóa chống trộm ôm như gấu bông — cầm tay/phụ trợ cảnh (XE35)",
+ "palette": [
+  "#F5C518",
+  "#0E7C7B",
+  "#FFF6E5",
+  "#374151",
+  "#E4572E"
+ ],
+ "parts": [
+  {
+   "color": "#F5C518",
+   "corner_radius": 0.059,
+   "material": "glass",
+   "name": "phan-1",
+   "pos": [
+    -0.046,
+    0.768,
+    -0.004
+   ],
+   "rot_deg": [
+    0,
+    2.6,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.934,
+    1.142,
+    0.6
+   ]
+  },
+  {
+   "color": "#0E7C7B",
+   "corner_radius": 0.137,
+   "material": "fabric",
+   "name": "phan-2",
+   "pos": [
+    -0.506,
+    0.454,
+    -0.018
+   ],
+   "rot_deg": [
+    0,
+    14.5,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.347,
+    0.695,
+    0.4
+   ]
+  },
+  {
+   "color": "#FFF6E5",
+   "corner_radius": 0.124,
+   "material": "metal",
+   "name": "phan-3",
+   "pos": [
+    0.598,
+    0.477,
+    0.033
+   ],
+   "rot_deg": [
+    0,
+    -2.1,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.345,
+    0.69,
+    0.4
+   ]
+  },
+  {
+   "color": "#374151",
+   "corner_radius": 0.068,
+   "material": "metal",
+   "name": "phan-4",
+   "pos": [
+    -0.059,
+    1.542,
+    -0.004
+   ],
+   "rot_deg": [
+    0,
+    15.3,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.621,
+    0.311,
+    0.5
+   ]
+  },
+  {
+   "color": "#E4572E",
+   "corner_radius": 0.082,
+   "material": "glass",
+   "name": "phan-5",
+   "pos": [
+    0.023,
+    0.199,
+    -0.046
+   ],
+   "rot_deg": [
+    0,
+    12.3,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.189,
+    0.198,
+    0.8
+   ]
+  },
+  {
+   "color": "#F5C518",
+   "corner_radius": 0.072,
+   "material": "matte",
+   "name": "phan-6",
+   "pos": [
+    0.341,
+    1.096,
+    0.296
+   ],
+   "rot_deg": [
+    0,
+    -16.6,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.267,
+    0.267,
+    0.2
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới theo đề cương XE35",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

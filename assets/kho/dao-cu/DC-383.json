@@ -1,0 +1,369 @@
+{
+ "animation": {
+  "duration_s": 1.61,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.331,
+     0.097,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.322
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.131,
+     0.287,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.644
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.26,
+     0.173,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.966
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.269,
+     0.182,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.288
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.61
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 50,
+  "shot": "orbit"
+ },
+ "category": "Đạo cụ",
+ "description": "Tài sản mở rộng cho tập tương lai chủ đề bệnh viện vui: hộp cơm tự gấp, phong cách Blocky 3D bo góc, dùng lại được nhiều tập, không trùng 1.609 gốc",
+ "episode": "CHUNG",
+ "id": "DC-383",
+ "license": "Tự tạo nội bộ dự án",
+ "lighting": {
+  "fill_ratio": 0.32,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Hộp cơm tự gấp — bệnh viện vui (mở rộng 33)",
+ "palette": [
+  "#A8DADC",
+  "#457B9D",
+  "#F1FAEE",
+  "#1D3557",
+  "#E63946"
+ ],
+ "parts": [
+  {
+   "color": "#A8DADC",
+   "corner_radius": 0.138,
+   "material": "matte",
+   "name": "phan-1",
+   "pos": [
+    0.019,
+    0.739,
+    0.037
+   ],
+   "rot_deg": [
+    0,
+    -11.6,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.914,
+    1.117,
+    0.6
+   ]
+  },
+  {
+   "color": "#457B9D",
+   "corner_radius": 0.117,
+   "material": "fabric",
+   "name": "phan-2",
+   "pos": [
+    -0.538,
+    0.421,
+    -0.001
+   ],
+   "rot_deg": [
+    0,
+    9.2,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.355,
+    0.711,
+    0.4
+   ]
+  },
+  {
+   "color": "#F1FAEE",
+   "corner_radius": 0.139,
+   "material": "matte",
+   "name": "phan-3",
+   "pos": [
+    0.581,
+    0.403,
+    0.041
+   ],
+   "rot_deg": [
+    0,
+    -7.7,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.332,
+    0.664,
+    0.4
+   ]
+  },
+  {
+   "color": "#1D3557",
+   "corner_radius": 0.067,
+   "material": "fabric",
+   "name": "phan-4",
+   "pos": [
+    0.041,
+    1.476,
+    0.026
+   ],
+   "rot_deg": [
+    0,
+    -8.7,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.73,
+    0.365,
+    0.5
+   ]
+  },
+  {
+   "color": "#E63946",
+   "corner_radius": 0.104,
+   "material": "matte",
+   "name": "phan-5",
+   "pos": [
+    0.016,
+    0.18,
+    0.036
+   ],
+   "rot_deg": [
+    0,
+    17.8,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.072,
+    0.179,
+    0.8
+   ]
+  },
+  {
+   "color": "#A8DADC",
+   "corner_radius": 0.042,
+   "material": "wood",
+   "name": "phan-6",
+   "pos": [
+    0.366,
+    1.028,
+    0.255
+   ],
+   "rot_deg": [
+    0,
+    13.0,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.275,
+    0.275,
+    0.2
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới code CPU 31/12/2026",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

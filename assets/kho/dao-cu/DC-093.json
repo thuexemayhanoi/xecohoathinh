@@ -1,0 +1,369 @@
+{
+ "animation": {
+  "duration_s": 0.83,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.47,
+     0.02,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.166
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.161,
+     0.18,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.332
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.076,
+     0.248,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.498
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.234,
+     0.053,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 0.664
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 0.83
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 59,
+  "shot": "orbit"
+ },
+ "category": "Đạo cụ",
+ "description": "Đạo cụ «Đoàn phượt mất khúc cua» tại Đèo Sương: vật thể hiện luật, khán giả nhìn là hiểu cơ chế; hình khối bo góc, đọc rõ ở khung dọc",
+ "episode": "XE14",
+ "id": "DC-093",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.5,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Máy ảnh lấy đường cong — luật của tập (XE14)",
+ "palette": [
+  "#A8DADC",
+  "#457B9D",
+  "#F1FAEE",
+  "#1D3557",
+  "#E63946"
+ ],
+ "parts": [
+  {
+   "color": "#A8DADC",
+   "corner_radius": 0.128,
+   "material": "glass",
+   "name": "phan-1",
+   "pos": [
+    0.059,
+    0.75,
+    -0.032
+   ],
+   "rot_deg": [
+    0,
+    2.4,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.855,
+    1.045,
+    0.6
+   ]
+  },
+  {
+   "color": "#457B9D",
+   "corner_radius": 0.136,
+   "material": "metal",
+   "name": "phan-2",
+   "pos": [
+    -0.539,
+    0.412,
+    -0.027
+   ],
+   "rot_deg": [
+    0,
+    17.3,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.327,
+    0.653,
+    0.4
+   ]
+  },
+  {
+   "color": "#F1FAEE",
+   "corner_radius": 0.049,
+   "material": "fabric",
+   "name": "phan-3",
+   "pos": [
+    0.608,
+    0.452,
+    -0.046
+   ],
+   "rot_deg": [
+    0,
+    3.6,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.358,
+    0.717,
+    0.4
+   ]
+  },
+  {
+   "color": "#1D3557",
+   "corner_radius": 0.078,
+   "material": "fabric",
+   "name": "phan-4",
+   "pos": [
+    -0.044,
+    1.461,
+    -0.003
+   ],
+   "rot_deg": [
+    0,
+    -14.1,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.649,
+    0.324,
+    0.5
+   ]
+  },
+  {
+   "color": "#E63946",
+   "corner_radius": 0.046,
+   "material": "wood",
+   "name": "phan-5",
+   "pos": [
+    0.046,
+    0.207,
+    0.004
+   ],
+   "rot_deg": [
+    0,
+    -14.9,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.338,
+    0.223,
+    0.8
+   ]
+  },
+  {
+   "color": "#A8DADC",
+   "corner_radius": 0.104,
+   "material": "fabric",
+   "name": "phan-6",
+   "pos": [
+    0.297,
+    1.041,
+    0.348
+   ],
+   "rot_deg": [
+    0,
+    1.5,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.309,
+    0.309,
+    0.2
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới theo đề cương XE14",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

@@ -1,0 +1,369 @@
+{
+ "animation": {
+  "duration_s": 1.56,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.289,
+     0.119,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.312
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.038,
+     0.038,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.624
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.222,
+     0.065,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.936
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.334,
+     0.052,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.248
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.56
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 43,
+  "shot": "orbit"
+ },
+ "category": "Đạo cụ",
+ "description": "Đạo cụ «Bánh mì dài bằng chuyến đi» tại Lò bánh mì: bản xuất hiện gây chuyện lạ ngay đầu tập; hình khối bo góc, đọc rõ ở khung dọc",
+ "episode": "XE38",
+ "id": "DC-260",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.41,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Ổ bánh mì dài qua ba phố — mở màn 0–3 giây (XE38)",
+ "palette": [
+  "#A8DADC",
+  "#457B9D",
+  "#F1FAEE",
+  "#1D3557",
+  "#E63946"
+ ],
+ "parts": [
+  {
+   "color": "#A8DADC",
+   "corner_radius": 0.055,
+   "material": "metal",
+   "name": "phan-1",
+   "pos": [
+    0.008,
+    0.703,
+    0.023
+   ],
+   "rot_deg": [
+    0,
+    -12.4,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.864,
+    1.056,
+    0.6
+   ]
+  },
+  {
+   "color": "#457B9D",
+   "corner_radius": 0.088,
+   "material": "glossy",
+   "name": "phan-2",
+   "pos": [
+    -0.596,
+    0.42,
+    -0.002
+   ],
+   "rot_deg": [
+    0,
+    5.5,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.319,
+    0.638,
+    0.4
+   ]
+  },
+  {
+   "color": "#F1FAEE",
+   "corner_radius": 0.062,
+   "material": "metal",
+   "name": "phan-3",
+   "pos": [
+    0.568,
+    0.465,
+    0.035
+   ],
+   "rot_deg": [
+    0,
+    -4.8,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.339,
+    0.678,
+    0.4
+   ]
+  },
+  {
+   "color": "#1D3557",
+   "corner_radius": 0.063,
+   "material": "glossy",
+   "name": "phan-4",
+   "pos": [
+    0.016,
+    1.467,
+    0.018
+   ],
+   "rot_deg": [
+    0,
+    -11.9,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.71,
+    0.355,
+    0.5
+   ]
+  },
+  {
+   "color": "#E63946",
+   "corner_radius": 0.107,
+   "material": "matte",
+   "name": "phan-5",
+   "pos": [
+    0.007,
+    0.202,
+    0.006
+   ],
+   "rot_deg": [
+    0,
+    -10.1,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.194,
+    0.199,
+    0.8
+   ]
+  },
+  {
+   "color": "#A8DADC",
+   "corner_radius": 0.099,
+   "material": "matte",
+   "name": "phan-6",
+   "pos": [
+    0.37,
+    1.088,
+    0.298
+   ],
+   "rot_deg": [
+    0,
+    2.2,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.284,
+    0.284,
+    0.2
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới theo đề cương XE38",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

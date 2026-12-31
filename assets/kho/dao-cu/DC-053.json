@@ -1,0 +1,369 @@
+{
+ "animation": {
+  "duration_s": 0.9,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.127,
+     0.122,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.18
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.279,
+     0.085,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.36
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.139,
+     0.328,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.54
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.465,
+     0.144,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 0.72
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 0.9
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 60,
+  "shot": "pov"
+ },
+ "category": "Đạo cụ",
+ "description": "Đạo cụ «Cọc một tiếng ngáy» tại Nhà nghỉ ven đường: trạng thái quá đà đẩy cao trào; hình khối bo góc, đọc rõ ở khung dọc",
+ "episode": "XE08",
+ "id": "DC-053",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.28,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Lọ thủy tinh đựng tiếng ngáy — rắc rối tăng cấp (XE08)",
+ "palette": [
+  "#FFC8DD",
+  "#FFAFCC",
+  "#BDE0FE",
+  "#A2D2FF",
+  "#6D6875"
+ ],
+ "parts": [
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.103,
+   "material": "fabric",
+   "name": "phan-1",
+   "pos": [
+    -0.038,
+    0.794,
+    -0.009
+   ],
+   "rot_deg": [
+    0,
+    -10.8,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.795,
+    0.972,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.112,
+   "material": "fabric",
+   "name": "phan-2",
+   "pos": [
+    -0.581,
+    0.479,
+    0.007
+   ],
+   "rot_deg": [
+    0,
+    -15.5,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.346,
+    0.691,
+    0.4
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.041,
+   "material": "metal",
+   "name": "phan-3",
+   "pos": [
+    0.498,
+    0.453,
+    0.04
+   ],
+   "rot_deg": [
+    0,
+    -11.1,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.324,
+    0.648,
+    0.4
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.111,
+   "material": "matte",
+   "name": "phan-4",
+   "pos": [
+    -0.047,
+    1.503,
+    -0.014
+   ],
+   "rot_deg": [
+    0,
+    0.9,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.716,
+    0.358,
+    0.5
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.1,
+   "material": "glass",
+   "name": "phan-5",
+   "pos": [
+    -0.002,
+    0.166,
+    -0.034
+   ],
+   "rot_deg": [
+    0,
+    -17.7,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.198,
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.103,
+   "material": "fabric",
+   "name": "phan-6",
+   "pos": [
+    0.362,
+    1.083,
+    0.299
+   ],
+   "rot_deg": [
+    0,
+    -12.1,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.269,
+    0.269,
+    0.2
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới theo đề cương XE08",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

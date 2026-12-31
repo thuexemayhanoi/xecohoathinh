@@ -1,0 +1,369 @@
+{
+ "animation": {
+  "duration_s": 1.37,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.203,
+     0.074,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.274
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.208,
+     0.087,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.548
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.289,
+     0.129,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.822
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.07,
+     0.075,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.096
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.37
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 55,
+  "shot": "trung"
+ },
+ "category": "Đạo cụ",
+ "description": "Đạo cụ «Cà phê làm xe thức trắng» tại Quán đèo đêm: vật thể hiện luật, khán giả nhìn là hiểu cơ chế; hình khối bo góc, đọc rõ ở khung dọc",
+ "episode": "XE40",
+ "id": "DC-275",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.33,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Giọt cà phê vào lịch trình — luật của tập (XE40)",
+ "palette": [
+  "#2EC4B6",
+  "#FFBF69",
+  "#FFFFFF",
+  "#011627",
+  "#E71D36"
+ ],
+ "parts": [
+  {
+   "color": "#2EC4B6",
+   "corner_radius": 0.14,
+   "material": "fabric",
+   "name": "phan-1",
+   "pos": [
+    -0.016,
+    0.768,
+    0.048
+   ],
+   "rot_deg": [
+    0,
+    7.2,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.936,
+    1.145,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFBF69",
+   "corner_radius": 0.059,
+   "material": "fabric",
+   "name": "phan-2",
+   "pos": [
+    -0.597,
+    0.449,
+    0.01
+   ],
+   "rot_deg": [
+    0,
+    -4.5,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.321,
+    0.643,
+    0.4
+   ]
+  },
+  {
+   "color": "#FFFFFF",
+   "corner_radius": 0.057,
+   "material": "glass",
+   "name": "phan-3",
+   "pos": [
+    0.535,
+    0.472,
+    -0.028
+   ],
+   "rot_deg": [
+    0,
+    -1.0,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.348,
+    0.695,
+    0.4
+   ]
+  },
+  {
+   "color": "#011627",
+   "corner_radius": 0.055,
+   "material": "metal",
+   "name": "phan-4",
+   "pos": [
+    -0.044,
+    1.549,
+    0.039
+   ],
+   "rot_deg": [
+    0,
+    17.5,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.726,
+    0.363,
+    0.5
+   ]
+  },
+  {
+   "color": "#E71D36",
+   "corner_radius": 0.112,
+   "material": "glossy",
+   "name": "phan-5",
+   "pos": [
+    -0.014,
+    0.186,
+    0.027
+   ],
+   "rot_deg": [
+    0,
+    -12.0,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.24,
+    0.207,
+    0.8
+   ]
+  },
+  {
+   "color": "#2EC4B6",
+   "corner_radius": 0.129,
+   "material": "fabric",
+   "name": "phan-6",
+   "pos": [
+    0.376,
+    1.029,
+    0.314
+   ],
+   "rot_deg": [
+    0,
+    9.7,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.307,
+    0.307,
+    0.2
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới theo đề cương XE40",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}
