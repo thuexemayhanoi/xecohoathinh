@@ -62,3 +62,68 @@ Ngưỡng PASS ≥ 7/10.
 - Nhãn "BÁNH TRƯỚC ✓ QUA" cảnh 1/3 bị cán bộ che một phần chữ; dấu TRÙNG KHỚP
   cảnh 12 sát thanh chắn; giấy in vân lốp cảnh 10 che chân Na một đoạn.
 - Chưa có giọng thoại — mục HOLD lớn nhất, chờ TTS tiếng Việt mux sau theo SRT.
+
+## ✅ ĐÃ THU GIỌNG + MUX (31/12/2026) — `XE47-giong.mp4`
+- 18 câu VieNeu-TTS v3 Turbo (preset Apache-2.0, không dùng 6 giọng v2 CC BY-NC):
+  Tú=Hải Đăng (6 câu), Na=Ngọc Huyền (4), Bắp=Thái Sơn (2), Cán bộ cửa khẩu=Minh Đức (6;
+  Nam·Bắc·tin tức, thử đối chứng cảnh 2/12 Whisper bỏ dấu 0,900 = Thanh Bình 0,900
+  > Minh Triết 0,843, chọn phong cách tin tức cho vai cán bộ). Bảng giọng
+  `assets/tts-thu/bang-giong.md`; script `cong-cu-am-vfx/thu_giong_xe47.py`, wav từng câu
+  `assets/tts-thu/giong/XE47-NN.wav`, log `assets/tts-thu/giong/log-thu.json`.
+- Căn thoại start+0,15s từng cảnh; cả 18 câu tempo=1,0 (không tăng tốc), tràn 0s
+  (log `assets/tts-thu/giong/mix-log.json`, script `cong-cu-am-vfx/mux_giong_xe47.py`).
+  Hình giữ nguyên (copy stream), bản gốc `XE47.mp4` không đổi.
+- Nhạc/SFX gốc hạ −5 dB + sidechaincompress ducking theo thoại; loudnorm 2-pass:
+  đo lại file cuối **-14.09 LUFS** integrated, true peak -1.46 dBTP,
+  LRA 5.30 (mục tiêu −14 LUFS đạt). ffprobe: 1080×1920, H.264 30fps, 160,000s,
+  AAC 48kHz stereo, 59.728.274 byte.
+- Whisper small (faster-whisper CPU int8, vi) nghe lại mẫu 6 câu phủ mọi vai,
+  khớp từ trung bình **0.921** (giữ dấu) / 0.943 (bỏ dấu),
+  lang_prob 1,0 mọi câu. Chi tiết `assets/tts-thu/giong/whisper-qa.json`
+  (script `cong-cu-am-vfx/whisper_qa_xe47.py`):
+
+| Cảnh | Vai | Kịch bản | Whisper nghe | Khớp |
+|---:|---|---|---|---:|
+| 1 | Tú | Bánh trước qua biên giới rồi, bánh sau bị giữ lại là sao?! | Bánh trước có biên giới rồi, bánh xong bị giữ lại là sao? | 0.846 |
+| 2 | Cán bộ cửa khẩu | Mỗi bánh phải có hộ chiếu riêng. Ảnh chân dung phải trùng từng rãnh lốp. | Mỗi bánh phải có hộ chiếu riêng, ảnh chân dung phải trung từng dãnh lốp. | 0.867 |
+| 4 | Na | Luật ở đây rõ ràng lắm: bánh nào cũng phải có ảnh trùng vân lốp mới được qua. | Luật ở đây rõ ràng lắm, bánh nào cũng phải có ảnh trùng vân lúc mới được qua. | 0.944 |
+| 8 | Bắp | Thay lốp mới mà quên chụp ảnh mới, giờ kẹt ở biên giới luôn rồi! | 2 lớp mới mà quên chụp ảnh mới, giờ kẹt ở biên giới luôn rồi. | 0.867 |
+| 12 | Cán bộ cửa khẩu | Trùng khớp hoàn toàn. Bánh sau được phép qua biên giới. | trùng khớp hoàn toàn. Bánh sau được phép qua biên giới. | 1.0 |
+| 18 | Na | Thôi, về nhà làm hộ chiếu cho cả mũ lẫn xe, lần sau qua cửa khẩu cho đủ bộ. | Thôi, về nhà làm hộ chiếu cho cả mũ lẫn xe lần sau qua cửa khẩu cho đủ bộ. | 1.0 |
+
+- ⚠️ **CHƯA CÓ NGƯỜI NGHE**: chất giọng (trẻ/vui/trầm/nghiêm), cảm xúc và độ rõ thật
+  chưa được tai người xác nhận; điểm giọng chưa chấm PASS. Cần Tu nghe
+  `XE47-giong.mp4` trước khi khóa giọng/đăng. Khi đăng: ghi công
+  "Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0" + nhãn nội dung
+  tổng hợp (quyết định khai báo của Tu).
+
+## QA lại giọng trên bản mix + bản upload (31/12/2026, lệnh Tu 04:52)
+- Mục giọng 30/12 ở trên đã có (Whisper trên wav rời). Lần này kiểm phần
+  còn thiếu: ffprobe + loudnorm đo lại + volumedetect cả `-giong.mp4` và
+  `-upload.mp4`, Whisper small (faster-whisper CPU int8, vi, beam 5) nghe
+  lại 6 câu trích trực tiếp từ bản mix `-giong.mp4` đúng mốc cảnh, tràn
+  cảnh theo mix-log. Đây là QA máy, **chưa có người nghe duyệt**.
+- `-giong.mp4`: 1080×1920 H.264 30fps 160,000s, 59.728.274 byte, video
+  ~2.786kbps, AAC 48kHz stereo ~192kbps, loudnorm **-14,09 LUFS**,
+  true peak -1,46 dBTP, LRA 5,30, volumedetect mean -16,6 /
+  max -1,5 dB, histogram_0db=0 (không clipping).
+- `-upload.mp4`: 720×1280 H.264 30fps 160,000s, 17.667.928 byte, video
+  ~747kbps, AAC 48kHz stereo ~128kbps, loudnorm **-14,10 LUFS**,
+  true peak -1,41 dBTP, LRA 5,30, volumedetect mean -16,6 /
+  max -1,4 dB, histogram_0db=0 (không clipping).
+- Tràn cảnh: 0s cả 18 câu (dư tối thiểu 0,168s, tempo 1,0 cả 18 câu).
+- Whisper bản mix 6 câu: khớp trung bình **0,845** (giữ dấu) /
+  **0,871** (bỏ dấu), lang_prob 1,0 mọi câu, không câu nào bỏ dấu
+  <0,5 → **không thu lại câu nào, không sửa file**.
+
+| Cảnh | Vai | Whisper nghe (bản mix) | Khớp giữ/bỏ dấu |
+|---:|---|---|---:|
+| 1 | Tú | Bánh chưa có biên giới rồi, bánh sao bị sứ lại là sao? | 0,692/0,692 |
+| 2 | Cán bộ cửa khẩu | Mỗi bánh phải có hộ chiếu riêng, ảnh chân dung phải chung từng dãnh lốt. | 0,800/0,800 |
+| 4 | Na | Luật ở đây rõ ràng lắm, bánh nào cũng phải có ảnh trùng vân lúc mới được qua. | 0,944/0,944 |
+| 8 | Bắp | 2 lớp mới mà quên chụp ảnh mới giờ kẹt ở biên giới luôn rồi | 0,867/0,933 |
+| 12 | Cán bộ cửa khẩu | Chúng khớp hoàn toàn. Bánh sâu được phép qua biên giới. | 0,818/0,909 |
+| 18 | Na | Thôi, về nhà làm hộ chiếu cho cả mũ lẫn xe lần sau qua cửa khẩu cho đủ mộ. | 0,947/0,947 |
+- Câu thấp nhất cảnh 1 (0,692, cửa sổ 3s mở đầu có nhạc/SFX; wav rời 30/12 khớp 0,846): đủ chữ, không <0,5 nên không thu lại.
+- ⚠️ Chưa người nghe: chất giọng/cảm xúc/độ rõ thật vẫn chờ Tu nghe
+  duyệt; điểm giọng chưa chấm PASS người.

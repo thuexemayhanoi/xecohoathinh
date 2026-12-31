@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Xe trên mũ tái xanh, ợ ra bong bóng kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Xe của cậu say sóng rồi, phà đang lắc mạnh đấy.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Xe máy mà cũng say sóng được à?
+
+4
+00:00:23,250 --> 00:00:32,700
+Na: Xe say sóng sẽ biến mọi thứ trong giỏ thành đồ biển.
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Bánh mì của mình thành hải sâm rồi, ăn sao được nữa!
+
+6
+00:00:43,250 --> 00:00:52,700
+Thuyền trưởng phà: Đồ trong giỏ biến thành đồ biển là dấu hiệu xe say sóng nặng.
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Đôi dép của mình thành cá đuối, nó sắp bơi mất rồi!
+
+8
+00:01:03,250 --> 00:01:12,700
+Na: Cho xe xem đoạn phim đường bằng, nó sẽ quên sóng biển.
+
+9
+00:01:13,250 --> 00:01:22,700
+Tú: Xem đường bằng nè xe ơi, thẳng tắp, không lắc chút nào.
+
+10
+00:01:23,250 --> 00:01:32,700
+Bắp: Phim đường bằng hay thật, mình xem cũng hết say sóng.
+
+11
+00:01:33,250 --> 00:01:42,700
+Thuyền trưởng phà: Sắp cập bến rồi, giữ phim chạy tới lúc phà dừng hẳn.
+
+12
+00:01:43,250 --> 00:01:51,700
+Na: Xe khỏe rồi, đồ trong giỏ đang biến lại thành đồ thường.
+
+13
+00:01:52,250 --> 00:02:00,700
+Tú: Bánh mì về rồi, còn đôi dép của mình đâu?
+
+14
+00:02:01,250 --> 00:02:09,700
+Bắp: Dép cá đuối này mang vào chân có bơi được không?
+
+15
+00:02:10,250 --> 00:02:18,700
+Na: Giữ Bắp lại, dép đòi bơi về biển đấy!
+
+16
+00:02:19,250 --> 00:02:27,700
+Thuyền trưởng phà: Phà cập bến, đoàn xuống phà, nhớ mang theo đôi dép đặc biệt.
+
+17
+00:02:28,250 --> 00:02:36,700
+Tú: Về nhà mình thả dép vào chậu nước, coi như nuôi cá vậy.
+
+18
+00:02:37,250 --> 00:02:45,700
+Na: Xe khỏe rồi, nhưng đôi dép vẫn đòi bơi về biển kìa Tú.

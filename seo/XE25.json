@@ -53,12 +53,14 @@
     "srt": "XE25.srt",
     "thumbnail": "XE25.jpg",
     "script_json": "kich-ban/XE25.json",
-    "mp4_giong": "XE25-giong.mp4"
+    "mp4_giong": "XE25-giong.mp4",
+    "mp4_upload": "XE25-upload.mp4"
   },
   "declarations": {
     "made_for_kids": null,
     "ai_content": null,
     "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
   },
-  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR"
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU+MUX 31/12/2026: XE25-giong.mp4 + XE25-upload.mp4 (720x1280), 18 câu VieNeu-TTS v3 (Apache-2.0), -14.09 LUFS, Whisper mẫu 7 câu khớp 0.704 giữ dấu/0.809 bỏ dấu; CHƯA người nghe duyệt — chờ Tu nghe"
 }

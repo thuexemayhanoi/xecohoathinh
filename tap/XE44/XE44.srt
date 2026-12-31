@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Đàn muỗi cắm vòi thành hàng vào ổ sạc kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Muỗi hút điện sẽ phát sáng theo màu đèn xe.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Muỗi phát sáng đẹp thật, như đom đóm phiên bản xe điện.
+
+4
+00:00:23,250 --> 00:00:31,700
+Bắp: Muỗi no điện rồi có đốt người nữa không, mình sợ ngứa lắm.
+
+5
+00:00:32,250 --> 00:00:40,700
+Na: Muỗi no điện thì chỉ phát sáng, nhưng đèn nhấp nháy sẽ kéo chúng về.
+
+6
+00:00:41,250 --> 00:00:49,700
+Tú: Đêm xuống đèn nhấp nháy kéo cả đàn muỗi vào lều mình rồi!
+
+7
+00:00:50,250 --> 00:00:58,700
+Bắp: Lều Tú sáng nhất bãi trại, mình qua ngủ ké cho đỡ sợ tối.
+
+8
+00:00:59,250 --> 00:01:07,700
+Bác kiểm lâm: Muỗi điện vào lều là không ngủ được đâu cháu, sáng chói mắt.
+
+9
+00:01:08,250 --> 00:01:16,700
+Na: Đặt đèn xe trên mũ cạnh biển chỉ lối, biến muỗi thành đèn đường.
+
+10
+00:01:17,250 --> 00:01:25,700
+Tú: Đèn ở biển chỉ lối rồi, muỗi bay theo đèn ra khỏi lều!
+
+11
+00:01:26,250 --> 00:01:34,700
+Bắp: Lối mòn sáng rực nhờ muỗi đèn, đi đêm không sợ lạc nữa.
+
+12
+00:01:35,250 --> 00:01:43,700
+Bác kiểm lâm: Đèn đường muỗi điện này tiết kiệm điện nhất bìa rừng.
+
+13
+00:01:44,250 --> 00:01:52,700
+Na: Muỗi hút điện vừa đủ, phát sáng đều, không đốt người.
+
+14
+00:01:53,250 --> 00:02:01,700
+Tú: Lều mình tối lại rồi, ngủ ngon được rồi mọi người ơi.
+
+15
+00:02:02,250 --> 00:02:10,700
+Bắp: Đèn đường muỗi còn sáng tới sáng mai không Na?
+
+16
+00:02:11,250 --> 00:02:19,700
+Na: Muỗi hết điện sẽ về ổ sạc nạp tiếp, đèn đường tự duy trì.
+
+17
+00:02:20,250 --> 00:02:28,700
+Tú: Sáng mai dậy, lối mòn vẫn sáng, đoàn mình về không lạc.
+
+18
+00:02:29,250 --> 00:02:37,700
+Bác kiểm lâm: Một con muỗi bay về đậu trên mũi Tú báo pin yếu kìa.

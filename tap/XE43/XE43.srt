@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Na gắp được một chiếc bugi trong nồi kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Bếp này biến nguyên liệu thành món đồ mà xe gần nhất đang thiếu.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Xe mình thiếu bugi, bếp nấu bugi luôn, tiện thật đấy!
+
+4
+00:00:23,250 --> 00:00:32,700
+Bắp: Vậy nấu trứng là ra bóng đèn, nấu mì là ra dây ga à?
+
+5
+00:00:33,250 --> 00:00:42,700
+Na: Đúng thế, bếp đọc nhu cầu của xe gần nhất, không đọc bụng người.
+
+6
+00:00:43,250 --> 00:00:52,700
+Tú: Cả đoàn vẫn đói, bếp chỉ lo cho xe thôi sao?
+
+7
+00:00:53,250 --> 00:01:02,700
+Bác kiểm lâm: Bếp dã ngoại bờ suối này nổi tiếng nấu phụ tùng đấy cháu.
+
+8
+00:01:03,250 --> 00:01:12,700
+Bắp: Mình đẩy xe ra xa, bếp không thấy xe thiếu gì nữa thì nấu cơm.
+
+9
+00:01:13,250 --> 00:01:22,700
+Na: Đẩy hết xe ra xa, đặt xe đồ chơi thiếu bữa tối cạnh bếp.
+
+10
+00:01:23,250 --> 00:01:32,700
+Tú: Xe đồ chơi thiếu bữa tối, bếp sẽ nấu bữa tối thật cho đoàn!
+
+11
+00:01:33,250 --> 00:01:42,700
+Bắp: Cơm chín rồi, thơm quá, lần này là cơm thật đúng không?
+
+12
+00:01:43,250 --> 00:01:52,700
+Bác kiểm lâm: Cách hay đấy, bếp nấu theo nhu cầu của xe gần nhất mà.
+
+13
+00:01:53,250 --> 00:02:02,700
+Na: Từ nay nấu ăn thì đặt xe đồ chơi cạnh bếp, sửa xe thì đậu xe thật.
+
+14
+00:02:03,250 --> 00:02:12,700
+Tú: Ăn no rồi, giờ nấu phụ tùng dự phòng cho chuyến về nhé.
+
+15
+00:02:13,250 --> 00:02:21,700
+Bắp: Bếp này vừa là nhà bếp vừa là xưởng sửa xe, tiện gấp đôi.
+
+16
+00:02:22,250 --> 00:02:30,700
+Bác kiểm lâm: Nhớ dập lửa bếp trước khi rời bờ suối nhé các cháu.
+
+17
+00:02:31,250 --> 00:02:39,700
+Na: Nồi cơm cuối cùng chín ngon lành, nhưng hạt cơm bé lạ thường.
+
+18
+00:02:40,250 --> 00:02:48,700
+Tú: Xe đồ chơi thiếu bữa tối cỡ của nó, bếp nấu đúng cỡ luôn rồi.

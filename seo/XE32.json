@@ -53,12 +53,19 @@
     "srt": "XE32.srt",
     "thumbnail": "XE32.jpg",
     "script_json": "kich-ban/XE32.json",
-    "mp4_giong": "XE32-giong.mp4"
+    "mp4_giong": "XE32-giong.mp4",
+    "mp4_upload": "XE32-upload.mp4"
   },
   "declarations": {
     "made_for_kids": null,
     "ai_content": null,
     "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
   },
-  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR"
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU+MUX 31/12/2026: XE32-giong.mp4 + XE32-upload.mp4, 18 câu VieNeu-TTS v3 (Apache-2.0), -14.05 LUFS, Whisper mẫu 7 câu khớp 0.801 giữ dấu/0.872 bỏ dấu; CHƯA người nghe duyệt — chờ Tu nghe",
+  "audio": {
+    "target_lufs": -14,
+    "voice_status": "ĐÃ THU+MUX 31/12/2026: XE32-giong.mp4 + XE32-upload.mp4, 18 câu VieNeu-TTS v3 (Apache-2.0), -14.05 LUFS, Whisper mẫu 7 câu khớp 0.801 giữ dấu/0.872 bỏ dấu; CHƯA người nghe duyệt — chờ Tu nghe",
+    "voice_note": "Giọng: Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Khách sao Hỏa=Adam bựa, Chủ tiệm=Thiền Tâm Đức. Bảng giọng assets/tts-thu/bang-giong.md. Khi đăng ghi công 'Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0' + nhãn nội dung tổng hợp."
+  }
 }

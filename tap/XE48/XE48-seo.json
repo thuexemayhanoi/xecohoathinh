@@ -1,0 +1,122 @@
+{
+  "episode": "XE48",
+  "language": "vi",
+  "duration_sec": 168,
+  "title_options": [
+    "Bưu thiếp gửi cả người | Xe Cộ Hoạt Hình XE48",
+    "Tú và chiếc xe trên mũ: Bưu thiếp gửi cả người",
+    "Bưu thiếp gửi cả người — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Mặt Tú dẹt lép trong tấm bưu thiếp. Ai ngồi trên xe lọt vào ảnh có dán tem sẽ được gửi kèm. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE48 «Bưu thiếp gửi cả người» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "bưu thiếp gửi cả người",
+    "du lịch kỳ ảo",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "BƯU THIẾP GỬI CẢ NGƯỜI",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Ai ngồi trên xe lọt vào ảnh có dán tem sẽ được gửi kèm.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1: Tú"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2: Nhân viên bưu điện"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3: Na"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4: Tú"
+    },
+    {
+      "time": "0:33",
+      "label": "Cảnh 5: Bắp"
+    },
+    {
+      "time": "0:43",
+      "label": "Cảnh 6: Na"
+    },
+    {
+      "time": "0:53",
+      "label": "Cảnh 7: Tú"
+    },
+    {
+      "time": "1:03",
+      "label": "Cảnh 8: Na"
+    },
+    {
+      "time": "1:13",
+      "label": "Cảnh 9: Bắp"
+    },
+    {
+      "time": "1:23",
+      "label": "Cảnh 10: Tú"
+    },
+    {
+      "time": "1:33",
+      "label": "Cảnh 11: Tú"
+    },
+    {
+      "time": "1:43",
+      "label": "Cảnh 12: Bắp"
+    },
+    {
+      "time": "1:53",
+      "label": "Cảnh 13: Mẹ của Tú"
+    },
+    {
+      "time": "2:03",
+      "label": "Cảnh 14: Tú"
+    },
+    {
+      "time": "2:12",
+      "label": "Cảnh 15: Na"
+    },
+    {
+      "time": "2:21",
+      "label": "Cảnh 16: Bắp"
+    },
+    {
+      "time": "2:30",
+      "label": "Cảnh 17: Mẹ của Tú"
+    },
+    {
+      "time": "2:39",
+      "label": "Cảnh 18: Na"
+    }
+  ],
+  "files": {
+    "mp4": "XE48.mp4",
+    "srt": "XE48.srt",
+    "thumbnail": "XE48.jpg",
+    "seo_json": "XE48-seo.json",
+    "qa": "QA.md",
+    "contact_sheet": "QA-contact8.jpg",
+    "script_json": "kich-ban/XE48.json",
+    "engine": "engine/render_xe48.py",
+    "mp4_giong": "XE48-giong.mp4",
+    "mp4_upload": "XE48-upload.mp4"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU + MUX 31/12/2026, QA xác minh độc lập 31/12: XE48-giong.mp4 (1080x1920 30fps, 168s khớp kịch bản) + XE48-upload.mp4 (720x1280 H.264 AAC 128k faststart); VieNeu-TTS v3 preset Apache-2.0, 18 câu nguyên văn, loudnorm đo lại -14.06 LUFS giong / -14.06 LUFS upload, không clipping (max -1.5/-1.4 dB), tràn cảnh 0s, Whisper mẫu 7 câu trích bản giong đúng mốc cảnh khớp 0.797 giữ dấu / 0.858 bỏ dấu; CHƯA CÓ NGƯỜI NGHE DUYỆT — chưa khóa giọng, chưa đăng"
+}

@@ -1,0 +1,122 @@
+{
+  "episode": "XE49",
+  "language": "vi",
+  "duration_sec": 157,
+  "title_options": [
+    "Tour tham quan bên trong động cơ | Xe Cộ Hoạt Hình XE49",
+    "Tú và chiếc xe trên mũ: Tour tham quan bên trong động cơ",
+    "Tour tham quan bên trong động cơ — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Hướng dẫn viên mở cửa thang máy ngay trên bugi. Đội mũ xe vàng cho phép vào bên trong chiếc xe dưới dạng tí hon. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE49 «Tour tham quan bên trong động cơ» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "tour tham quan bên trong động cơ",
+    "du lịch kỳ ảo",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "TOUR THAM QUAN BÊN TRONG ĐỘNG CƠ",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Đội mũ xe vàng cho phép vào bên trong chiếc xe dưới dạng tí hon.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1: Tú"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2: Hướng dẫn viên"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3: Na"
+    },
+    {
+      "time": "0:22",
+      "label": "Cảnh 4: Tú"
+    },
+    {
+      "time": "0:31",
+      "label": "Cảnh 5: Bắp"
+    },
+    {
+      "time": "0:40",
+      "label": "Cảnh 6: Hướng dẫn viên"
+    },
+    {
+      "time": "0:49",
+      "label": "Cảnh 7: Na"
+    },
+    {
+      "time": "0:58",
+      "label": "Cảnh 8: Tú"
+    },
+    {
+      "time": "1:07",
+      "label": "Cảnh 9: Bắp"
+    },
+    {
+      "time": "1:16",
+      "label": "Cảnh 10: Na"
+    },
+    {
+      "time": "1:25",
+      "label": "Cảnh 11: Hướng dẫn viên"
+    },
+    {
+      "time": "1:34",
+      "label": "Cảnh 12: Tú"
+    },
+    {
+      "time": "1:43",
+      "label": "Cảnh 13: Bắp"
+    },
+    {
+      "time": "1:52",
+      "label": "Cảnh 14: Na"
+    },
+    {
+      "time": "2:01",
+      "label": "Cảnh 15: Bác thợ máy"
+    },
+    {
+      "time": "2:10",
+      "label": "Cảnh 16: Tú"
+    },
+    {
+      "time": "2:19",
+      "label": "Cảnh 17: Bắp"
+    },
+    {
+      "time": "2:28",
+      "label": "Cảnh 18: Na"
+    }
+  ],
+  "files": {
+    "mp4": "XE49.mp4",
+    "srt": "XE49.srt",
+    "thumbnail": "XE49.jpg",
+    "seo_json": "XE49-seo.json",
+    "qa": "QA.md",
+    "contact_sheet": "QA-contact8.jpg",
+    "script_json": "kich-ban/XE49.json",
+    "engine": "engine/render_xe49.py",
+    "mp4_giong": "XE49-giong.mp4",
+    "mp4_upload": "XE49-upload.mp4"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU + MUX 31/12/2026, QA xác minh độc lập 31/12: XE49-giong.mp4 (1080x1920 30fps, 157s khớp kịch bản) + XE49-upload.mp4 (720x1280 H.264 AAC 128k faststart); VieNeu-TTS v3 preset Apache-2.0, 18 câu nguyên văn, loudnorm đo lại -14.1 LUFS giong / -14.11 LUFS upload, không clipping (max -1.5/-1.4 dB), tràn cảnh 0s, Whisper mẫu 7 câu trích bản giong đúng mốc cảnh khớp 0.766 giữ dấu / 0.832 bỏ dấu; CHƯA CÓ NGƯỜI NGHE DUYỆT — chưa khóa giọng, chưa đăng"
+}

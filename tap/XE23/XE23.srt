@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Chú cua đưa vé giữ xe bằng vỏ sò kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Bãi đỗ xe dưới đáy biển này xếp xe theo số chân người gửi.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Mình hai chân, xe mình ở khu hai chân đúng không?
+
+4
+00:00:23,250 --> 00:00:32,700
+Chú cua giữ xe: Vé của cháu ghi tám chân, xe ở khu tám chân cơ.
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Tám chân là bạch tuộc gửi xe, sao vé của Tú lại tám chân?
+
+6
+00:00:43,250 --> 00:00:52,700
+Na: Lúc gửi xe, có ai đứng cạnh cậu không Tú?
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Lúc đó Na, Bắp và bác trưởng đoàn đứng cạnh mình!
+
+8
+00:01:03,250 --> 00:01:12,700
+Chú cua giữ xe: Đúng rồi, bãi này đếm tổng số chân lúc gửi xe.
+
+9
+00:01:13,250 --> 00:01:22,700
+Na: Gọi cả nhóm quay lại đủ tám chân mới lấy được xe.
+
+10
+00:01:23,250 --> 00:01:32,700
+Bắp: Đủ tám chân rồi, cua ơi cho lấy xe nhé!
+
+11
+00:01:33,250 --> 00:01:42,700
+Tú: Lấy được xe rồi, cảm ơn chú cua giữ xe cẩn thận.
+
+12
+00:01:43,250 --> 00:01:52,700
+Chú cua giữ xe: Tiền giữ xe tính theo số chân, tám chân giá gấp bốn.
+
+13
+00:01:53,250 --> 00:02:02,700
+Na: Khoan, cả nhóm tự đi ngang được như cua thì có giảm giá không?
+
+14
+00:02:03,250 --> 00:02:12,700
+Bắp: Đi ngang thế này mỏi chân nhưng vui thật.
+
+15
+00:02:13,250 --> 00:02:22,700
+Chú cua giữ xe: Đi ngang giỏi thế này, ta trừ tiền giữ xe cho cả nhóm.
+
+16
+00:02:23,250 --> 00:02:32,700
+Tú: Cảm ơn chú cua, lần sau cháu gửi xe một mình cho rẻ.
+
+17
+00:02:33,250 --> 00:02:42,700
+Na: Nhớ nhé: gửi xe dưới biển, đứng cạnh ai là tính chân người đó.
+
+18
+00:02:43,250 --> 00:02:52,700
+Bắp: Đi ngang quen rồi, giờ đi thẳng mình lại thấy lạ lạ.

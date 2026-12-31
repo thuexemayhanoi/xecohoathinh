@@ -1,0 +1,122 @@
+{
+  "episode": "XE24",
+  "language": "vi",
+  "duration_sec": 162,
+  "title_options": [
+    "Chiếc phao muốn làm bánh xe | Xe Cộ Hoạt Hình XE24",
+    "Tú và chiếc xe trên mũ: Chiếc phao muốn làm bánh xe",
+    "Chiếc phao muốn làm bánh xe — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Phao vịt nhảy vào trục bánh xe đồ chơi trên mũ. Thứ gì gắn vào trục đều truyền cách di chuyển cho xe. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE24 «Chiếc phao muốn làm bánh xe» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "chiếc phao muốn làm bánh xe",
+    "biển đảo",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "CHIẾC PHAO MUỐN LÀM BÁNH XE",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Thứ gì gắn vào trục đều truyền cách di chuyển cho xe.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1: Tú"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2: Na"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3: Tú"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4: Bắp"
+    },
+    {
+      "time": "0:33",
+      "label": "Cảnh 5: Chị cứu hộ bãi tắm"
+    },
+    {
+      "time": "0:43",
+      "label": "Cảnh 6: Tú"
+    },
+    {
+      "time": "0:53",
+      "label": "Cảnh 7: Na"
+    },
+    {
+      "time": "1:03",
+      "label": "Cảnh 8: Bắp"
+    },
+    {
+      "time": "1:12",
+      "label": "Cảnh 9: Tú"
+    },
+    {
+      "time": "1:21",
+      "label": "Cảnh 10: Na"
+    },
+    {
+      "time": "1:30",
+      "label": "Cảnh 11: Chị cứu hộ bãi tắm"
+    },
+    {
+      "time": "1:39",
+      "label": "Cảnh 12: Bắp"
+    },
+    {
+      "time": "1:48",
+      "label": "Cảnh 13: Na"
+    },
+    {
+      "time": "1:57",
+      "label": "Cảnh 14: Tú"
+    },
+    {
+      "time": "2:06",
+      "label": "Cảnh 15: Chị cứu hộ bãi tắm"
+    },
+    {
+      "time": "2:15",
+      "label": "Cảnh 16: Bắp"
+    },
+    {
+      "time": "2:24",
+      "label": "Cảnh 17: Tú"
+    },
+    {
+      "time": "2:33",
+      "label": "Cảnh 18: Na"
+    }
+  ],
+  "files": {
+    "mp4": "XE24.mp4",
+    "srt": "XE24.srt",
+    "thumbnail": "XE24.jpg",
+    "seo_json": "XE24-seo.json",
+    "qa": "QA.md",
+    "contact_sheet": "QA-contact8.jpg",
+    "script_json": "kich-ban/XE24.json",
+    "engine": "engine/render_xe24.py",
+    "mp4_giong": "XE24-giong.mp4",
+    "mp4_upload": "XE24-upload.mp4"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU+MUX 31/12/2026: XE24-giong.mp4 + XE24-upload.mp4 (720x1280), 18 câu VieNeu-TTS v3 (Apache-2.0), -14.08 LUFS, Whisper mẫu 7 câu khớp 0.829 giữ dấu/0.865 bỏ dấu; CHƯA người nghe duyệt — chờ Tu nghe"
+}

@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Chủ tiệm đang kéo tiếng ngáy vào lọ kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Chủ tiệm: Muốn thuê xe đêm ở đây phải gửi lại tiếng ngáy làm cọc.
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Cọc tiếng ngáy để khách không chạy xe xuyên đêm không ngủ.
+
+4
+00:00:23,250 --> 00:00:31,700
+Tú: Cháu gửi tiếng ngáy, thuê xe một đêm ạ!
+
+5
+00:00:32,250 --> 00:00:40,700
+Chủ tiệm: Nhận xe đi, sáng mai trả xe nhận lại tiếng ngáy.
+
+6
+00:00:41,250 --> 00:00:49,700
+Na: Sáng rồi, trả xe thôi, nhận lại tiếng ngáy của cậu nào.
+
+7
+00:00:50,250 --> 00:00:58,700
+Tú: Sao tiếng ngáy này rung cả cửa kính thế này?
+
+8
+00:00:59,250 --> 00:01:07,700
+Chủ tiệm: Chết, ta đưa nhầm lọ của ông khách phòng cuối rồi!
+
+9
+00:01:08,250 --> 00:01:16,700
+Na: Phải phát thử từng lọ cho khách nhận tiếng của mình.
+
+10
+00:01:17,250 --> 00:01:25,700
+Tú: Lọ này ngáy như kéo cưa, của anh thợ mộc đúng không?
+
+11
+00:01:26,250 --> 00:01:34,700
+Bắp: Lọ này ngáy mùi bánh nướng, chắc của mình!
+
+12
+00:01:35,250 --> 00:01:43,700
+Na: Còn hai lọ cuối: một của Tú, một của ông chủ tiệm.
+
+13
+00:01:44,250 --> 00:01:52,700
+Tú: Cháu mở lọ này nhé, nghe quen quen...
+
+14
+00:01:53,250 --> 00:02:01,700
+Chủ tiệm: Vậy lọ còn lại là của ta, để ta mở thử xem.
+
+15
+00:02:02,250 --> 00:02:10,700
+Na: Ông cất nhầm tiếng pô vào lọ ngáy rồi!
+
+16
+00:02:11,250 --> 00:02:19,700
+Tú: Hèn gì đêm qua xe cháu kêu khò khò suốt đường.
+
+17
+00:02:20,250 --> 00:02:28,700
+Chủ tiệm: Từ nay ta dán nhãn từng lọ, không cất nhầm nữa.
+
+18
+00:02:29,250 --> 00:02:37,700
+Bắp: Còn lọ tiếng pô thì cho mình mượn, sáng mai khỏi cần đồng hồ báo thức!

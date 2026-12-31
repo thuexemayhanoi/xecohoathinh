@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Xe mình mọc ria mép sau chuyến xuyên tỉnh kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Số tuổi của xe bằng quãng đường trên đồng hồ chia cho mười.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Xe đi càng nhiều cây số càng già nhanh à?
+
+4
+00:00:23,250 --> 00:00:32,700
+Bác thợ máy: Xe này giờ như ông cụ, phải chăm sóc nhẹ nhàng thôi cháu.
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Xe đòi kính lão để đọc biển số xe khác kìa.
+
+6
+00:00:43,250 --> 00:00:52,700
+Na: Xe kể chuyện đường đất ngày xưa, đoàn trẻ nghe mê mẩn.
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Xe ơi, họp đoàn sắp bắt đầu, cậu đừng ngủ gật nhé.
+
+8
+00:01:03,250 --> 00:01:12,700
+Bác thợ máy: Xe già cần nghỉ trưa, không chạy đường dài như trước được.
+
+9
+00:01:13,250 --> 00:01:22,700
+Bắp: Vậy chuyến phượt xa sắp tới, xe Tú không đi được à?
+
+10
+00:01:23,250 --> 00:01:32,700
+Na: Mời xe làm hướng dẫn viên kể chuyện phố xưa, hợp với tuổi của xe.
+
+11
+00:01:33,250 --> 00:01:42,700
+Tú: Xe dẫn đoàn đi phố xưa, kể chuyện từng con phố nhé!
+
+12
+00:01:43,250 --> 00:01:52,700
+Bác thợ máy: Phố này ngày xưa là bến đò, xe nhớ rõ từng viên gạch.
+
+13
+00:01:53,250 --> 00:02:02,700
+Bắp: Nghe xe kể chuyện hay hơn đọc sách lịch sử nhiều.
+
+14
+00:02:03,250 --> 00:02:11,700
+Na: Tuổi già của xe thành kho chuyện quý cho cả đoàn.
+
+15
+00:02:12,250 --> 00:02:20,700
+Tú: Xe ơi, cậu không già, cậu là kho báu của đoàn mình.
+
+16
+00:02:21,250 --> 00:02:29,700
+Bác thợ máy: Chăm xe già tốt, xe kể chuyện cho cháu nghe cả đời.
+
+17
+00:02:30,250 --> 00:02:38,700
+Bắp: Buổi kể chuyện tiếp theo bắt đầu rồi, mọi người ngồi xuống nào.
+
+18
+00:02:39,250 --> 00:02:47,700
+Na: Xe mở màn bằng câu quen thuộc của mọi ông cụ kể chuyện.

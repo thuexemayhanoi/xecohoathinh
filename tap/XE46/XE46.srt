@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Mình rút khăn, cả khách sạn bật ra giữa sân kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Đồ lưu niệm thu nhỏ mang theo cả nơi bán nó.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Mình chỉ mua khăn làm kỷ niệm thôi mà, sao khách sạn theo về?
+
+4
+00:00:23,250 --> 00:00:32,700
+Chủ nhà trọ: Sân nhà bác chật rồi, khách sạn của cháu chiếm hết chỗ phơi đồ.
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Mình mở túi lưu niệm của mình xem có gì bật ra không.
+
+6
+00:00:43,250 --> 00:00:52,700
+Na: Tháp ngắm cảnh chen giữa hai phòng, cửa phòng mở không được nữa.
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Đồ lưu niệm nào cũng mang theo cả nơi bán, cốp xe mình thành thành phố.
+
+8
+00:01:03,250 --> 00:01:12,700
+Chủ nhà trọ: Sân nhà bác thành khu du lịch thu nhỏ rồi các cháu ơi.
+
+9
+00:01:13,250 --> 00:01:22,700
+Na: Gói lại từng món theo hóa đơn, trả sân cho chủ nhà.
+
+10
+00:01:23,250 --> 00:01:32,700
+Tú: Gói khăn xong, khách sạn thu nhỏ lại rồi này!
+
+11
+00:01:33,250 --> 00:01:42,700
+Bắp: Gói tháp ngắm cảnh theo hóa đơn của mình luôn nhé.
+
+12
+00:01:43,250 --> 00:01:52,700
+Chủ nhà trọ: Sân trống rồi, cảm ơn các cháu gói ghém cẩn thận.
+
+13
+00:01:53,250 --> 00:02:02,700
+Na: Đồ lưu niệm cất trong cốp, đừng rút ra ở sân nhà người ta nữa.
+
+14
+00:02:03,250 --> 00:02:12,700
+Tú: Về nhà mình mới mở lưu niệm, sân nhà mình rộng hơn.
+
+15
+00:02:13,250 --> 00:02:22,700
+Bắp: Kỷ niệm chuyến đi này nặng thật, cả thành phố trong cốp xe.
+
+16
+00:02:23,250 --> 00:02:32,700
+Chủ nhà trọ: Bác tặng các cháu nam châm lưu niệm hình Trái Đất này.
+
+17
+00:02:33,250 --> 00:02:42,700
+Na: Nam châm hình Trái Đất thì mang theo cả Trái Đất đấy bác ơi.
+
+18
+00:02:43,250 --> 00:02:51,700
+Tú: Cảm ơn bác, nhưng quà này lớn quá, đoàn cháu xin chạy trước!

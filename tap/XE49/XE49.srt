@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Hướng dẫn viên mở cửa thang máy ngay trên bugi kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Hướng dẫn viên: Đội mũ xe vàng cho phép vào bên trong chiếc xe dưới dạng thu nhỏ.
+
+3
+00:00:13,250 --> 00:00:21,700
+Na: Đoàn mình thu nhỏ vào trong động cơ, tour tham quan đặc biệt thật.
+
+4
+00:00:22,250 --> 00:00:30,700
+Tú: Động cơ bên trong đẹp quá, dầu máy lấp lánh như hồ nước.
+
+5
+00:00:31,250 --> 00:00:39,700
+Bắp: Mình trượt trên dầu được không, nhìn trơn trượt vui quá.
+
+6
+00:00:40,250 --> 00:00:48,700
+Hướng dẫn viên: Cẩn thận, trượt dầu là lạc xuống đáy máy đấy các cháu.
+
+7
+00:00:49,250 --> 00:00:57,700
+Na: Đáy máy tối quá, mình lạc rồi, không thấy lối lên.
+
+8
+00:00:58,250 --> 00:01:06,700
+Tú: Tìm thang đo dầu, leo theo vạch chia là lên được mặt máy.
+
+9
+00:01:07,250 --> 00:01:15,700
+Bắp: Leo thang đo dầu, mỗi vạch là một bậc thang luôn.
+
+10
+00:01:16,250 --> 00:01:24,700
+Na: Lên tới nơi rồi, ánh sáng bugi phía trước kìa.
+
+11
+00:01:25,250 --> 00:01:33,700
+Hướng dẫn viên: Đoàn giỏi lắm, tự tìm được lối lên bằng thang đo dầu.
+
+12
+00:01:34,250 --> 00:01:42,700
+Tú: Chụp ảnh kỷ niệm trong động cơ, tấm này quý nhất chuyến đi.
+
+13
+00:01:43,250 --> 00:01:51,700
+Bắp: Ra ngoài thôi, mình nhớ bánh mì và không khí trong lành rồi.
+
+14
+00:01:52,250 --> 00:02:00,700
+Na: Ra ngoài rồi, xe vẫn nguyên vẹn, tour động cơ kết thúc.
+
+15
+00:02:01,250 --> 00:02:09,700
+Bác thợ máy: Que thăm dầu bẩn quá, bác lau sạch cho xe nhé cháu.
+
+16
+00:02:10,250 --> 00:02:18,700
+Tú: Bác ơi khoan, ảnh kỷ niệm của đoàn cháu ở trên que thăm dầu!
+
+17
+00:02:19,250 --> 00:02:27,700
+Bắp: Ảnh kỷ niệm trong động cơ bị lau sạch mất rồi.
+
+18
+00:02:28,250 --> 00:02:36,700
+Na: Ra ngoài mới biết bác thợ lau que thăm dầu đã lau sạch ảnh kỷ niệm.

@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Vệt bánh trên cát hiện một dấu X kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Hoa lốp chỉ in bản đồ đầy đủ khi bánh quay đúng một vòng.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Một vòng bánh in một bản đồ, vậy mình lăn thêm vài vòng nữa!
+
+4
+00:00:23,250 --> 00:00:32,700
+Bắp: Hàng trăm dấu X rồi, kho báu ở dấu nào đây?
+
+5
+00:00:33,250 --> 00:00:42,700
+Bác ngư dân: Lăn quá đà thì bản đồ rối tung, đảo này ai cũng mắc lỗi đó.
+
+6
+00:00:43,250 --> 00:00:52,700
+Na: Đánh dấu van bánh rồi in riêng một vòng lên cát ẩm.
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Một vòng đúng chuẩn, bản đồ hiện rõ rồi này!
+
+8
+00:01:03,250 --> 00:01:12,700
+Bắp: Dấu X ở cạnh cây dừa nghiêng, đào ở đó thôi!
+
+9
+00:01:13,250 --> 00:01:22,700
+Na: Đào nhẹ thôi, rương kho báu có thể dễ vỡ.
+
+10
+00:01:23,250 --> 00:01:32,700
+Tú: Rương kho báu thật này, mở ra xem có vàng không!
+
+11
+00:01:33,250 --> 00:01:42,700
+Bác ngư dân: Đọc lời nhắn đi cháu, đảo Cát gửi cho người tìm kho báu đấy.
+
+12
+00:01:43,250 --> 00:01:52,700
+Bắp: Kho báu là cái bơm, vì lốp xe Tú non thật kìa.
+
+13
+00:01:53,250 --> 00:02:02,700
+Na: Bản đồ trên lốp chỉ hiện khi lốp đủ hơi, bơm lên là rõ nhất.
+
+14
+00:02:03,250 --> 00:02:12,700
+Tú: Bơm xong rồi, xe chạy nhẹ hẳn, cảm ơn kho báu đảo Cát!
+
+15
+00:02:13,250 --> 00:02:21,700
+Bác ngư dân: Kho báu thật là chiếc xe an toàn để về nhà đấy cháu.
+
+16
+00:02:22,250 --> 00:02:30,700
+Na: Để lại bơm và lời nhắn cho người tìm kho báu tiếp theo nhé.
+
+17
+00:02:31,250 --> 00:02:39,700
+Bắp: Mình viết thêm: nhớ mang bánh theo, đào cát đói lắm.
+
+18
+00:02:40,250 --> 00:02:48,700
+Tú: Về thôi, lốp căng, bản đồ rõ, kho báu đã tìm thấy!

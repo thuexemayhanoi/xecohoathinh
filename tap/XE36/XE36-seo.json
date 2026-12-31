@@ -108,7 +108,8 @@
     "qa": "QA.md",
     "contact_sheet": "QA-contact8.jpg",
     "script_json": "kich-ban/XE36.json",
-    "engine": "engine/render_xe36.py"
+    "engine": "engine/render_xe36.py",
+    "mp4_giong": "XE36-giong.mp4"
   },
   "declarations": {
     "made_for_kids": null,
@@ -116,5 +117,10 @@
     "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
   },
   "note": "SEO JSON mẫu cho lô ưu tiên; không bịa số liệu tìm kiếm/CTR",
-  "voice_status": "HOLD — chờ TTS tiếng Việt: bản này có nhạc nền + SFX + phụ đề đốt/SRT, chưa có giọng thoại; mux giọng sau theo SRT, không render lại hình"
+  "voice_status": "ĐÃ THU+MUX 30/12/2026: XE36-giong.mp4, 18 câu VieNeu-TTS v3 (Apache-2.0), -14.06 LUFS, Whisper mẫu 6 câu khớp 0.837; CHƯA người nghe — chờ Tu nghe duyệt",
+  "audio": {
+    "target_lufs": -14,
+    "voice_status": "ĐÃ THU+MUX 30/12/2026: XE36-giong.mp4, 18 câu VieNeu-TTS v3 (Apache-2.0), -14.06 LUFS, Whisper mẫu 6 câu khớp 0.837; CHƯA người nghe — chờ Tu nghe duyệt",
+    "voice_note": "Giọng: Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, GPS háu ăn=Minh Đức (+EQ loa GPS highpass 250 Hz/lowpass 3,8 kHz), Cô bán bánh rong=Ngọc Linh. Bảng giọng assets/tts-thu/bang-giong.md. Khi đăng ghi công 'Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0' + nhãn nội dung tổng hợp."
+  }
 }

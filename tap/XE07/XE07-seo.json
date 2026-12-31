@@ -1,0 +1,126 @@
+{
+  "episode": "XE07",
+  "language": "vi",
+  "duration_sec": 169,
+  "title_options": [
+    "Trả xe trước khi thuê | Xe Cộ Hoạt Hình XE07",
+    "Tú và chiếc xe trên mũ: Trả xe trước khi thuê",
+    "Trả xe trước khi thuê — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Khách trả chiếc xe Tú còn chưa bóc hộp. Cửa trả xe đi trước cửa cho thuê đúng một ngày. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE07 «Trả xe trước khi thuê» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "trả xe trước khi thuê",
+    "tiệm thuê xe",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "TRẢ XE TRƯỚC KHI THUÊ",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Cửa trả xe đi trước cửa cho thuê đúng một ngày.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1: Tú"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2: Khách trả xe"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3: Na"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4: Chủ tiệm"
+    },
+    {
+      "time": "0:33",
+      "label": "Cảnh 5: Tú"
+    },
+    {
+      "time": "0:43",
+      "label": "Cảnh 6: Na"
+    },
+    {
+      "time": "0:53",
+      "label": "Cảnh 7: Tú"
+    },
+    {
+      "time": "1:03",
+      "label": "Cảnh 8: Khách trả xe"
+    },
+    {
+      "time": "1:13",
+      "label": "Cảnh 9: Na"
+    },
+    {
+      "time": "1:23",
+      "label": "Cảnh 10: Tú"
+    },
+    {
+      "time": "1:33",
+      "label": "Cảnh 11: Bắp"
+    },
+    {
+      "time": "1:43",
+      "label": "Cảnh 12: Khách trả xe"
+    },
+    {
+      "time": "1:53",
+      "label": "Cảnh 13: Na"
+    },
+    {
+      "time": "2:03",
+      "label": "Cảnh 14: Tú"
+    },
+    {
+      "time": "2:13",
+      "label": "Cảnh 15: Chủ tiệm"
+    },
+    {
+      "time": "2:22",
+      "label": "Cảnh 16: Na"
+    },
+    {
+      "time": "2:31",
+      "label": "Cảnh 17: Tú"
+    },
+    {
+      "time": "2:40",
+      "label": "Cảnh 18: Khách trả xe"
+    }
+  ],
+  "files": {
+    "mp4": "XE07.mp4",
+    "srt": "XE07.srt",
+    "thumbnail": "XE07.jpg",
+    "seo_json": "XE07-seo.json",
+    "qa": "QA.md",
+    "contact_sheet": "QA-contact8.jpg",
+    "script_json": "kich-ban/XE07.json",
+    "engine": "engine/render_xe07.py",
+    "mp4_giong": "XE07-giong.mp4"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU+MUX 31/12/2026: XE07-giong.mp4, 18 câu VieNeu-TTS v3 (Apache-2.0), -14.00 LUFS, Whisper mẫu 6 câu khớp 0.871; CHƯA người nghe — chờ Tu nghe duyệt",
+  "audio": {
+    "target_lufs": -14,
+    "voice_status": "ĐÃ THU+MUX 31/12/2026: XE07-giong.mp4, 18 câu VieNeu-TTS v3 (Apache-2.0), -14.00 LUFS, Whisper mẫu 6 câu khớp 0.871; CHƯA người nghe — chờ Tu nghe duyệt",
+    "voice_note": "Giọng: Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Khách trả xe=Phạm Tuyên, Chủ tiệm=Thiền Tâm Đức. Bảng giọng assets/tts-thu/bang-giong.md. Khi đăng ghi công 'Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0' + nhãn nội dung tổng hợp."
+  }
+}

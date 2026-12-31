@@ -1,0 +1,122 @@
+{
+  "episode": "XE37",
+  "language": "vi",
+  "duration_sec": 163,
+  "title_options": [
+    "Quán phở đổ vào bình xăng | Xe Cộ Hoạt Hình XE37",
+    "Tú và chiếc xe trên mũ: Quán phở đổ vào bình xăng",
+    "Quán phở đổ vào bình xăng — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Ống pô phun ra hai sợi phở dài. Xe ở phố này chạy bằng nước dùng, topping quyết định tiếng máy. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE37 «Quán phở đổ vào bình xăng» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "quán phở đổ vào bình xăng",
+    "ẩm thực dọc đường",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "QUÁN PHỞ ĐỔ VÀO BÌNH XĂNG",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Xe ở phố này chạy bằng nước dùng, topping quyết định tiếng máy.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1: Tú"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2: Chủ quán phở đêm"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3: Na"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4: Tú"
+    },
+    {
+      "time": "0:33",
+      "label": "Cảnh 5: Bắp"
+    },
+    {
+      "time": "0:43",
+      "label": "Cảnh 6: Chủ quán phở đêm"
+    },
+    {
+      "time": "0:53",
+      "label": "Cảnh 7: Tú"
+    },
+    {
+      "time": "1:03",
+      "label": "Cảnh 8: Na"
+    },
+    {
+      "time": "1:13",
+      "label": "Cảnh 9: Bắp"
+    },
+    {
+      "time": "1:22",
+      "label": "Cảnh 10: Chủ quán phở đêm"
+    },
+    {
+      "time": "1:31",
+      "label": "Cảnh 11: Na"
+    },
+    {
+      "time": "1:40",
+      "label": "Cảnh 12: Tú"
+    },
+    {
+      "time": "1:49",
+      "label": "Cảnh 13: Bắp"
+    },
+    {
+      "time": "1:58",
+      "label": "Cảnh 14: Chủ quán phở đêm"
+    },
+    {
+      "time": "2:07",
+      "label": "Cảnh 15: Na"
+    },
+    {
+      "time": "2:16",
+      "label": "Cảnh 16: Tú"
+    },
+    {
+      "time": "2:25",
+      "label": "Cảnh 17: Bắp"
+    },
+    {
+      "time": "2:34",
+      "label": "Cảnh 18: Na"
+    }
+  ],
+  "files": {
+    "mp4": "XE37.mp4",
+    "srt": "XE37.srt",
+    "thumbnail": "XE37.jpg",
+    "seo_json": "XE37-seo.json",
+    "qa": "QA.md",
+    "contact_sheet": "QA-contact8.jpg",
+    "script_json": "kich-ban/XE37.json",
+    "engine": "engine/render_xe37.py",
+    "mp4_giong": "XE37-giong.mp4",
+    "mp4_upload": "XE37-upload.mp4"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU + MUX 31/12/2026 — XE37-giong.mp4 (1080x1920, hình copy) + XE37-upload.mp4 (720x1280 H.264 750kbps + AAC 128kbps faststart); giọng VieNeu-TTS v3 preset Apache-2.0, 18 câu nguyên văn kich-ban/XE37.json đặt start+0,15s, ducking -5dB sidechain, loudnorm 2-pass -14.09 LUFS; Whisper mẫu 7 câu khớp 0,755 giữ dấu / 0,845 bỏ dấu; CHƯA CÓ NGƯỜI NGHE DUYỆT, chưa chấm PASS giọng; bản gốc XE37.mp4 không giọng giữ nguyên"
+}

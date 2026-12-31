@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Chủ tiệm cầm thước dây đo chiếc xe kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Chủ tiệm: Ở đây thuê xe theo mét: mua bao nhiêu mét đường, nhận bấy nhiêu mét yên.
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Đi càng xa, yên càng dài để ngồi cho thoải mái à?
+
+4
+00:00:23,250 --> 00:00:32,700
+Khách đi xa: Cho tôi chuyến đi xuyên tỉnh, xa nhất có thể!
+
+5
+00:00:33,250 --> 00:00:42,700
+Tú: Yên dài qua sân rồi, dài ra tận đường luôn rồi!
+
+6
+00:00:43,250 --> 00:00:52,700
+Na: Đầu xe sắp tới quầy bên kia, đuôi xe còn ở làng bên.
+
+7
+00:00:53,250 --> 00:01:02,700
+Khách đi xa: Tôi ngồi đầu yên hay cuối yên đây?
+
+8
+00:01:03,250 --> 00:01:12,700
+Tú: Cháu giữ đầu yên, chú cứ ngồi yên, xe tự kéo chú đi!
+
+9
+00:01:13,250 --> 00:01:22,700
+Bắp: Yên dài thế này nằm ngủ dọc đường cũng được luôn.
+
+10
+00:01:23,250 --> 00:01:32,700
+Tú: Không ổn, yên dài chiếm hết đường, xe khác không qua được.
+
+11
+00:01:33,250 --> 00:01:41,700
+Chủ tiệm: Phải cuộn yên lại như cuộn thước dây thôi.
+
+12
+00:01:42,250 --> 00:01:50,700
+Na: Cuộn yên vào tang quay, khách muốn đi bao nhiêu mét thì nhả bấy nhiêu.
+
+13
+00:01:51,250 --> 00:01:59,700
+Tú: Cuộn xong rồi! Giờ xe gọn như thường, yên vẫn đủ dài khi cần.
+
+14
+00:02:00,250 --> 00:02:08,700
+Khách đi xa: Tuyệt vời, đi xa mà không chiếm đường nữa.
+
+15
+00:02:09,250 --> 00:02:17,700
+Chủ tiệm: Từ nay thuê theo mét thì kèm tang quay, nhớ nhé Tú.
+
+16
+00:02:18,250 --> 00:02:26,700
+Na: Khách kế tiếp tới rồi, hỏi xem anh ấy đi bao nhiêu mét.
+
+17
+00:02:27,250 --> 00:02:35,700
+Khách kế tiếp: Cho tôi đi nửa mét thôi, sang quán bánh bên cạnh.
+
+18
+00:02:36,250 --> 00:02:44,700
+Chủ tiệm: Nửa mét thì khỏi xe, mời ngồi ghế con này.

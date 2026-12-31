@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Anh trả chiếc xe em còn chưa bóc hộp?!
+
+2
+00:00:03,250 --> 00:00:12,700
+Khách trả xe: Anh thuê hôm qua, nay trả đúng hẹn nhé.
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Khoan, xe này trong kho vẫn còn nguyên niêm phong mà.
+
+4
+00:00:23,250 --> 00:00:32,700
+Chủ tiệm: Cửa trả xe của tiệm mình đi trước cửa cho thuê đúng một ngày đấy cháu.
+
+5
+00:00:33,250 --> 00:00:42,700
+Tú: Nghĩa là khách trả xe hôm nay, mai mới tới thuê ạ?
+
+6
+00:00:43,250 --> 00:00:52,700
+Na: Vậy chiếc xe anh trả chính là xe ngày mai anh sẽ thuê.
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Yên xe đầy dấu móng vịt! Mai anh đi qua ao à?
+
+8
+00:01:03,250 --> 00:01:12,700
+Khách trả xe: Mai anh định đi đường tắt qua bờ ao cho nhanh.
+
+9
+00:01:13,250 --> 00:01:22,700
+Na: Nếu mai anh tránh ao, dấu móng này sẽ không xuất hiện.
+
+10
+00:01:23,250 --> 00:01:32,700
+Tú: Anh hứa nhé: mai đi đường qua phố, né sạch ao hồ.
+
+11
+00:01:33,250 --> 00:01:42,700
+Bắp: Đường qua phố có quán bánh, đi đường đó là đúng bài rồi.
+
+12
+00:01:43,250 --> 00:01:52,700
+Khách trả xe: Nhưng nếu anh không qua ao, sao yên xe lại có dấu móng?
+
+13
+00:01:53,250 --> 00:02:02,700
+Na: Vì tương lai chưa chốt. Mình vừa đổi đường đi của ngày mai.
+
+14
+00:02:03,250 --> 00:02:12,700
+Tú: Vậy mai anh tới thuê xe, em giao đúng chiếc này, yên sạch bong.
+
+15
+00:02:13,250 --> 00:02:21,700
+Chủ tiệm: Giỏi lắm. Trả xe trước khi thuê mà vẫn xử lý được.
+
+16
+00:02:22,250 --> 00:02:30,700
+Na: Ngày mai nhớ nhắc anh ấy đi đường qua phố đấy.
+
+17
+00:02:31,250 --> 00:02:39,700
+Tú: Yên tâm, mai phố mình yên bình, không ao không vịt.
+
+18
+00:02:40,250 --> 00:02:48,700
+Khách trả xe: Tú ơi! Mai phố tổ chức diễu hành vịt ngay đường qua phố!

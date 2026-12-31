@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Mình gập gương lại, bãi biển tối om kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Mở gương ra ngay, mặt trời đang ở trong gương của cậu.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Mặt trời mắc vào gương xe mình từ lúc bình minh à?
+
+4
+00:00:23,250 --> 00:00:32,700
+Na: Gương xe đầu tiên hứng bình minh sẽ giữ luôn mặt trời.
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Vậy Tú đi đâu nắng theo đó, mình phơi bánh khô giòn luôn.
+
+6
+00:00:43,250 --> 00:00:52,700
+Chủ bãi biển: Cháu đứng yên một chỗ cho cả bãi phơi đồ nhờ nhé!
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Mọi người đừng chen, gương mình nhỏ, nắng có hạn thôi!
+
+8
+00:01:03,250 --> 00:01:12,700
+Na: Kem trong cốp chảy thành súp rồi, nắng trong gương nóng quá.
+
+9
+00:01:13,250 --> 00:01:22,700
+Bắp: Súp kem này ngọt thật, nhưng mình muốn tắm biển hơn.
+
+10
+00:01:23,250 --> 00:01:32,700
+Tú: Phải trả mặt trời lên trời, mình không giữ nổi nữa.
+
+11
+00:01:33,250 --> 00:01:42,700
+Na: Hứng ánh sáng vào gương hải đăng rồi xoay ra biển.
+
+12
+00:01:43,250 --> 00:01:52,700
+Tú: Mình chạy tới hải đăng, mọi người tránh đường cho nắng đi!
+
+13
+00:01:53,250 --> 00:02:02,700
+Chủ bãi biển: Nắng tới hải đăng rồi, xoay gương ra biển đi cháu!
+
+14
+00:02:03,250 --> 00:02:12,700
+Na: Xoay gương hải đăng ra biển, mặt trời sẽ theo ánh sáng về trời.
+
+15
+00:02:13,250 --> 00:02:22,700
+Tú: Mặt trời về trời rồi, bãi biển sáng đều khắp nơi!
+
+16
+00:02:23,250 --> 00:02:31,700
+Bắp: Tắm biển thôi, nắng thật vẫn thích hơn nắng trong gương.
+
+17
+00:02:32,250 --> 00:02:40,700
+Chủ bãi biển: Cảm ơn cháu, mai bình minh nhớ đừng hứng nắng đầu tiên nữa nhé.
+
+18
+00:02:41,250 --> 00:02:49,700
+Na: Tối rồi mà gương cậu vẫn sáng kìa Tú, soi thử xem.

@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Mặt mình dẹt lép trong tấm bưu thiếp kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Nhân viên bưu điện: Ai ngồi trên xe lọt vào ảnh có dán tem sẽ được gửi kèm.
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Cậu chụp ảnh ngồi trên xe, dán tem là bị gửi đi theo bưu thiếp.
+
+4
+00:00:23,250 --> 00:00:32,700
+Tú: Mình gửi bưu thiếp về nhà, giờ mình cũng bị gửi về nhà luôn!
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Gửi người qua bưu điện tiết kiệm tiền xe, nhưng dẹt quá.
+
+6
+00:00:43,250 --> 00:00:52,700
+Na: Bưu thiếp đang trên đường về nhà, Na sẽ nhận ở khe thư.
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Na ơi, mình tới rồi, kéo mình ra khỏi bưu thiếp với!
+
+8
+00:01:03,250 --> 00:01:12,700
+Na: Tú ra rồi, nhưng xe kẹt ở góc tem, không chui qua được.
+
+9
+00:01:13,250 --> 00:01:22,700
+Bắp: Xe kẹt góc tem rồi, kéo mạnh là rách bưu thiếp mất.
+
+10
+00:01:23,250 --> 00:01:32,700
+Tú: Dán thêm tem hành lý, xe sẽ được gửi như hành lý kèm theo!
+
+11
+00:01:33,250 --> 00:01:42,700
+Tú: Xe bật ra rồi, cả ba lô của mình cũng ra theo luôn!
+
+12
+00:01:43,250 --> 00:01:52,700
+Bắp: Gửi người kèm hành lý qua bưu điện, tiện hơn đi xe thật.
+
+13
+00:01:53,250 --> 00:02:02,700
+Mẹ của Tú: Tú về rồi à, quà du lịch của mẹ đâu con?
+
+14
+00:02:03,250 --> 00:02:11,700
+Tú: Con gửi bưu thiếp về trước, quà con để trong ba lô ạ.
+
+15
+00:02:12,250 --> 00:02:20,700
+Na: Quà vẫn ở khách sạn, cậu quên mua quà rồi Tú ơi.
+
+16
+00:02:21,250 --> 00:02:29,700
+Bắp: Mẹ Tú đóng dấu gì lên bưu thiếp thế kia?
+
+17
+00:02:30,250 --> 00:02:38,700
+Mẹ của Tú: Chưa mua quà thì mẹ đóng dấu hoàn hàng, gửi trả lại nơi du lịch.
+
+18
+00:02:39,250 --> 00:02:47,700
+Na: Tú chưa mua quà nên bị mẹ hoàn hàng luôn rồi kìa.

@@ -1,0 +1,126 @@
+{
+  "episode": "XE09",
+  "language": "vi",
+  "duration_sec": 165,
+  "title_options": [
+    "Thuê xe theo mét | Xe Cộ Hoạt Hình XE09",
+    "Tú và chiếc xe trên mũ: Thuê xe theo mét",
+    "Thuê xe theo mét — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Chủ tiệm cầm thước dây đo chiếc xe. Khách mua bao nhiêu mét đường thì nhận bấy nhiêu mét yên. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE09 «Thuê xe theo mét» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "thuê xe theo mét",
+    "tiệm thuê xe",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "THUÊ XE THEO MÉT",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Khách mua bao nhiêu mét đường thì nhận bấy nhiêu mét yên.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1: Tú"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2: Chủ tiệm"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3: Na"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4: Khách đi xa"
+    },
+    {
+      "time": "0:33",
+      "label": "Cảnh 5: Tú"
+    },
+    {
+      "time": "0:43",
+      "label": "Cảnh 6: Na"
+    },
+    {
+      "time": "0:53",
+      "label": "Cảnh 7: Khách đi xa"
+    },
+    {
+      "time": "1:03",
+      "label": "Cảnh 8: Tú"
+    },
+    {
+      "time": "1:13",
+      "label": "Cảnh 9: Bắp"
+    },
+    {
+      "time": "1:23",
+      "label": "Cảnh 10: Tú"
+    },
+    {
+      "time": "1:33",
+      "label": "Cảnh 11: Chủ tiệm"
+    },
+    {
+      "time": "1:42",
+      "label": "Cảnh 12: Na"
+    },
+    {
+      "time": "1:51",
+      "label": "Cảnh 13: Tú"
+    },
+    {
+      "time": "2:00",
+      "label": "Cảnh 14: Khách đi xa"
+    },
+    {
+      "time": "2:09",
+      "label": "Cảnh 15: Chủ tiệm"
+    },
+    {
+      "time": "2:18",
+      "label": "Cảnh 16: Na"
+    },
+    {
+      "time": "2:27",
+      "label": "Cảnh 17: Khách kế tiếp"
+    },
+    {
+      "time": "2:36",
+      "label": "Cảnh 18: Chủ tiệm"
+    }
+  ],
+  "files": {
+    "mp4": "XE09.mp4",
+    "srt": "XE09.srt",
+    "thumbnail": "XE09.jpg",
+    "seo_json": "XE09-seo.json",
+    "qa": "QA.md",
+    "contact_sheet": "QA-contact8.jpg",
+    "script_json": "kich-ban/XE09.json",
+    "engine": "engine/render_xe09.py",
+    "mp4_giong": "XE09-giong.mp4"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU+MUX 31/12/2026: XE09-giong.mp4, 18 câu VieNeu-TTS v3 (Apache-2.0), -14.10 LUFS, Whisper mẫu 6 câu khớp 0.874; CHƯA người nghe — chờ Tu nghe duyệt",
+  "audio": {
+    "target_lufs": -14,
+    "voice_status": "ĐÃ THU+MUX 31/12/2026: XE09-giong.mp4, 18 câu VieNeu-TTS v3 (Apache-2.0), -14.10 LUFS, Whisper mẫu 6 câu khớp 0.874; CHƯA người nghe — chờ Tu nghe duyệt",
+    "voice_note": "Giọng: Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Chủ tiệm=Thiền Tâm Đức, Khách đi xa=Xuân Vĩnh, Khách kế tiếp=Adam bựa. Bảng giọng assets/tts-thu/bang-giong.md. Khi đăng ghi công 'Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0' + nhãn nội dung tổng hợp."
+  }
+}

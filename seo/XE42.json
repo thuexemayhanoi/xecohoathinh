@@ -60,5 +60,6 @@
     "ai_content": null,
     "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
   },
-  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR"
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU + MUX 31/12/2026 — VieNeu-TTS v3 preset Apache-2.0 (Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Em út của Tú=Trúc Ly + nâng cao độ ×1,06 khi trộn (thử đối chứng cảnh 17: Whisper 0,759 giữ dấu/0,828 bỏ dấu, hoà Đoan Trang/Mai Anh, chọn phong cách tự nhiên)); file XE42-giong.mp4 + XE42-upload.mp4 (720×1280 H.264 750kbps AAC128k faststart), bản gốc XE42.mp4 giữ nguyên; loudnorm đo lại giong -14.09 LUFS / upload -14.10 LUFS, tràn cảnh 0s, không clipping; Whisper mẫu 7 câu khớp 0.774 giữ dấu/0.839 bỏ dấu; CHƯA CÓ NGƯỜI NGHE DUYỆT — cần Tu nghe trước khi khóa giọng/đăng"
 }

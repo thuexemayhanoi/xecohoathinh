@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Mưa rơi đúng một ô bằng cái yên xe kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Áo mưa của cậu có mã xe nào thì mưa theo xe đó.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Mình chưa mặc áo mưa mà mưa đã tìm tới xe rồi!
+
+4
+00:00:23,250 --> 00:00:32,700
+Bác trưởng đoàn: Cả đoàn khô ráo, mỗi xe Tú có mưa riêng.
+
+5
+00:00:33,250 --> 00:00:42,700
+Na: Gom hết áo mưa vào một cốp xem mưa dồn về đâu.
+
+6
+00:00:43,250 --> 00:00:52,700
+Tú: Na ơi, một mình mình hứng cả trận bão rồi!
+
+7
+00:00:53,250 --> 00:01:02,700
+Bắp: Bão riêng của Tú mát thật, cho mình đứng ké một góc.
+
+8
+00:01:03,250 --> 00:01:12,700
+Na: Lấy áo mưa ra chia lại đi, bão sẽ tách thành mưa nhỏ.
+
+9
+00:01:13,250 --> 00:01:22,700
+Tú: Mỗi xe một ô mưa, đoàn mình như mang theo đám mây riêng.
+
+10
+00:01:23,250 --> 00:01:32,700
+Bắp: Mưa theo xe thế này, cây cối ven đường khát khô hết.
+
+11
+00:01:33,250 --> 00:01:42,700
+Ông chủ vườn: Các cháu mang mưa đi đâu thế, vườn của bác khô cả tháng rồi!
+
+12
+00:01:43,250 --> 00:01:52,700
+Na: Mang chồng áo mưa đến vườn rau, mưa sẽ theo áo tới vườn.
+
+13
+00:01:53,250 --> 00:02:01,700
+Tú: Đi nào, mang mưa tới vườn rau đang khô!
+
+14
+00:02:02,250 --> 00:02:10,700
+Ông chủ vườn: Mưa tới rồi! Rau của bác sống lại rồi!
+
+15
+00:02:11,250 --> 00:02:19,700
+Na: Áo mưa để ở vườn một lúc, mưa tưới đủ rồi mình lấy lại.
+
+16
+00:02:20,250 --> 00:02:28,700
+Tú: Hết mưa rồi, áo mưa khô, xe mình cũng khô.
+
+17
+00:02:29,250 --> 00:02:37,700
+Ông chủ vườn: Cảm ơn các cháu, mùa khô nào bác cũng cần mưa thế này.
+
+18
+00:02:38,250 --> 00:02:46,700
+Na: Ông chủ vườn xin thuê xe theo vụ để mang mưa về vườn kìa Tú.

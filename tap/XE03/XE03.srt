@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Xe trên mũ đang nằm võng ngủ kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Nó còn treo biển: xin nghỉ phép một ngày.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Hôm nay mình phải giao xe khắp phố, nghỉ sao được?
+
+4
+00:00:23,250 --> 00:00:32,700
+Na: Mỗi chuyến đi, xe được chọn một điểm nghỉ. Hôm qua cậu chạy mười chuyến liền.
+
+5
+00:00:33,250 --> 00:00:41,700
+Tú: Vậy mình cho nó nghỉ ở... sân tiệm này luôn!
+
+6
+00:00:42,250 --> 00:00:50,700
+Na: Nó muốn điểm nghỉ thật sự: biển, núi hoặc hồ.
+
+7
+00:00:51,250 --> 00:00:59,700
+Tú: Biển xa, núi xa, hồ cũng xa. Gạch hết, chọn gần nhất!
+
+8
+00:01:00,250 --> 00:01:08,700
+Na: Cậu gạch điểm nghỉ của nó, nó tự đặt phòng luôn rồi này.
+
+9
+00:01:09,250 --> 00:01:17,700
+Tú: Phòng đôi? Ai đi với nó mà phòng đôi?
+
+10
+00:01:18,250 --> 00:01:26,700
+Bắp: Nghỉ phép mà có phòng đôi, cho mình đi ké với!
+
+11
+00:01:27,250 --> 00:01:35,700
+Na: Địa chỉ trong phiếu không phải khách sạn. Đọc kỹ đi Tú.
+
+12
+00:01:36,250 --> 00:01:44,700
+Tú: Nó đặt phòng ở tiệm rửa xe? Để làm gì chứ?
+
+13
+00:01:45,250 --> 00:01:53,700
+Na: Đi theo địa chỉ đi. Điểm nghỉ của xe máy, chắc chắn liên quan tới nước.
+
+14
+00:01:54,250 --> 00:02:02,700
+Chủ tiệm rửa xe: Hai suất tắm bọt đặt trước, mời vào!
+
+15
+00:02:03,250 --> 00:02:11,700
+Tú: À, phòng đôi là hai suất tắm bọt!
+
+16
+00:02:12,250 --> 00:02:20,700
+Na: Còn suất của cậu kìa, đừng trốn.
+
+17
+00:02:21,250 --> 00:02:29,700
+Tú: Nghỉ phép kiểu này... cũng mát thật!
+
+18
+00:02:30,250 --> 00:02:38,700
+Bắp: Lần sau xe nghỉ phép, nhớ đặt phòng ba suất nha!

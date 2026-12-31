@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Ba giờ sáng, xe tự lau từng nan hoa kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Chủ quán đèo: Một giọt cà phê vào bình xăng là xe thức trắng làm hết lịch trình.
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Xe làm hết việc ghi trong lịch trình ngay đêm đó, không ngủ.
+
+4
+00:00:23,250 --> 00:00:32,700
+Tú: Xe ơi, ba giờ sáng rồi, để mọi người ngủ thêm chút nữa!
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Xe dựng trại, hạ trại rồi chuẩn bị đón bình minh bằng đèn pha kìa.
+
+6
+00:00:43,250 --> 00:00:52,700
+Chủ quán đèo: Lịch trình ghi đón bình minh, xe tưởng đèn pha là mặt trời.
+
+7
+00:00:53,250 --> 00:01:02,700
+Na: Xe không dừng được cho tới khi lịch trình hết việc.
+
+8
+00:01:03,250 --> 00:01:12,700
+Tú: Xe xếp hành lý xong, giờ nó gọi cả đoàn dậy tập thể dục!
+
+9
+00:01:13,250 --> 00:01:22,700
+Bắp: Tập thể dục ba giờ sáng, mình tập trong mơ còn hơn.
+
+10
+00:01:23,250 --> 00:01:32,700
+Na: Thêm mục vào lịch trình: nằm yên ngắm sao đến sáng.
+
+11
+00:01:33,250 --> 00:01:42,700
+Tú: Xe đọc mục mới rồi, nó nằm yên ngắm sao thật kìa!
+
+12
+00:01:43,250 --> 00:01:51,700
+Chủ quán đèo: Giỏi lắm, lịch trình có mục nghỉ là xe chịu nghỉ.
+
+13
+00:01:52,250 --> 00:02:00,700
+Bắp: Ngắm sao với xe cũng vui, sao nào cũng sáng như đèn pha.
+
+14
+00:02:01,250 --> 00:02:09,700
+Na: Cà phê hết tác dụng dần, xe lim dim rồi đấy.
+
+15
+00:02:10,250 --> 00:02:18,700
+Tú: Ngủ ngon nhé xe, mai mình không đổ cà phê vào bình nữa.
+
+16
+00:02:19,250 --> 00:02:27,700
+Chủ quán đèo: Sáng mai quán bác mở cửa, mời đoàn cà phê thật cho người.
+
+17
+00:02:28,250 --> 00:02:36,700
+Bắp: Sao xe lại bật đèn pha nữa rồi, nó chưa ngủ hẳn à?
+
+18
+00:02:37,250 --> 00:02:45,700
+Na: Xe đánh thức cả đoàn để hỏi tên từng ngôi sao luôn rồi.

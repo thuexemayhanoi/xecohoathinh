@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Mình bấm chìa, cả căn nhà chạy tới kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Bấm hai lần sẽ gọi thứ đang chứa chiếc xe đến tận nơi.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Xe mình để trong nhà, nhà chạy tới thay xe luôn à?
+
+4
+00:00:23,250 --> 00:00:32,700
+Bắp: Về nhà bằng nút tìm xe, nhà tự tới đón, tiện nhất thế giới.
+
+5
+00:00:33,250 --> 00:00:42,700
+Na: Xe ở trong nhà, nhà nằm trong ngõ, bấm nữa là cả ngõ kéo đến.
+
+6
+00:00:43,250 --> 00:00:52,700
+Tú: Mình bấm thêm lần nữa xem nhà có chạy về chỗ cũ không.
+
+7
+00:00:53,250 --> 00:01:02,700
+Bắp: Cả ngõ rục rịch kéo đến quảng trường rồi kìa Tú!
+
+8
+00:01:03,250 --> 00:01:12,700
+Na: Dừng bấm chìa ngay, gọi mẹ dắt xe ra sân trước đã.
+
+9
+00:01:13,250 --> 00:01:22,700
+Mẹ của Tú: Mẹ dắt xe ra sân rồi, Tú bấm chìa lại đi con.
+
+10
+00:01:23,250 --> 00:01:31,700
+Tú: Giờ xe ở sân, bấm hai lần xe sẽ chạy tới quảng trường.
+
+11
+00:01:32,250 --> 00:01:40,700
+Bắp: Xe tới rồi, nhà và ngõ ở yên chỗ cũ, đúng luật rồi.
+
+12
+00:01:41,250 --> 00:01:49,700
+Na: Luật rõ rồi: bấm hai lần gọi thứ chứa xe, nên xe phải ở ngoài sân.
+
+13
+00:01:50,250 --> 00:01:58,700
+Tú: Về nhà thôi, lần này mình tự lái xe về, không gọi nhà nữa.
+
+14
+00:01:59,250 --> 00:02:07,700
+Mẹ của Tú: Về tới nhà rồi à con, mũ xe vàng của con mẹ đội thử nhé.
+
+15
+00:02:08,250 --> 00:02:16,700
+Bắp: Mẹ Tú đội mũ có xe, trông ngầu hơn cả Tú luôn.
+
+16
+00:02:17,250 --> 00:02:25,700
+Na: Tú đừng bấm chìa nữa, xe đang ở trên mũ mẹ cậu đấy.
+
+17
+00:02:26,250 --> 00:02:34,700
+Tú: Ơ, mình lỡ bấm hai lần rồi, thứ chứa xe là mũ trên đầu mẹ!
+
+18
+00:02:35,250 --> 00:02:43,700
+Mẹ của Tú: Mẹ đội luôn mũ có xe lên đầu, lần này chính mẹ bay tới luôn rồi!

@@ -4,7 +4,7 @@ Kiểm thật: mở xem stills 18 cảnh trước render (2 vòng sửa), trích
 (`QA-contact8.jpg`, t=2/25/48/67/86/105/124/152s) mở xem, ffprobe,
 loudnorm đo lại trên file cuối, blackdetect + freezedetect. Ngưỡng PASS ≥ 7/10.
 
-## ⚠️ GIỌNG THOẠI: HOLD — CHỜ TTS TIẾNG VIỆT
+## ⚠️ GIỌNG THOẠI: HOLD — CHỜ TTS TIẾNG VIỆT (đã gỡ 30/12/2026, xem mục cuối file)
 - Không dùng giọng beep/formant giả thoại. Bản này có nhạc + tiếng động
   (xem mục Âm thanh) + phụ đề đốt theo thoại kèm tên người nói + SRT riêng,
   nhãn "bản chờ giọng TTS" 5 giây đầu.
@@ -62,3 +62,66 @@ loudnorm đo lại trên file cuối, blackdetect + freezedetect. Ngưỡng PASS
   một phần khi đếm đủ. Biển KHÁCH SẠN TRONG CỐP bị cắt mép trên khi camera zoom.
 - File MP4 120MB (crf16 upscale); muốn nhẹ hơn nén lại crf19–20.
 - Chưa có giọng thoại — mục HOLD lớn nhất, chờ TTS tiếng Việt mux theo SRT.
+
+## ✅ ĐÃ THU GIỌNG + MUX (30/12/2026) — `XE41-giong.mp4`
+- 18 câu VieNeu-TTS v3 Turbo (preset Apache-2.0, không dùng 6 giọng v2 CC BY-NC):
+  Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Lễ tân trong cốp=Mai Anh (+vang nhẹ aecho 55ms/0,15), Khách cắm trại=Quốc Tuấn. Bảng giọng `assets/tts-thu/bang-giong.md`;
+  script `cong-cu-am-vfx/thu_giong_xe31_xe36_xe41.py`, wav từng câu
+  `assets/tts-thu/giong/XE41-NN.wav`, log `assets/tts-thu/giong/log-thu.json`.
+- Căn thoại start+0,15s từng cảnh; chỉ cảnh 1 tăng tốc atempo ×1,134 cho vừa cửa sổ 3s, tràn 0s; 17 câu còn lại tempo=1,0
+  (log `assets/tts-thu/giong/mix-log.json`, script `cong-cu-am-vfx/mux_giong_xe31_xe36_xe41.py`).
+  Hình giữ nguyên (copy stream), bản gốc `XE41.mp4` không đổi.
+- Nhạc/SFX gốc hạ −5 dB + sidechaincompress ducking theo thoại; loudnorm 2-pass:
+  đo lại file cuối **-13.96 LUFS** integrated, true peak -1.45 dBTP,
+  LRA 5.50 (mục tiêu −14 LUFS đạt). ffprobe: 1080×1920, H.264 30fps,
+  AAC 48kHz stereo.
+- Whisper small (faster-whisper CPU int8, vi) nghe lại mẫu 6 câu phủ mọi vai,
+  khớp từ trung bình **0.777** (giữ dấu) / 0.8 (bỏ dấu),
+  lang_prob 1,0 mọi câu. Chi tiết `assets/tts-thu/giong/whisper-qa.json`
+  (script `cong-cu-am-vfx/whisper_qa_xe31_xe36_xe41.py`):
+
+| Cảnh | Vai | Kịch bản | Whisper nghe | Khớp |
+|---:|---|---|---|---:|
+| 1 | Tú | Một, hai, ba... mười hai người chui ra khỏi cốp xe mình kìa! | 1, 2, 3, 12 người chui ra khỏi cúp xe mình kìa. | 0.56 |
+| 2 | Na | Lều của cậu nối với cốp xe. Nó rộng bằng số phòng mình đặt hụt trên đường đấy. | Leu của cậu nối với cốt xe nó dộng bằng số phòng mình đặt thuật trên đường đấy. | 0.778 |
+| 4 | Lễ tân trong cốp | Chào quý khách! Phòng của đoàn ở tầng ba, thang máy bên tay trái ạ! | Chào quý khách, phòng của đoàn ở tầng ba thang máy bên tay trái ạ. | 1.0 |
+| 5 | Bắp | Khách sạn trong cốp có buffet sáng không vậy? Mình đói rồi! | Tạch sạn trong cướp có bơ phét sáng không vậy? Bình đối rồi! | 0.56 |
+| 7 | Khách cắm trại | Tú ơi, phòng mình ở đâu? Hành lang này dài quá, đi mãi không hết! | Tụi ơi, phòng mình ở đâu? Hành lan này dài quá, đi mãi không hết. | 0.867 |
+| 14 | Lễ tân trong cốp | Quý khách ơi, trả thẻ phòng giúp em với ạ! | Quý khách ơi, trạc thẻ phòng giúp em với ạ. | 0.9 |
+
+- ⚠️ **CHƯA CÓ NGƯỜI NGHE**: chất giọng (trẻ/vui/trầm), cảm xúc và độ rõ thật
+  chưa được tai người xác nhận; điểm giọng chưa chấm PASS. Cần Tu nghe
+  `XE41-giong.mp4` trước khi khóa giọng/đăng. Khi đăng: ghi công
+  "Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0" + nhãn nội dung
+  tổng hợp (quyết định khai báo của Tu).
+
+## QA lại giọng trên bản mix + bản upload (31/12/2026, lệnh Tu 04:52)
+- Mục giọng 30/12 ở trên đã có (Whisper trên wav rời). Lần này kiểm phần
+  còn thiếu: ffprobe + loudnorm đo lại + volumedetect cả `-giong.mp4` và
+  `-upload.mp4`, Whisper small (faster-whisper CPU int8, vi, beam 5) nghe
+  lại 6 câu trích trực tiếp từ bản mix `-giong.mp4` đúng mốc cảnh, tràn
+  cảnh theo mix-log. Đây là QA máy, **chưa có người nghe duyệt**.
+- `-giong.mp4`: 1080×1920 H.264 30fps 164,000s, 125.367.048 byte, video
+  ~5.915kbps, AAC 48kHz stereo ~192kbps, loudnorm **-13,96 LUFS**,
+  true peak -1,45 dBTP, LRA 5,50, volumedetect mean -17,0 /
+  max -1,4 dB, histogram_0db=0 (không clipping).
+- `-upload.mp4`: 720×1280 H.264 30fps 164,000s, 18.231.082 byte, video
+  ~752kbps, AAC 48kHz stereo ~128kbps, loudnorm **-13,97 LUFS**,
+  true peak -1,42 dBTP, LRA 5,50, volumedetect mean -17,0 /
+  max -1,4 dB, histogram_0db=0 (không clipping).
+- Tràn cảnh: 0s cả 18 câu (dư tối thiểu 0,142s, chỉ cảnh 1 atempo ×1,134 như log cũ).
+- Whisper bản mix 6 câu: khớp trung bình **0,808** (giữ dấu) /
+  **0,817** (bỏ dấu), lang_prob 1,0 mọi câu, không câu nào bỏ dấu
+  <0,5 → **không thu lại câu nào, không sửa file**.
+
+| Cảnh | Vai | Whisper nghe (bản mix) | Khớp giữ/bỏ dấu |
+|---:|---|---|---:|
+| 1 | Tú | 1, 2, 3, 12 người chui ra khỏi cúp xe mình kìa | 0,800/0,720 |
+| 2 | Na | Leu của cậu nối với cốt xe, nó dộng bằng số phòng mình đã thuật trên đường đấy. | 0,722/0,778 |
+| 4 | Lễ tân trong cốp | Chào quý khách, phòng của đoàn ở tầm 3 thang máy bên tay trái ạ. | 0,933/0,933 |
+| 5 | Bắp | Cát sạn trong cướp có bơ phét sáng không vậy? Bình đỡi rồi! | 0,560/0,640 |
+| 7 | Khách cắm trại | Tụi ơi, phòng mình ở đâu? Hành lang này dài quá, đi mãi không hết | 0,933/0,933 |
+| 14 | Lễ tân trong cốp | Quý khách ơi, chạy thẻ phòng giúp em với ạ. | 0,900/0,900 |
+- Câu thấp nhất cảnh 5 (bỏ dấu 0,640, vẫn >0,5): từ mượn "buffet" Whisper nghe "bơ phét", đủ chữ; cảnh 1 Whisper viết số 1/2/3/12 đúng nội dung. Vang lễ tân không làm mất chữ (cảnh 4/14 khớp 0,933/0,900).
+- ⚠️ Chưa người nghe: chất giọng/cảm xúc/độ rõ thật vẫn chờ Tu nghe
+  duyệt; điểm giọng chưa chấm PASS người.

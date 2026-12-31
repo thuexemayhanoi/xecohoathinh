@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Đường cong bỗng thẳng đơ, ôm trọn một căn bếp kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Vừa có tiếng máy ảnh chụp xong là đường mất cong.
+
+3
+00:00:13,250 --> 00:00:22,700
+Du khách chụp ảnh: Tôi chỉ chụp cảnh đẹp thôi, sao đường thẳng mất rồi?
+
+4
+00:00:23,250 --> 00:00:32,700
+Na: Máy ảnh lấy mất đường cong nào lọt vào ống kính.
+
+5
+00:00:33,250 --> 00:00:42,700
+Tú: Vậy đừng chụp nữa, đoàn mình cần cua để qua đèo!
+
+6
+00:00:43,250 --> 00:00:52,700
+Bác trưởng đoàn: Khúc cua nữa lại thẳng rồi, đoàn sắp không ôm cua được.
+
+7
+00:00:53,250 --> 00:01:02,700
+Bắp: Đường thẳng thì chạy nhanh hơn, có gì đâu mà lo?
+
+8
+00:01:03,250 --> 00:01:12,700
+Na: Đường thẳng ôm trọn nhà dân, xe không còn chỗ tránh.
+
+9
+00:01:13,250 --> 00:01:22,700
+Du khách chụp ảnh: Tôi chụp thêm tấm nữa cho đủ bộ sưu tập đèo Sương!
+
+10
+00:01:23,250 --> 00:01:31,700
+Tú: Bánh xe vuông rồi! Chạy kêu cộp cộp như đi guốc!
+
+11
+00:01:32,250 --> 00:01:40,700
+Tú: Máy ảnh lấy cả đường cong của bánh xe. Phải trả lại hết!
+
+12
+00:01:41,250 --> 00:01:49,700
+Bác trưởng đoàn: Xóa ảnh theo thứ tự ngược, trả từng đường cong một.
+
+13
+00:01:50,250 --> 00:01:58,700
+Tú: Xóa tiếp đi Na, trả khúc cua cho đèo!
+
+14
+00:01:59,250 --> 00:02:07,700
+Du khách chụp ảnh: Tiếc quá, ảnh đẹp thế mà phải xóa hết.
+
+15
+00:02:08,250 --> 00:02:16,700
+Na: Ảnh cuối cùng: khúc cua ôm căn bếp, xóa là bếp về chỗ cũ.
+
+16
+00:02:17,250 --> 00:02:25,700
+Tú: Đèo Sương cong lại rồi, đoàn qua cua thôi!
+
+17
+00:02:26,250 --> 00:02:34,700
+Bắp: Mình giữ lại một tấm ảnh trong máy của mình được không?
+
+18
+00:02:35,250 --> 00:02:43,700
+Na: Tấm này giữ được: mì trong bát thẳng như đũa, không ai mất đường cong cả.

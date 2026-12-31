@@ -1,0 +1,120 @@
+{
+  "episode": "XE39",
+  "language": "vi",
+  "duration_sec": 159,
+  "title_options": [
+    "Chợ nổi bán tiếng động cơ | Xe Cộ Hoạt Hình XE39",
+    "Tú và chiếc xe trên mũ: Chợ nổi bán tiếng động cơ",
+    "Chợ nổi bán tiếng động cơ — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Bác lái đò vớt tiếng xe bằng vợt. Tiếng máy rơi xuống nước sẽ nổi thành từng quả bóng. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE39 «Chợ nổi bán tiếng động cơ» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "chợ nổi bán tiếng động cơ",
+    "ẩm thực dọc đường",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "CHỢ NỔI BÁN TIẾNG ĐỘNG CƠ",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Tiếng máy rơi xuống nước sẽ nổi thành từng quả bóng.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1: Tú"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2: Bác lái đò"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3: Na"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4: Tú"
+    },
+    {
+      "time": "0:33",
+      "label": "Cảnh 5: Bắp"
+    },
+    {
+      "time": "0:42",
+      "label": "Cảnh 6: Bác lái đò"
+    },
+    {
+      "time": "0:51",
+      "label": "Cảnh 7: Tú"
+    },
+    {
+      "time": "1:00",
+      "label": "Cảnh 8: Na"
+    },
+    {
+      "time": "1:09",
+      "label": "Cảnh 9: Bắp"
+    },
+    {
+      "time": "1:18",
+      "label": "Cảnh 10: Bác lái đò"
+    },
+    {
+      "time": "1:27",
+      "label": "Cảnh 11: Na"
+    },
+    {
+      "time": "1:36",
+      "label": "Cảnh 12: Tú"
+    },
+    {
+      "time": "1:45",
+      "label": "Cảnh 13: Bắp"
+    },
+    {
+      "time": "1:54",
+      "label": "Cảnh 14: Bác lái đò"
+    },
+    {
+      "time": "2:03",
+      "label": "Cảnh 15: Na"
+    },
+    {
+      "time": "2:12",
+      "label": "Cảnh 16: Tú"
+    },
+    {
+      "time": "2:21",
+      "label": "Cảnh 17: Bắp"
+    },
+    {
+      "time": "2:30",
+      "label": "Cảnh 18: Bác lái đò"
+    }
+  ],
+  "files": {
+    "mp4": "XE39.mp4",
+    "srt": "XE39.srt",
+    "thumbnail": "XE39.jpg",
+    "seo_json": "XE39-seo.json",
+    "qa": "QA.md",
+    "contact_sheet": "QA-contact8.jpg",
+    "script_json": "kich-ban/XE39.json",
+    "engine": "engine/render_xe39.py"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU + MUX 31/12/2026 — VieNeu-TTS v3 preset Apache-2.0 (Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Bác lái đò=Thiền Tâm Đức (thử đối chứng cảnh 2: Whisper 1,000 > Thanh Bình 0,909 > Thiện Minh 0,818)); file XE39-giong.mp4 + XE39-upload.mp4 (720×1280 H.264 750kbps AAC128k faststart), bản gốc XE39.mp4 giữ nguyên; loudnorm đo lại giong -14.06 LUFS / upload -14.07 LUFS, tràn cảnh 0s, không clipping; Whisper mẫu 7 câu khớp 0.761 giữ dấu/0.856 bỏ dấu; CHƯA CÓ NGƯỜI NGHE DUYỆT — cần Tu nghe trước khi khóa giọng/đăng"
+}

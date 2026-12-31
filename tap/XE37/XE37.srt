@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Ống pô phun ra hai sợi phở dài kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Chủ quán phở đêm: Xe ở phố này chạy bằng nước dùng, topping quyết định tiếng máy.
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Đổ phở bò vào bình, tiếng máy sẽ khác phở gà.
+
+4
+00:00:23,250 --> 00:00:32,700
+Tú: Mình đổ phở bò tái, xe chạy khỏe như bò luôn!
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Xe rống to quá, hàng quán đóng cửa hết rồi kìa.
+
+6
+00:00:43,250 --> 00:00:52,700
+Chủ quán phở đêm: Phở bò làm xe rống, phố đêm không chịu nổi đâu cháu.
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Vậy đổi phở gà, tiếng gáy chắc nhẹ hơn tiếng rống.
+
+8
+00:01:03,250 --> 00:01:12,700
+Na: Gà làm xe gáy, cả đoàn sắp bị mời ra khỏi phố đêm rồi.
+
+9
+00:01:13,250 --> 00:01:21,700
+Bắp: Xe gáy suốt đêm thế này, ai ngủ được nữa.
+
+10
+00:01:22,250 --> 00:01:30,700
+Chủ quán phở đêm: Gọi phở chay đi cháu, xe chạy êm như ru.
+
+11
+00:01:31,250 --> 00:01:39,700
+Na: Phở chay để xe chạy êm, đúng luật phố đêm.
+
+12
+00:01:40,250 --> 00:01:48,700
+Tú: Xe êm rồi, đoàn mình qua phố đêm nhẹ nhàng thôi.
+
+13
+00:01:49,250 --> 00:01:57,700
+Bắp: Phở chay thơm quá, mình đói bụng theo tiếng máy luôn.
+
+14
+00:01:58,250 --> 00:02:06,700
+Chủ quán phở đêm: Ăn phở thật ở quán, đổ phở chay vào xe, nhớ nhé các cháu.
+
+15
+00:02:07,250 --> 00:02:15,700
+Na: Qua phố đêm rồi, phía trước là vườn tre cuối phố.
+
+16
+00:02:16,250 --> 00:02:24,700
+Tú: Xe chạy êm qua vườn tre, yên bình thật đấy.
+
+17
+00:02:25,250 --> 00:02:33,700
+Bắp: Sao cả vườn tre rung lên thế kia, có gì trong tre vậy?
+
+18
+00:02:34,250 --> 00:02:42,700
+Na: Xe lăn qua vườn tre, đồng loạt kêu măng đây luôn rồi.

@@ -53,12 +53,14 @@
     "srt": "XE46.srt",
     "thumbnail": "XE46.jpg",
     "script_json": "kich-ban/XE46.json",
-    "mp4_giong": "XE46-giong.mp4"
+    "mp4_giong": "XE46-giong.mp4",
+    "mp4_upload": "XE46-upload.mp4"
   },
   "declarations": {
     "made_for_kids": null,
     "ai_content": null,
     "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
   },
-  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR"
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "ĐÃ THU + MUX 31/12/2026, QA xác minh độc lập 31/12: XE46-giong.mp4 (1080x1920 30fps, 172s khớp kịch bản) + XE46-upload.mp4 (720x1280 H.264 AAC 128k faststart); VieNeu-TTS v3 preset Apache-2.0, 18 câu nguyên văn, loudnorm đo lại -14.07 LUFS giong / -14.07 LUFS upload, không clipping (max -1.5/-1.4 dB), tràn cảnh 0s, Whisper mẫu 7 câu trích bản giong đúng mốc cảnh khớp 0.883 giữ dấu / 0.93 bỏ dấu; CHƯA CÓ NGƯỜI NGHE DUYỆT — chưa khóa giọng, chưa đăng"
 }

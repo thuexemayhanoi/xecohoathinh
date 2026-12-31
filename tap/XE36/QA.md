@@ -4,7 +4,7 @@ Kiểm thật: mở xem stills 18 cảnh trước render (2 vòng sửa), trích
 (`QA-contact8.jpg`, t=1.6/17/36/46/66/84/121/160.5s) mở xem, ffprobe đếm khung,
 loudnorm đo lại trên file cuối, blackdetect + freezedetect. Ngưỡng PASS ≥ 7/10.
 
-## ⚠️ GIỌNG THOẠI: HOLD — CHỜ TTS TIẾNG VIỆT (mux sau)
+## ⚠️ GIỌNG THOẠI: HOLD — CHỜ TTS TIẾNG VIỆT (đã gỡ 30/12/2026, xem mục cuối file)
 - KHÔNG dùng giọng beep/formant giả thoại. Bản này có nhạc nền kế thừa
   `assets/nhac/NHAC-036…xe36.wav` (loop crossfade, gain theo đoạn) + SFX synth
   (bụng GPS ọc ọc điện tử, beep GPS, máy xe/phanh/gió, túi bánh sột soạt,
@@ -55,3 +55,66 @@ loudnorm đo lại trên file cuối, blackdetect + freezedetect. Ngưỡng PASS
 - GPS cảnh 8 sát mép trái bị camera cắt nhẹ chữ "ĐÃ KHÓA MÙI BÁNH", nhãn "BÁNH MÌ"
   trên bản đồ sát mép màn hình GPS, Bắp cảnh 6 sát mép phải.
 - Chưa có giọng thoại — mục HOLD lớn nhất, chờ TTS tiếng Việt mux sau theo SRT.
+
+## ✅ ĐÃ THU GIỌNG + MUX (30/12/2026) — `XE36-giong.mp4`
+- 18 câu VieNeu-TTS v3 Turbo (preset Apache-2.0, không dùng 6 giọng v2 CC BY-NC):
+  Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, GPS háu ăn=Minh Đức (+EQ loa GPS highpass 250 Hz/lowpass 3,8 kHz), Cô bán bánh rong=Ngọc Linh. Bảng giọng `assets/tts-thu/bang-giong.md`;
+  script `cong-cu-am-vfx/thu_giong_xe31_xe36_xe41.py`, wav từng câu
+  `assets/tts-thu/giong/XE36-NN.wav`, log `assets/tts-thu/giong/log-thu.json`.
+- Căn thoại start+0,15s từng cảnh; không câu nào phải tăng tốc (tempo=1,0, tràn 0s)
+  (log `assets/tts-thu/giong/mix-log.json`, script `cong-cu-am-vfx/mux_giong_xe31_xe36_xe41.py`).
+  Hình giữ nguyên (copy stream), bản gốc `XE36.mp4` không đổi.
+- Nhạc/SFX gốc hạ −5 dB + sidechaincompress ducking theo thoại; loudnorm 2-pass:
+  đo lại file cuối **-14.06 LUFS** integrated, true peak -1.46 dBTP,
+  LRA 5.20 (mục tiêu −14 LUFS đạt). ffprobe: 1080×1920, H.264 30fps,
+  AAC 48kHz stereo.
+- Whisper small (faster-whisper CPU int8, vi) nghe lại mẫu 6 câu phủ mọi vai,
+  khớp từ trung bình **0.837** (giữ dấu) / 0.861 (bỏ dấu),
+  lang_prob 1,0 mọi câu. Chi tiết `assets/tts-thu/giong/whisper-qa.json`
+  (script `cong-cu-am-vfx/whisper_qa_xe31_xe36_xe41.py`):
+
+| Cảnh | Vai | Kịch bản | Whisper nghe | Khớp |
+|---:|---|---|---|---:|
+| 1 | Tú | Màn hình chỉ đường hiện một cái bụng đói là sao vậy trời? | mà anh hình chỉ đường hiện một cái bụt đói là sao vậy trời? | 0.815 |
+| 2 | GPS háu ăn | Rẽ trái sau ba mươi mét. Có hàng bánh thơm lắm, tin tôi đi! | Rẽ trái sau 30 m, có hàng bánh thơm lắm, tin tôi đi. | 0.815 |
+| 3 | Na | GPS này lạ lắm. Bản đồ của nó chọn đường theo món nó ngửi thấy. | CPS ngày lạ lắm, bản đô của nó chọn đường theo món nó người thấy. | 0.733 |
+| 4 | Bắp | GPS mê ăn giống mình ghê! Đi theo nó là không bao giờ đói! | GPS mê ăn giống mình ghê. Đi theo nó là không bao chờ đổi. | 0.857 |
+| 6 | Cô bán bánh rong | Các cháu đi ngang hàng cô bốn lần rồi đó! Mua bánh ủng hộ cô đi! | Tát cháu đi ngang hàng cô 4 lần rồi đó, mua bánh ủng hộ cô đi. | 0.875 |
+| 14 | GPS háu ăn | Đánh giá chuyến đi: một sao. Tài xế không mời tôi ăn miếng nào! | Đánh giá chuyến đi một xào. Tài xế không mời tôi ăn miếng nào. | 0.929 |
+
+- ⚠️ **CHƯA CÓ NGƯỜI NGHE**: chất giọng (trẻ/vui/trầm), cảm xúc và độ rõ thật
+  chưa được tai người xác nhận; điểm giọng chưa chấm PASS. Cần Tu nghe
+  `XE36-giong.mp4` trước khi khóa giọng/đăng. Khi đăng: ghi công
+  "Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0" + nhãn nội dung
+  tổng hợp (quyết định khai báo của Tu).
+
+## QA lại giọng trên bản mix + bản upload (31/12/2026, lệnh Tu 04:52)
+- Mục giọng 30/12 ở trên đã có (Whisper trên wav rời). Lần này kiểm phần
+  còn thiếu: ffprobe + loudnorm đo lại + volumedetect cả `-giong.mp4` và
+  `-upload.mp4`, Whisper small (faster-whisper CPU int8, vi, beam 5) nghe
+  lại 6 câu trích trực tiếp từ bản mix `-giong.mp4` đúng mốc cảnh, tràn
+  cảnh theo mix-log. Đây là QA máy, **chưa có người nghe duyệt**.
+- `-giong.mp4`: 1080×1920 H.264 30fps 162,000s, 66.753.618 byte, video
+  ~3.096kbps, AAC 48kHz stereo ~192kbps, loudnorm **-14,06 LUFS**,
+  true peak -1,46 dBTP, LRA 5,20, volumedetect mean -17,0 /
+  max -1,5 dB, histogram_0db=0 (không clipping).
+- `-upload.mp4`: 720×1280 H.264 30fps 162,000s, 17.876.941 byte, video
+  ~746kbps, AAC 48kHz stereo ~128kbps, loudnorm **-14,07 LUFS**,
+  true peak -1,44 dBTP, LRA 5,20, volumedetect mean -17,0 /
+  max -1,4 dB, histogram_0db=0 (không clipping).
+- Tràn cảnh: 0s cả 18 câu (dư tối thiểu 0,320s, tempo 1,0 cả 18 câu).
+- Whisper bản mix 6 câu: khớp trung bình **0,891** (giữ dấu) /
+  **0,914** (bỏ dấu), lang_prob 1,0 mọi câu, không câu nào bỏ dấu
+  <0,5 → **không thu lại câu nào, không sửa file**.
+
+| Cảnh | Vai | Whisper nghe (bản mix) | Khớp giữ/bỏ dấu |
+|---:|---|---|---:|
+| 1 | Tú | Màn hình chỉ đường hiện một cái bụng đói là sao vậy trời? | 1,000/1,000 |
+| 2 | GPS háu ăn | Rẽ trái sau 30 m, có hàng bánh thơm lắm, tin tôi đi! | 0,815/0,815 |
+| 3 | Na | GPS này lạ lắm. Bản đô của nó chọn đường theo món nó người thấy. | 0,867/0,933 |
+| 4 | Bắp | DPS mê ăn giống mình ghê. Đi theo nó là không bao giờ đổi. | 0,857/0,929 |
+| 6 | Cô bán bánh rong | Tát cháu đi ngang hàng cô bốn lần dài đó, mua bánh ủng hộ cô đi. | 0,875/0,875 |
+| 14 | GPS háu ăn | Đánh giá chuyến đi một xào. Tài xế không mời tôi ăn miếng nào. | 0,929/0,929 |
+- Cảnh 2 điểm bị kéo xuống vì Whisper viết số "30 m" thay "ba mươi mét" — nghe đúng nội dung. EQ loa GPS không làm mất chữ.
+- ⚠️ Chưa người nghe: chất giọng/cảm xúc/độ rõ thật vẫn chờ Tu nghe
+  duyệt; điểm giọng chưa chấm PASS người.

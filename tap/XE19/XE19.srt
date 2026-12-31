@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Cô bán hàng đang thái một lát sương dày kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Cô bán sương: Sương núi bán theo cân, mua về làm mát cốp xe là nhất.
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Sương cất trong cốp sẽ nở theo nhiệt độ. Cẩn thận đấy Tú.
+
+4
+00:00:23,250 --> 00:00:32,700
+Tú: Mua một ít thôi, trưa nắng cốp mình mát lạnh.
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Cốp mát thế này để bánh vào là khỏi hỏng.
+
+6
+00:00:43,250 --> 00:00:52,700
+Na: Trời nắng lên rồi, sương trong cốp bắt đầu nở đấy.
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Sương nở nhanh quá, bến xe phía trước mờ hết rồi!
+
+8
+00:01:03,250 --> 00:01:12,700
+Bắp: Mình không thấy xe mình đâu nữa, chỉ thấy sương là sương.
+
+9
+00:01:13,250 --> 00:01:21,700
+Na: Sương nở theo nhiệt độ trưa, càng nắng càng bung mạnh.
+
+10
+00:01:22,250 --> 00:01:30,700
+Tú: Dẫn sương đi đâu bây giờ, nó chiếm hết bến xe rồi!
+
+11
+00:01:31,250 --> 00:01:39,700
+Na: Dẫn sương vào kho lạnh, ép thành từng viên là gọn ngay.
+
+12
+00:01:40,250 --> 00:01:48,700
+Tú: Sương chui vào kho rồi, bến xe hiện lại rồi!
+
+13
+00:01:49,250 --> 00:01:57,700
+Bắp: Ép sương thành viên nhìn như đá bào, ăn được không Na?
+
+14
+00:01:58,250 --> 00:02:06,700
+Na: Viên sương để làm mát thôi, đừng ăn, lạnh lắm đấy.
+
+15
+00:02:07,250 --> 00:02:15,700
+Tú: Một viên nhỏ thế này chắc an toàn, cốp mát vừa đủ.
+
+16
+00:02:16,250 --> 00:02:24,700
+Chủ quán trà: Các cháu nghỉ chân uống trà đá không?
+
+17
+00:02:25,250 --> 00:02:33,700
+Tú: Thả một viên sương vào trà cho mát lạnh luôn!
+
+18
+00:02:34,250 --> 00:02:42,700
+Na: Tú ơi, quán trà biến mất trong sương rồi kìa!

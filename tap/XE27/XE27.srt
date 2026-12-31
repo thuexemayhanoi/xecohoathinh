@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Mình lấy vé lúc trưa, quay lại xe đã đan khăn kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Nhân viên bãi xe: Trong bãi này, mỗi phút bên ngoài dài bằng một tháng.
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Cậu gửi xe mười phút, trong bãi đã qua mười tháng.
+
+4
+00:00:23,250 --> 00:00:32,700
+Tú: Mình chỉ đi đổi tiền lẻ một chút thôi mà!
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Xe còn học đàn nữa kìa, có ghi ta mini treo trên yên.
+
+6
+00:00:43,250 --> 00:00:52,700
+Nhân viên bãi xe: Xe của cháu lập ban nhạc, bán vé biểu diễn trong bãi rồi.
+
+7
+00:00:53,250 --> 00:01:02,700
+Na: Xe sống mười tháng trong bãi, có cả sự nghiệp âm nhạc luôn.
+
+8
+00:01:03,250 --> 00:01:12,700
+Tú: Xe ơi, mình tới đón cậu về nhà đây, hết giờ gửi rồi!
+
+9
+00:01:13,250 --> 00:01:22,700
+Bắp: Khán giả chờ nghe nhạc, giờ dắt xe về là cả bãi buồn.
+
+10
+00:01:23,250 --> 00:01:32,700
+Na: Thanh toán tiền gửi trước, để Tú kịp đón xe sau buổi diễn.
+
+11
+00:01:33,250 --> 00:01:41,700
+Tú: Mình chờ xe diễn xong rồi đón về, một buổi tối thôi.
+
+12
+00:01:42,250 --> 00:01:50,700
+Nhân viên bãi xe: Buổi diễn cuối cùng của ban nhạc xe, mọi người vỗ tay nào!
+
+13
+00:01:51,250 --> 00:01:59,700
+Bắp: Nhạc hay quá, xe Tú thành ngôi sao thật rồi.
+
+14
+00:02:00,250 --> 00:02:08,700
+Na: Diễn xong rồi, đón xe về nhà thôi Tú.
+
+15
+00:02:09,250 --> 00:02:17,700
+Tú: Về nhà thôi xe ơi, nhà mình nhớ cậu lắm rồi.
+
+16
+00:02:18,250 --> 00:02:26,700
+Nhân viên bãi xe: Xe gửi lâu thế này, lần sau cháu nhớ hẹn giờ nhé.
+
+17
+00:02:27,250 --> 00:02:35,700
+Bắp: Xe còn xin ở lại thêm một phút nữa kìa Tú.
+
+18
+00:02:36,250 --> 00:02:44,700
+Na: Xe xin ở lại thêm một phút để đi lưu diễn luôn rồi.

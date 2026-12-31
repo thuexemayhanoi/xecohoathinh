@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Chìa khóa tự rúc vào túi bà cụ kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Bà cụ: Ủa, cái gì kêu leng keng trong túi bà thế này?
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Chìa này chọn khách: nó chỉ theo người từng chăm sóc chiếc xe.
+
+4
+00:00:23,250 --> 00:00:32,700
+Khách thuê xe: Tôi trả giá cao nhất, đưa chìa cho tôi đi!
+
+5
+00:00:33,250 --> 00:00:42,700
+Tú: Chìa ơi, khách này đi cẩn thận lắm, theo anh ấy nhé?
+
+6
+00:00:43,250 --> 00:00:52,700
+Na: Thi chăm sóc xe xem ai xứng đáng với chiếc chìa.
+
+7
+00:00:53,250 --> 00:01:02,700
+Khách thuê xe: Tôi lau xe sạch nhất bãi rồi, sao chìa vẫn không theo tôi?
+
+8
+00:01:03,250 --> 00:01:12,700
+Bắp: Hay chìa thích mùi bánh trong túi bà? Mình cũng thích.
+
+9
+00:01:13,250 --> 00:01:22,700
+Tú: Bà ơi, bà có quen chiếc xe vàng kia không ạ?
+
+10
+00:01:23,250 --> 00:01:32,700
+Bà cụ: Mỗi hôm trời mưa, bà đều che ô cho nó khỏi ướt yên.
+
+11
+00:01:33,250 --> 00:01:42,700
+Na: Đó là chăm sóc thật lòng, không phải lau xe để thi.
+
+12
+00:01:43,250 --> 00:01:52,700
+Tú: Bà giao chìa cho khách giúp cháu nhé, xe tin bà nhất.
+
+13
+00:01:53,250 --> 00:02:02,700
+Khách thuê xe: Cảm ơn bà, cháu sẽ chăm xe như bà đã chăm.
+
+14
+00:02:03,250 --> 00:02:12,700
+Bà cụ: Đi đường cẩn thận, trời sắp mưa đấy cháu.
+
+15
+00:02:13,250 --> 00:02:22,700
+Na: Mưa thật rồi, cả bãi xe ướt hết mất!
+
+16
+00:02:23,250 --> 00:02:32,700
+Tú: Bà mở ô kìa, mọi người chạy lại núp với bà đi!
+
+17
+00:02:33,250 --> 00:02:42,700
+Bà cụ: Ô của bà đủ che cho cả người lẫn xe mà.
+
+18
+00:02:43,250 --> 00:02:51,700
+Na: Bà vừa mở ô, cả bãi xe chạy lại núp hết rồi!

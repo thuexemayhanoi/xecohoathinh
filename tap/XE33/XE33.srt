@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Mình đi qua cùng một quán phở lần thứ chín kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Bà chủ quán phở: Lại gặp các cháu, vòng này là vòng thứ chín rồi đấy.
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Vành đai chỉ có lối ra khi khách ăn đủ một vòng hành.
+
+4
+00:00:23,250 --> 00:00:32,700
+Tú: Ăn phở thì dễ, mình ăn hết bát này là xong!
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Phở vũ trụ ngon thật, mình ăn hai bát rồi vẫn thèm.
+
+6
+00:00:43,250 --> 00:00:52,700
+Bà chủ quán phở: Cháu Tú chừa hành, cổng vành đai chưa mở đâu.
+
+7
+00:00:53,250 --> 00:01:02,700
+Tú: Mình tưởng phải chạy thêm một vòng vành đai nữa chứ.
+
+8
+00:01:03,250 --> 00:01:12,700
+Na: Không chạy nữa. Lát hành nổi trên bát mới là chìa khóa.
+
+9
+00:01:13,250 --> 00:01:22,700
+Bắp: Một vòng hành nghĩa là ăn hết hành xếp vòng trong bát.
+
+10
+00:01:23,250 --> 00:01:32,700
+Tú: Mình không thích hành, nhưng vì lối ra, mình ăn hết!
+
+11
+00:01:33,250 --> 00:01:42,700
+Bà chủ quán phở: Ăn hết vòng hành rồi, cổng vành đai mở kìa các cháu.
+
+12
+00:01:43,250 --> 00:01:52,700
+Na: Đúng luật rồi: ăn đủ một vòng hành, lối ra tự mở.
+
+13
+00:01:53,250 --> 00:02:02,700
+Tú: Ra khỏi vành đai thôi, về trạm vũ trụ nào!
+
+14
+00:02:03,250 --> 00:02:12,700
+Bắp: Khoan, phở ngon quá, mình gọi thêm quẩy mang theo được không?
+
+15
+00:02:13,250 --> 00:02:22,700
+Bà chủ quán phở: Quẩy mang theo đường xa, ăn lúc nào cũng giòn.
+
+16
+00:02:23,250 --> 00:02:32,700
+Tú: Có quẩy rồi, về thôi, lần sau ghé quán bà tiếp.
+
+17
+00:02:33,250 --> 00:02:41,700
+Na: Tú ơi, cậu vừa gọi thêm quẩy, vành đai phản ứng kìa.
+
+18
+00:02:42,250 --> 00:02:50,700
+Bắp: Một đường cao tốc xoắn xuất hiện luôn rồi, đi thử không Tú?

@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Ổ bánh thò ra khỏi cốp, kéo dài qua ba phố kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Chủ lò bánh: Bánh ở lò này nở thêm một gang mỗi khi xe qua một ngã rẽ.
+
+3
+00:00:13,250 --> 00:00:22,700
+Na: Cậu qua càng nhiều ngã rẽ, bánh càng dài ra.
+
+4
+00:00:23,250 --> 00:00:32,700
+Tú: Mình đi tìm chỗ quay đầu, bánh quấn quanh quảng trường rồi!
+
+5
+00:00:33,250 --> 00:00:42,700
+Bắp: Bánh dài thế này ăn cả tuần không hết, thơm quá đi.
+
+6
+00:00:43,250 --> 00:00:52,700
+Chủ lò bánh: Bánh không cắt bớt được, cắt là nở gấp đôi đấy cháu.
+
+7
+00:00:53,250 --> 00:01:02,700
+Na: Mở tiệc dọc đường, mỗi khách bẻ một khúc là bánh ngắn dần.
+
+8
+00:01:03,250 --> 00:01:12,700
+Tú: Mời mọi người ăn bánh, mỗi người bẻ một khúc nhé!
+
+9
+00:01:13,250 --> 00:01:22,700
+Bắp: Bánh giòn thơm, mình bẻ khúc to nhất cho đoàn.
+
+10
+00:01:23,250 --> 00:01:32,700
+Chủ lò bánh: Tiệc bánh dọc đường vui thế này, lò bánh của bác nổi tiếng luôn.
+
+11
+00:01:33,250 --> 00:01:42,700
+Na: Bánh ngắn lại rồi, còn một đoạn dài tới đầu phố thôi.
+
+12
+00:01:43,250 --> 00:01:52,700
+Tú: Đi thẳng về lò bánh, không qua ngã rẽ nào nữa nhé.
+
+13
+00:01:53,250 --> 00:02:02,700
+Bắp: Người cuối hàng vẫn đang chờ bánh ở đầu phố kìa.
+
+14
+00:02:03,250 --> 00:02:12,700
+Chủ lò bánh: Khách cuối hàng hỏi pa tê, bánh không thì khô lắm.
+
+15
+00:02:13,250 --> 00:02:22,700
+Na: Mang pa tê tới đầu phố cho khách cuối hàng đi Tú.
+
+16
+00:02:23,250 --> 00:02:31,700
+Tú: Pa tê tới rồi đây, mời anh ăn bánh kẹp pa tê!
+
+17
+00:02:32,250 --> 00:02:40,700
+Bắp: Tiệc bánh kết thúc, cốp xe trống, bụng ai cũng no.
+
+18
+00:02:41,250 --> 00:02:49,700
+Chủ lò bánh: Lần sau mua bánh nhớ đi thẳng về nhà, đừng qua ngã rẽ nhé cháu.

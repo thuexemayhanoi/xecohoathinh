@@ -108,7 +108,8 @@
     "qa": "QA.md",
     "contact_sheet": "QA-contact8.jpg",
     "script_json": "kich-ban/XE41.json",
-    "engine": "engine/render_xe41.py"
+    "engine": "engine/render_xe41.py",
+    "mp4_giong": "XE41-giong.mp4"
   },
   "declarations": {
     "made_for_kids": null,
@@ -116,5 +117,10 @@
     "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
   },
   "note": "SEO JSON từ seo/XE41.json, chapters đủ 18 cảnh; không bịa số liệu tìm kiếm/CTR; khai báo made-for-kids/AI vẫn null chờ Tu",
-  "voice_status": "HOLD — chờ TTS tiếng Việt mux sau theo SRT (18 câu, start+0,25s); bản này nhạc NHAC-041 + NCH-021 + SFX-161..164 + synth, phụ đề đốt; chưa có giọng thoại"
+  "voice_status": "ĐÃ THU+MUX 30/12/2026: XE41-giong.mp4, 18 câu VieNeu-TTS v3 (Apache-2.0), -13.96 LUFS, Whisper mẫu 6 câu khớp 0.777; CHƯA người nghe — chờ Tu nghe duyệt",
+  "audio": {
+    "target_lufs": -14,
+    "voice_status": "ĐÃ THU+MUX 30/12/2026: XE41-giong.mp4, 18 câu VieNeu-TTS v3 (Apache-2.0), -13.96 LUFS, Whisper mẫu 6 câu khớp 0.777; CHƯA người nghe — chờ Tu nghe duyệt",
+    "voice_note": "Giọng: Tú=Hải Đăng, Na=Ngọc Huyền, Bắp=Thái Sơn, Lễ tân trong cốp=Mai Anh (+vang nhẹ aecho 55ms/0,15), Khách cắm trại=Quốc Tuấn. Bảng giọng assets/tts-thu/bang-giong.md. Khi đăng ghi công 'Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0' + nhãn nội dung tổng hợp."
+  }
 }

@@ -1,0 +1,71 @@
+1
+00:00:00,250 --> 00:00:02,700
+Tú: Ơ? Số 8 trên biển xe đỏ rực như than kìa!
+
+2
+00:00:03,250 --> 00:00:12,700
+Na: Đọc số nào thì số đó tỏa nhiệt suốt từng ấy phút.
+
+3
+00:00:13,250 --> 00:00:22,700
+Tú: Đốt lửa bằng biển số, cắm trại khỏi cần củi luôn!
+
+4
+00:00:23,250 --> 00:00:32,700
+Bắp: Súp sôi rồi, nhưng tám phút nữa hết nhiệt, ăn nhanh thôi.
+
+5
+00:00:33,250 --> 00:00:42,700
+Na: Biển xe Tú toàn số 0 và 1, nhiệt ít lắm, phải tính kỹ.
+
+6
+00:00:43,250 --> 00:00:52,700
+Tú: Mình cần hâm nồi súp lớn, số 1 nóng một phút không đủ.
+
+7
+00:00:53,250 --> 00:01:02,700
+Bắp: Xe mình biển số có số 9, đọc số 9 nóng chín phút luôn.
+
+8
+00:01:03,250 --> 00:01:12,700
+Na: Tập hợp xe cả đoàn, đọc lần lượt từng số 1 nối tiếp nhau.
+
+9
+00:01:13,250 --> 00:01:22,700
+Tú: Mỗi xe một phút nhiệt, cả đoàn nối thành lò lửa dài!
+
+10
+00:01:23,250 --> 00:01:32,700
+Bắp: Đọc số nối tiếp thế này vui như hát đồng ca vậy.
+
+11
+00:01:33,250 --> 00:01:41,700
+Chủ quán ăn: Đồi cỏ sáng rực thế kia, quán bác tưởng có sân khấu ca nhạc.
+
+12
+00:01:42,250 --> 00:01:50,700
+Na: Súp chín rồi, cảm ơn dàn biển số của cả đoàn.
+
+13
+00:01:51,250 --> 00:01:59,700
+Tú: Từ nay cắm trại nhớ mang xe biển số đẹp để đốt lửa.
+
+14
+00:02:00,250 --> 00:02:08,700
+Bắp: Mình đọc số điện thoại đặt đồ ăn trên thực đơn nhé!
+
+15
+00:02:09,250 --> 00:02:17,700
+Chủ quán ăn: Đọc số điện thoại mà cả đồi sáng như sân khấu luôn rồi.
+
+16
+00:02:18,250 --> 00:02:26,700
+Na: Dừng đọc số đi Bắp, nhiệt tỏa ra nhiều quá rồi.
+
+17
+00:02:27,250 --> 00:02:35,700
+Tú: Đồ ăn đặt được chưa Bắp, hay chỉ đặt được ánh sáng thôi?
+
+18
+00:02:36,250 --> 00:02:44,700
+Bắp: Đặt được đồ ăn rồi, cả đồi sáng như sân khấu là quà tặng kèm.

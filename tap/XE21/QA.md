@@ -100,3 +100,33 @@ loudnorm đo lại trên file cuối, blackdetect + freezedetect. Ngưỡng PASS
   `XE21-giong.mp4` trước khi khóa giọng/đăng. Khi đăng: ghi công
   "Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0" + nhãn nội dung
   tổng hợp (quyết định khai báo của Tu).
+
+## QA lại giọng trên bản mix — cảnh 8 + 18 (31/12/2026, lệnh Tu 04:52)
+- Phương pháp: trích audio trực tiếp từ `XE21-giong.mp4` đúng mốc cảnh
+  (cảnh 8: 58–68s, cảnh 18: 152–160s, Tú/Hải Đăng), Whisper small
+  (faster-whisper CPU int8, vi, beam 5) nghe lại; đối chiếu thêm wav gốc
+  `assets/tts-thu/giong/XE21-08.wav` / `XE21-18.wav`. Đây là QA máy,
+  **chưa có người nghe duyệt**.
+
+| Cảnh | Kịch bản | Whisper nghe (bản mix) | Khớp giữ dấu | Khớp bỏ dấu |
+|---:|---|---|---:|---:|
+| 8 | Đảo ơi, mình không cắt cây đâu! Mình chải tóc cho đảo nhé? | Đạo ơi! Mình không cắt cây đâu! Mình chảy tóc cho đạo nha! | 0,692 | 0,846 |
+| 18 | Đi phượt nhớ nhé: gặp đảo nhát, đừng nổ máy, hãy chải tóc! | Đi phần nhớ nhé, gặp đảo nhát, đừng nổ máy hay chạy tóc. | 0,769 | 0,846 |
+
+- Wav gốc nghe ra cùng nội dung (cảnh 8: 0,692/0,846; cảnh 18: 0,692/0,846
+  "Đi phần nhớ nhé, gặp đảo nhát, đừng nổ máy hay trải tốc") → nhạc/SFX
+  không che thoại; sai lệch chỉ ở dấu thanh Whisper small hay nghe lệch
+  (đảo→đạo, chải→chảy/chạy, phượt→phần), đủ chữ, không thiếu/méo/cắt câu,
+  lang_prob 1,0 cả hai. Hai câu này đã thu lại 1 lần 30/12 (0,615→0,692).
+- **Kết luận: KHÔNG thu lại, KHÔNG sửa file** (`XE21-giong.mp4` /
+  `XE21-upload.mp4` giữ nguyên bản 30/12). Tràn cảnh 0s (18/18 câu,
+  tempo 1,0, dư tối thiểu 0,809s — mix-log).
+- Đo lại 31/12: `XE21-giong.mp4` 1080×1920 H.264 30fps 160,000s
+  100.854.288 byte, AAC 48kHz stereo ~192kbps, loudnorm **-14,04 LUFS**,
+  true peak -1,45 dBTP, LRA 5,80, volumedetect mean -16,5 / max -1,5 dB,
+  histogram_0db=0 (không clipping). `XE21-upload.mp4` 720×1280 160,000s
+  17.729.275 byte, video ~750kbps + AAC ~128kbps, **-14,06 LUFS**,
+  true peak -1,11 dBTP (AAC 128k nén lại vượt trần -1,5 một chút),
+  LRA 5,90, max -1,1 dB, histogram_0db=0 (không clipping).
+- ⚠️ Chưa người nghe: chất giọng/cảm xúc/độ rõ thật của cảnh 8/18 (và cả
+  tập) vẫn chờ Tu nghe duyệt; điểm giọng chưa chấm PASS người.

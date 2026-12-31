@@ -1,0 +1,120 @@
+{
+  "episode": "XE19",
+  "language": "vi",
+  "duration_sec": 163,
+  "title_options": [
+    "Sương mù bán theo cân | Xe Cộ Hoạt Hình XE19",
+    "Tú và chiếc xe trên mũ: Sương mù bán theo cân",
+    "Sương mù bán theo cân — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+  ],
+  "description": "Cô bán hàng thái một lát sương dày. Sương cất trong cốp sẽ nở theo nhiệt độ. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE19 «Sương mù bán theo cân» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+  "tags": [
+    "xe cộ hoạt hình",
+    "hoạt hình 3d",
+    "Tú Na Bắp",
+    "sương mù bán theo cân",
+    "săn mây và nắng",
+    "phim hoạt hình ngắn",
+    "xe máy hoạt hình",
+    "chuyện lạ dọc đường"
+  ],
+  "hashtags": [
+    "#XeCoHoatHinh",
+    "#HoatHinh3D",
+    "#TuNaBap"
+  ],
+  "thumbnail_text": "SƯƠNG MÙ BÁN THEO CÂN",
+  "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+  "pinned_comment": "Theo bạn, luật «Sương cất trong cốp sẽ nở theo nhiệt độ.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Cảnh 1: Tú"
+    },
+    {
+      "time": "0:03",
+      "label": "Cảnh 2: Cô bán sương"
+    },
+    {
+      "time": "0:13",
+      "label": "Cảnh 3: Na"
+    },
+    {
+      "time": "0:23",
+      "label": "Cảnh 4: Tú"
+    },
+    {
+      "time": "0:33",
+      "label": "Cảnh 5: Bắp"
+    },
+    {
+      "time": "0:43",
+      "label": "Cảnh 6: Na"
+    },
+    {
+      "time": "0:53",
+      "label": "Cảnh 7: Tú"
+    },
+    {
+      "time": "1:03",
+      "label": "Cảnh 8: Bắp"
+    },
+    {
+      "time": "1:13",
+      "label": "Cảnh 9: Na"
+    },
+    {
+      "time": "1:22",
+      "label": "Cảnh 10: Tú"
+    },
+    {
+      "time": "1:31",
+      "label": "Cảnh 11: Na"
+    },
+    {
+      "time": "1:40",
+      "label": "Cảnh 12: Tú"
+    },
+    {
+      "time": "1:49",
+      "label": "Cảnh 13: Bắp"
+    },
+    {
+      "time": "1:58",
+      "label": "Cảnh 14: Na"
+    },
+    {
+      "time": "2:07",
+      "label": "Cảnh 15: Tú"
+    },
+    {
+      "time": "2:16",
+      "label": "Cảnh 16: Chủ quán trà"
+    },
+    {
+      "time": "2:25",
+      "label": "Cảnh 17: Tú"
+    },
+    {
+      "time": "2:34",
+      "label": "Cảnh 18: Na"
+    }
+  ],
+  "files": {
+    "mp4": "XE19.mp4",
+    "srt": "XE19.srt",
+    "thumbnail": "XE19.jpg",
+    "seo_json": "XE19-seo.json",
+    "qa": "QA.md",
+    "contact_sheet": "QA-contact8.jpg",
+    "script_json": "kich-ban/XE19.json",
+    "engine": "engine/render_xe19.py"
+  },
+  "declarations": {
+    "made_for_kids": null,
+    "ai_content": null,
+    "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+  },
+  "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+  "voice_status": "HOLD — chờ TTS tiếng Việt: bản này có nhạc nền + SFX + phụ đề đốt/SRT, chưa có giọng thoại; mux giọng sau theo SRT, không render lại hình"
+}
