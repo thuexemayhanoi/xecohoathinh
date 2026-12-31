@@ -91,3 +91,4 @@
 - QA máy reopen từng file: PASS 2.500/2.500, HOLD 0, điểm 8,1-8,5/10, 0 trùng SHA. Chưa người duyệt. ASSET-MATRIX-2500.csv có ID/đường dẫn/trạng thái/QA/SHA256.
 - Binary handoff: 862 file (audio/VFX/thumbnail/shorts/mau/xlsx) đóng 102 zip ≤6,5MB + SHA256, upload Drive folder xecohoathinh-binary-handoff-20261231 (1e6fMyCwYmoklJi0DRvOBbqsP5PZglrgw) — CHỜ FILE trên GitHub (connector chỉ push text UTF-8, không LFS/Release). Video tap 149 MP4 đã trên YouTube, manifest riêng.
 - Push text: 2 lô (1.800 + 1.058 file) gồm kho JSON + Matrix + gói 352 cũ — chờ Tu canh thẻ phê duyệt, chưa báo hoàn thành GitHub.
+- Push text XONG 31/12: 8 lô, 2.859 file, head 7eea3d07f65bc75dadc24c0786a739a366606ad9 (lô: be7f2c1,3409c04,83fa532,e679f03,c229eb7,2de2639,3bd8997,7eea3d0). Đọc lại GitHub NV-001.json OK. Binary 102 zip Drive CHỜ FILE GitHub.
