@@ -1,0 +1,369 @@
+{
+ "animation": {
+  "duration_s": 2.25,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.166,
+     0.081,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.45
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.186,
+     0.071,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.9
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.203,
+     0.177,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 1.35
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.063,
+     0.059,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.8
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 2.25
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 50,
+  "shot": "pov"
+ },
+ "category": "Mũ/trang phục/phụ kiện",
+ "description": "Tài sản mở rộng cho tập tương lai chủ đề biển đảo: mũ lưỡi trai họa tiết mây, phong cách Blocky 3D bo góc, dùng lại được nhiều tập, không trùng 1.609 gốc",
+ "episode": "CHUNG",
+ "id": "MU-126",
+ "license": "Tự tạo nội bộ dự án",
+ "lighting": {
+  "fill_ratio": 0.53,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Mũ lưỡi trai họa tiết mây — biển đảo (mở rộng 26)",
+ "palette": [
+  "#FFC8DD",
+  "#FFAFCC",
+  "#BDE0FE",
+  "#A2D2FF",
+  "#6D6875"
+ ],
+ "parts": [
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.104,
+   "material": "wood",
+   "name": "phan-1",
+   "pos": [
+    -0.027,
+    0.759,
+    0.016
+   ],
+   "rot_deg": [
+    0,
+    16.4,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.95,
+    1.162,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.128,
+   "material": "matte",
+   "name": "phan-2",
+   "pos": [
+    -0.537,
+    0.492,
+    -0.032
+   ],
+   "rot_deg": [
+    0,
+    -4.6,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.366,
+    0.732,
+    0.4
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.121,
+   "material": "fabric",
+   "name": "phan-3",
+   "pos": [
+    0.535,
+    0.431,
+    -0.021
+   ],
+   "rot_deg": [
+    0,
+    10.8,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.375,
+    0.75,
+    0.4
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.051,
+   "material": "metal",
+   "name": "phan-4",
+   "pos": [
+    -0.052,
+    1.524,
+    -0.045
+   ],
+   "rot_deg": [
+    0,
+    8.7,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.776,
+    0.388,
+    0.5
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.06,
+   "material": "matte",
+   "name": "phan-5",
+   "pos": [
+    0.035,
+    0.215,
+    0.021
+   ],
+   "rot_deg": [
+    0,
+    11.1,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.103,
+    0.184,
+    0.8
+   ]
+  },
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.132,
+   "material": "wood",
+   "name": "phan-6",
+   "pos": [
+    0.314,
+    1.049,
+    0.266
+   ],
+   "rot_deg": [
+    0,
+    7.4,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.288,
+    0.288,
+    0.2
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới code CPU 31/12/2026",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

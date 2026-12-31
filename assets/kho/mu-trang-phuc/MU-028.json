@@ -1,0 +1,369 @@
+{
+ "animation": {
+  "duration_s": 1.07,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.225,
+     0.104,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.214
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.038,
+     0.237,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.428
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.109,
+     0.174,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.642
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.232,
+     0.058,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 0.856
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.07
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 47,
+  "shot": "pov"
+ },
+ "category": "Mũ/trang phục/phụ kiện",
+ "description": "Món đội/mang theo bối cảnh «Chìa khóa chọn khách» (chống nắng/mưa/lạnh/bảo hộ tùy nơi), không thay mũ xe nhận diện trừ cảnh lái xe thật",
+ "episode": "XE10",
+ "id": "MU-028",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.38,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Phụ kiện hành trình bãi xe ngoài trời cho Tú/Na/Bắp (XE10)",
+ "palette": [
+  "#FFC8DD",
+  "#FFAFCC",
+  "#BDE0FE",
+  "#A2D2FF",
+  "#6D6875"
+ ],
+ "parts": [
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.055,
+   "material": "matte",
+   "name": "phan-1",
+   "pos": [
+    -0.01,
+    0.703,
+    -0.02
+   ],
+   "rot_deg": [
+    0,
+    -7.9,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.875,
+    1.07,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.055,
+   "material": "glass",
+   "name": "phan-2",
+   "pos": [
+    -0.501,
+    0.457,
+    0.001
+   ],
+   "rot_deg": [
+    0,
+    15.0,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.316,
+    0.632,
+    0.4
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.093,
+   "material": "matte",
+   "name": "phan-3",
+   "pos": [
+    0.6,
+    0.448,
+    -0.017
+   ],
+   "rot_deg": [
+    0,
+    -1.9,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.346,
+    0.691,
+    0.4
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.058,
+   "material": "glass",
+   "name": "phan-4",
+   "pos": [
+    -0.002,
+    1.502,
+    -0.008
+   ],
+   "rot_deg": [
+    0,
+    0.7,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.736,
+    0.368,
+    0.5
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.078,
+   "material": "glossy",
+   "name": "phan-5",
+   "pos": [
+    -0.059,
+    0.178,
+    -0.006
+   ],
+   "rot_deg": [
+    0,
+    1.0,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.163,
+    0.194,
+    0.8
+   ]
+  },
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.108,
+   "material": "wood",
+   "name": "phan-6",
+   "pos": [
+    0.335,
+    1.076,
+    0.287
+   ],
+   "rot_deg": [
+    0,
+    -2.1,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.316,
+    0.316,
+    0.2
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới; mẫu phụ kiện tham khảo bong (chỉ đọc)",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

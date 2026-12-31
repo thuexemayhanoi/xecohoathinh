@@ -1,0 +1,355 @@
+{
+ "animation": {
+  "duration_s": 2.05,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.34,
+     0.186,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.41
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.126,
+     0.202,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.82
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.106,
+     0.138,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 1.23
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.287,
+     0.183,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.64
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 2.05
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 40,
+  "shot": "pov"
+ },
+ "category": "Giọng TTS",
+ "description": "Hồ sơ giọng Việt tự nhiên, đo thời lượng theo âm thanh thật, căn khẩu hình + SRT; ưu tiên 10 tập mở màn XE01,06,12,16,21,28,31,36,41,47",
+ "episode": "CHUNG",
+ "id": "TTS-006",
+ "license": "VieNeu-TTS Apache-2.0: ghi credit + nhãn nội dung tổng hợp khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.49,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Giọng TTS Ông chủ tiệm trầm",
+ "palette": [
+  "#FFC8DD",
+  "#FFAFCC",
+  "#BDE0FE",
+  "#A2D2FF",
+  "#6D6875"
+ ],
+ "parts": [
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.071,
+   "material": "glass",
+   "name": "phan-1",
+   "pos": [
+    0.022,
+    0.736,
+    -0.021
+   ],
+   "rot_deg": [
+    0,
+    -1.3,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.833,
+    1.019,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.055,
+   "material": "glossy",
+   "name": "phan-2",
+   "pos": [
+    -0.563,
+    0.497,
+    -0.026
+   ],
+   "rot_deg": [
+    0,
+    -12.9,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.356,
+    0.712,
+    0.4
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.089,
+   "material": "glossy",
+   "name": "phan-3",
+   "pos": [
+    0.507,
+    0.439,
+    -0.014
+   ],
+   "rot_deg": [
+    0,
+    -0.5,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.349,
+    0.698,
+    0.4
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.102,
+   "material": "glossy",
+   "name": "phan-4",
+   "pos": [
+    -0.048,
+    1.451,
+    -0.046
+   ],
+   "rot_deg": [
+    0,
+    -17.6,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.659,
+    0.33,
+    0.5
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.106,
+   "material": "glossy",
+   "name": "phan-5",
+   "pos": [
+    -0.046,
+    0.146,
+    0.011
+   ],
+   "rot_deg": [
+    0,
+    -0.5,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.331,
+    0.222,
+    0.8
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Kế thừa 25 giọng xalo2097 (VieNeu-TTS, chỉ đọc nguồn, sao chép sang)",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": {
+  "credit": "Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "emotion": "am-ap",
+  "engine": "VieNeu-TTS v3turbo",
+  "license": "Apache-2.0",
+  "pitch_shift_semitones": 1.1,
+  "rate": 0.978,
+  "type": "voice"
+ }
+}

@@ -1,0 +1,399 @@
+{
+ "animation": {
+  "duration_s": 1.93,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.327,
+     0.02,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.386
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.035,
+     0.151,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.772
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.255,
+     0.13,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 1.158
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.266,
+     0.059,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.544
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.93
+   }
+  ],
+  "loop": false
+ },
+ "binary_file": "assets/nhac-chuyen/NCH-018_nhac-chuyen-chuyen-dia-diem-hanh-trinh-guong-xe-giu-mat-troi.wav",
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 47,
+  "shot": "trung"
+ },
+ "category": "Nhạc chuyển",
+ "description": "Đoạn nhạc ngắn chuyển địa điểm hành trình dùng trong «Mặt trời mắc vào gương», khớp nhịp cắt cảnh và SFX luật",
+ "episode": "XE20",
+ "id": "NCH-018",
+ "license": "Kế thừa xalo2097: kiểm tra giấy phép nguồn trước khi xuất bản; bản mới là nội bộ",
+ "lighting": {
+  "fill_ratio": 0.47,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Nhạc chuyển chuyển địa điểm hành trình — gương xe giữ mặt trời (XE20)",
+ "palette": [
+  "#2EC4B6",
+  "#FFBF69",
+  "#FFFFFF",
+  "#011627",
+  "#E71D36"
+ ],
+ "parts": [
+  {
+   "color": "#2EC4B6",
+   "corner_radius": 0.07,
+   "material": "glossy",
+   "name": "phan-1",
+   "pos": [
+    0.018,
+    0.702,
+    0.035
+   ],
+   "rot_deg": [
+    0,
+    11.9,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.847,
+    1.035,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFBF69",
+   "corner_radius": 0.057,
+   "material": "glossy",
+   "name": "phan-2",
+   "pos": [
+    -0.538,
+    0.435,
+    -0.023
+   ],
+   "rot_deg": [
+    0,
+    5.2,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.387,
+    0.774,
+    0.4
+   ]
+  },
+  {
+   "color": "#FFFFFF",
+   "corner_radius": 0.043,
+   "material": "matte",
+   "name": "phan-3",
+   "pos": [
+    0.567,
+    0.425,
+    -0.047
+   ],
+   "rot_deg": [
+    0,
+    12.8,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.38,
+    0.76,
+    0.4
+   ]
+  },
+  {
+   "color": "#011627",
+   "corner_radius": 0.139,
+   "material": "matte",
+   "name": "phan-4",
+   "pos": [
+    -0.007,
+    1.523,
+    -0.03
+   ],
+   "rot_deg": [
+    0,
+    8.4,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.745,
+    0.373,
+    0.5
+   ]
+  },
+  {
+   "color": "#E71D36",
+   "corner_radius": 0.115,
+   "material": "glass",
+   "name": "phan-5",
+   "pos": [
+    -0.033,
+    0.181,
+    -0.046
+   ],
+   "rot_deg": [
+    0,
+    -16.9,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.171,
+    0.195,
+    0.8
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Kế thừa nhạc chuyển xalo2097 (chỉ đọc nguồn) + tổng hợp mới",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": {
+  "bpm": 118,
+  "chords": [
+   [
+    0,
+    4,
+    7
+   ],
+   [
+    5,
+    9,
+    12
+   ],
+   [
+    7,
+    11,
+    14
+   ],
+   [
+    4,
+    7,
+    11
+   ]
+  ],
+  "dur_s": 3,
+  "instruments": [
+   "marimba",
+   "pluck-bass",
+   "soft-kick",
+   "shaker"
+  ],
+  "key_hz": 349.23,
+  "melody_hz": [
+   587.33,
+   523.25,
+   392.0,
+   523.25,
+   587.33,
+   349.23,
+   349.23,
+   587.33,
+   783.99,
+   783.99,
+   880.0,
+   783.99,
+   880.0,
+   1046.51,
+   880.0,
+   698.46
+  ],
+  "type": "music"
+ }
+}
