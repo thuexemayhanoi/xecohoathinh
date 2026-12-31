@@ -1,0 +1,91 @@
+{
+ "episode": "XE01",
+ "type": "shorts_trailer",
+ "language": "vi",
+ "title": "Mũ rơi, xe chạy mất! | Xe Cộ Hoạt Hình #Shorts",
+ "description": "Mũ rơi, xe chạy mất! — đoạn hài nhất của tập XE01! Xem trọn tập XE01 trên kênh Xe Cộ Hoạt Hình và đăng ký kênh để không lỡ tập mới nhé!\n\n#Shorts #XeCoHoatHinh #HoatHinh3D #TuNaBap",
+ "hashtags": [
+  "#Shorts",
+  "#XeCoHoatHinh",
+  "#HoatHinh3D",
+  "#TuNaBap"
+ ],
+ "tags": [
+  "xe cộ hoạt hình",
+  "hoạt hình 3d",
+  "Tú Na Bắp",
+  "mũ rơi, xe chạy mất!",
+  "mũ xe phép thuật",
+  "phim hoạt hình ngắn",
+  "xe máy hoạt hình",
+  "chuyện lạ dọc đường",
+  "shorts",
+  "trailer"
+ ],
+ "related_tap_dai": {
+  "episode": "XE01",
+  "title": "Mũ rơi, xe chạy mất! | Xe Cộ Hoạt Hình XE01",
+  "file": "tap/XE01/XE01-giong.mp4",
+  "note": "Gắn video liên quan (related video) tới tập dài này khi đăng Short"
+ },
+ "pinned_comment": "Theo bạn, luật «Xe trên mũ tự đi tìm đầu có kiểu tóc giống chủ.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+ "cta": "Xem trọn tập trên kênh Xe Cộ Hoạt Hình — đăng ký nhé!",
+ "declarations": {
+  "made_for_kids": null,
+  "ai_content": null,
+  "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+ },
+ "segments": [
+  {
+   "role": "hook",
+   "cues": [
+    1,
+    2
+   ],
+   "source_start": 0.0,
+   "source_end": 10.0
+  },
+  {
+   "role": "hai1",
+   "cues": [
+    7,
+    7
+   ],
+   "source_start": 42.0,
+   "source_end": 51.0
+  },
+  {
+   "role": "hai2",
+   "cues": [
+    12,
+    12
+   ],
+   "source_start": 85.0,
+   "source_end": 94.0
+  },
+  {
+   "role": "chot",
+   "cues": [
+    20,
+    20
+   ],
+   "source_start": 152.0,
+   "source_end": 161.0
+  },
+  {
+   "role": "the_cuoi",
+   "duration": 3.0,
+   "text": "Xem trọn tập trên kênh Xe Cộ Hoạt Hình — đăng ký nhé!"
+  }
+ ],
+ "duration_sec": 40.0,
+ "loudness_lufs": -13.97,
+ "true_peak_dbtp": -1.46,
+ "files": {
+  "mp4": "XE01-short.mp4",
+  "srt": "XE01-short.srt",
+  "thumbnail": "XE01-short.jpg",
+  "json": "XE01-short.json"
+ },
+ "source": "tap/XE01/XE01-giong.mp4"
+}

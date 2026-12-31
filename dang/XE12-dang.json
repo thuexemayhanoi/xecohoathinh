@@ -1,0 +1,73 @@
+{
+ "episode": "XE12",
+ "language": "vi",
+ "duration_sec": 165,
+ "title_options": [
+  "Đường tắt dài nhất thế giới | Xe Cộ Hoạt Hình XE12",
+  "Tú và chiếc xe trên mũ: Đường tắt dài nhất thế giới",
+  "Đường tắt dài nhất thế giới — Tú, Na và Bắp đi phượt kỳ ảo"
+ ],
+ "description": "Biển đường tắt dài ra ngay trước mắt. Ai hỏi “Sắp tới chưa?” thì đường mọc thêm một cây số. Tú cùng Na (và Bắp mê ăn) gỡ rối ra sao? Xem tập XE12 «Đường tắt dài nhất thế giới» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+ "tags": [
+  "xe cộ hoạt hình",
+  "hoạt hình 3d",
+  "Tú Na Bắp",
+  "đường tắt dài nhất thế giới",
+  "phượt đèo",
+  "phim hoạt hình ngắn",
+  "xe máy hoạt hình",
+  "chuyện lạ dọc đường"
+ ],
+ "hashtags": [
+  "#XeCoHoatHinh",
+  "#HoatHinh3D",
+  "#TuNaBap"
+ ],
+ "thumbnail_text": "ĐƯỜNG TẮT DÀI NHẤT THẾ GIỚI",
+ "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+ "pinned_comment": "Theo bạn, luật «Ai hỏi “Sắp tới chưa?” thì đường mọc thêm một cây số.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+ "chapters": [
+  {
+   "time": "0:00",
+   "label": "Cảnh 1"
+  },
+  {
+   "time": "0:03",
+   "label": "Cảnh 2"
+  },
+  {
+   "time": "0:12",
+   "label": "Cảnh 3"
+  },
+  {
+   "time": "0:21",
+   "label": "Cảnh 4"
+  },
+  {
+   "time": "0:31",
+   "label": "Cảnh 5"
+  }
+ ],
+ "files": {
+  "mp4": "XE12.mp4",
+  "srt": "XE12.srt",
+  "thumbnail": "XE12.jpg",
+  "script_json": "kich-ban/XE12.json",
+  "mp4_giong": "XE12-giong.mp4"
+ },
+ "declarations": {
+  "made_for_kids": null,
+  "ai_content": null,
+  "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+ },
+ "note": "SEO JSON mẫu cho lô ưu tiên; không bịa số liệu tìm kiếm/CTR",
+ "voice_status": "ĐÃ THU+MUX 30/12/2026: XE12-giong.mp4, 20 câu VieNeu-TTS v3 (Apache-2.0), -14.04 LUFS, Whisper mẫu 8 câu khớp 0.845; CHƯA người nghe — chờ Tu nghe duyệt",
+ "lich_dang": {
+  "ngay": "2027-01-06",
+  "gio": "21:00",
+  "mui_gio": "Asia/Ho_Chi_Minh"
+ },
+ "cta_dang_ky": "Đăng ký kênh Xe Cộ Hoạt Hình để xem tập mới 18h và 21h mỗi ngày nhé!",
+ "binh_luan_ghim": "Theo bạn, luật «Ai hỏi “Sắp tới chưa?” thì đường mọc thêm một cây số.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+ "kenh": "Xe Cộ Hoạt Hình"
+}

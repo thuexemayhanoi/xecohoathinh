@@ -13,3 +13,81 @@
 - Đang chạy: thư viện SFX200/nhạc60+30/VFX150 + thử VieNeu; dựng XE06, XE12.
 - Tiếp theo: XE16,21,28,31,36,41,47 rồi lô 5; kịch bản 40 tập còn lại; mux giọng khi TTS chạy.
 - XE06 164s QA 7.7, XE12 165s QA 7.8 (giọng HOLD lúc dựng). Thư viện SFX200/nhạc60+30/VFX150 QA máy >=8, VieNeu-TTS chạy CPU, đang mux giọng XE01/XE12. Push XE06 text hết hạn thẻ phê duyệt, chưa lên GitHub, chờ Tu canh thẻ mới đẩy lại (file local đủ).
+- 31/12/2026 02:45: dựng trọn 26 tập (XE01-XE21, XE28,31,36,41,47; XE20 đang QA cuối), QA hình/nhạc/SRT 7.6-7.8. Có giọng mux 22 tập (XE01-XE16, XE21,28,31,36,41,47; XE13-15 file xong đang QA cuối). XE19 QA 7.7, 163s, -14.07 LUFS.
+- Đang chạy: XE20 QA, mux XE13-15 QA, dựng XE22+XE23, thu giọng XE17-19.
+- Hàng đợi đăng dang/lich-dang-60.csv đã đồng bộ: 22 SAN_SANG_CO_GIONG + 10 Shorts SAN_SANG + 4 DA_DUNG_CHO_GIONG + 24 CHO_DUNG.
+- Còn dựng: XE24-27,29,30,32-35,37-40,42-46,48-50 (24 tập). Binary MP4 local tap/ ~3.4GB, chưa Drive/GitHub.
+- Lệnh chạy tiếp: dựng theo thứ tự XE24..., mux giọng lô 3 tập vừa dựng, cập nhật CSV+checkpoint mỗi lô, push text production/tu-50 khi Tu canh thẻ.
+- 31/12 02:53: mux giọng XE13-15 QA xong 54/54 câu, LUFS -14.11/-14.12/-14.11, Whisper bỏ dấu 0.919/0.910/0.863, chưa người nghe. Đã giao dựng XE24.
+- 31/12 03:04: XE20 dựng trọn QA 7.9, 170s, -14.04 LUFS, giọng HOLD. Đã giao dựng XE25. Đang chạy: XE22,23,24,25 + mux giọng XE17-19; XE20 chờ mux cùng XE22-23 khi xong.
+- 31/12 03:24: XE24 dựng trọn QA 7.7, 162s, -14.03 LUFS, giọng HOLD. Tổng dựng 27/50, giọng 22. Đang chạy XE22,23,25,26 + mux XE17-19. XE20+24 chờ mux lô sau.
+- 31/12 03:25: XE23 dựng trọn QA 7.8, 173s, -14.03 LUFS, giọng HOLD. Tổng dựng 28/50, giọng 22. Đang chạy XE22,25,26,27 + mux XE17-19.
+- 31/12 03:29: XE22 dựng trọn QA 7.7, 166s, -14.03 LUFS, giọng HOLD. Tổng dựng 29/50, giọng 22. Đang chạy XE25,26,27,29 + mux XE17-19.
+- 31/12 03:32: XE25 dựng trọn QA 7.8, 169s, -14.02 LUFS, giọng HOLD. Tổng dựng 30/50, giọng 22. Đang chạy XE26,27,29,30 + mux XE17-19.
+- 31/12 03:50: XE26 dựng trọn QA 7.7, 158s, -14.01 LUFS, giọng HOLD. Tổng dựng 31/50. Hàng đợi upload dang/upload-queue.md: 20 tập sẵn sàng XE03-16,21,28,31,36,41,47 slot từ 02/01 18:00; đang nén bản upload 720x1280 cho 22 tập. Đang chạy XE27,29,30,32 + mux XE17-19 + nén upload.
+- 31/12 04:42: XE29 dựng trọn QA 7.7, 161s, -14.05 LUFS, giọng HOLD. XE27+XE30 file dựng xong (chờ handoff QA chi tiết). Tổng dựng ~34/50. Nén upload xong 21/22 tập (thiếu XE41, XE47 đang nén lại sau khi tiến trình bị dừng). Đang chạy XE32, XE33 + mux XE17-19.
+- 31/12 04:45: nén upload xong 22/22 (XE41 18.2MB, XE47 17.7MB), ffprobe đủ 23 file upload kể XE02, 720x1280 17.3-19.0MB. Sẵn sàng upload 20 tập XE03-16,21,28,31,36,41,47; XE17-19 nén sẵn HOLD chờ QA giọng.
+- 31/12 04:47: XE32 dựng trọn QA 7.6, 164s, -14.01 LUFS, giọng HOLD. Tổng dựng 35/50 (XE01-32,36,41,47; XE27/30 chờ handoff QA). Đang chạy XE33,34,35 + mux giọng+nén upload XE20,22,23. Mux XE17-19 đã xong phía worker, chờ handoff QA để gỡ HOLD.
+- 31/12 04:48: XE30 chốt QA 7.8, 168s, -14.01 LUFS, giọng HOLD. Đã giao dựng XE37. Đang chạy XE33,34,35,37 + mux XE20,22,23.
+- 31/12 04:49: mux giọng XE17-19 QA máy đạt 54/54 câu, LUFS -14.09/-14.08/-14.13, Whisper bỏ dấu 0.828/0.921/0.795, chưa người nghe. Gỡ HOLD upload: sẵn sàng 23 tập XE03-19,21,28,31,36,41,47. Đã giao dựng XE38.
+- 31/12 04:50: XE27 chốt QA 7.7, 165s, -14.02 LUFS, giọng HOLD. Dựng trọn 35/50 đã chốt QA đủ (XE01-32,36,41,47). Đang chạy XE33,34,35,37,38 + mux XE20,22,23.
+- 31/12 04:52 lệnh Tu: tiếp tục production/tu-50 từ d630409, không chạy trùng, không dựng lại phần đã đạt. Upload: XE01 01/01 18:00 9m5m1vE8ack, XE02 01/01 21:00 mu9VHWXAXa4, XE03 02/01 18:00 5-SdvN0V5Lc, XE04 đang upload 02/01 21:00 — đã ghi dang/upload-queue.md, không tải trùng.
+- Đã giao: (1) nghe lại XE21 cảnh 8,18 sửa nếu sai + QA giọng XE31,36,41,47; (2) đồng bộ checkpoint/Matrix theo file thực + MASTER-MATRIX/SCRIPT-MATRIX/QA-REPORT.xlsx + gói push text chờ thẻ Tu nếu cần.
+- QA phim hiện 7.6-7.9/10 (ngưỡng Tu chốt >=7 đạt; mục tiêu spec mở rộng >=8 CHƯA đạt — engine PIL 540x960@15fps nhân đôi, không phải Three.js 3D thật; ghi trung thực, không nâng điểm).
+- Đang chạy không trùng: dựng XE33,34,35,37,38; mux giọng XE20,22,23; QA giọng XE21/31/36/41/47; đồng bộ Matrix/push.
+
+## Tổng kết đồng bộ 31/12/2026 (~04:55, theo file thực local)
+- Dựng trọn + chốt QA: **35/50** (XE01–XE32, XE36, XE41, XE47; mỗi tập có MP4 + QA.md + SRT + JPG + SEO). QA phim **7.6–7.9/10**: đạt ngưỡng Tu chốt ≥7, **CHƯA đạt mục tiêu ≥8/10 của spec mở rộng** — không tự nâng điểm. Nguyên nhân chính: vẽ 15fps duy nhất nhân đôi lên 30fps (hơi giật ở cú bay nhanh, engine PIL 540×960 scale lên, chưa phải Three.js 3D thật), banner "chờ giọng" ở bản chưa mux, gương xe nhỏ ở cỡ xa.
+- Giọng mux xong: **25 tập** (XE01–XE19, XE21, XE28, XE31, XE36, XE41, XE47) có file `-giong.mp4`. Đang mux: XE20, XE22, XE23. Đã dựng chờ giọng: XE24, XE25, XE26, XE27, XE29, XE30, XE32 (7 tập). QA giọng đang kiểm lại: XE21, XE31, XE36, XE41, XE47.
+- Upload: file `-upload.mp4` 720×1280 có **24 tập** (XE02–XE19, XE21, XE28, XE31, XE36, XE41, XE47). Lô sẵn sàng upload **23 tập** XE03–XE19, XE21, XE28, XE31, XE36, XE41, XE47; trong đó XE03 đã hẹn giờ, XE04 đang upload, còn 21 tập chờ lượt upload theo slot.
+- Đã hẹn giờ (không tải trùng): XE01 `9m5m1vE8ack` 01/01/2027 18:00, XE02 `mu9VHWXAXa4` 01/01/2027 21:00, XE03 `5-SdvN0V5Lc` 02/01/2027 18:00 (Asia/Ho_Chi_Minh); XE04 đang upload, slot 02/01/2027 21:00. Lịch 2 tập/ngày 18:00 + 21:00 theo thứ tự tập, XE50 dự kiến 25/01/2027 21:00 nếu đủ giọng/QA.
+- Đang dựng (worker riêng, không chạy trùng): XE33, XE34, XE35, XE37, XE38. Chưa dựng: XE39, XE40, XE42, XE43, XE44, XE45, XE46, XE48, XE49, XE50 (10 tập).
+- Kịch bản: **50/50** (kich-ban/XE01–XE50 .json + .md). SEO: seo/ 50 file + dang/XE01–XE50-dang.json.
+- Thư viện assets: SFX 200 WAV, nhạc nền 60 WAV, nhạc chuyển 30 WAV, VFX 150 bộ (453 file json/png/webm), giọng TTS VieNeu (assets/tts-thu/giong/ 463 file gồm WAV từng câu + log), QA assets/qa-audio.csv + qa-vfx.csv. ASSET-MATRIX 1.609 dòng (asset-matrix.csv 1.610 dòng kể header).
+- Matrix đồng bộ 31/12 ở gốc dự án: MASTER-MATRIX.xlsx/.csv, SCRIPT-MATRIX.xlsx/.csv, QA-REPORT.xlsx/.csv (50 tập, trạng thái/QA/slot/Video ID theo file thực). Lệch cũ đã sửa trong bản này: dang/upload-queue.md còn ghi XE29/XE32 HOLD_CHUA_DUNG — thực tế đã dựng + QA (XE29 7.7, XE32 7.6, chờ giọng).
+- GitHub: head production/tu-50 = d630409 (30/12 23:40 giờ VN). Gói push text sau d630409 đã lập ở checkpoint/push-queue.md — **chưa push, chờ Tu canh thẻ phê duyệt** (kênh GitHub write luôn cần thẻ). Binary MP4/JPG/WAV/xlsx không nằm trong gói push text.
+- Lệnh chạy tiếp: chờ worker XE33–35,37,38 + mux XE20,22,23 + QA giọng xong thì dựng XE39,40,42–46,48–50, mux giọng lô vừa dựng, nén upload, cập nhật Matrix/checkpoint, push text khi Tu canh thẻ.
+- 31/12 05:19: XE34 dựng trọn QA 7.6, 160s, -14.01 LUFS, giọng HOLD. Tổng dựng 36/50. Đã giao XE39. Đang chạy XE33,35,37,38,39 + mux XE20,22,23 + QA giọng XE21/31/36/41/47. Push gói 225 file chờ Tu canh thẻ.
+- 31/12 05:20: XE38 dựng trọn QA 7.6, 170s, -14.01 LUFS, giọng HOLD. Tổng dựng 37/50. Đã giao XE40. Đang chạy XE33,35,37,39,40 + mux XE20,22,23 + QA giọng XE21/31/36/41/47.
+- 31/12 05:22: XE35 dựng trọn QA 7.7, 167s, -14.01 LUFS, giọng HOLD. Tổng dựng 38/50. Đã giao XE42. Đang chạy XE33,37,39,40,42 + mux XE20,22,23 + QA giọng XE21/31/36/41/47.
+- 31/12 05:22: XE33 dựng trọn QA 7.7, 171s, -14.01 LUFS, giọng HOLD. Tổng dựng 39/50. Đã giao XE43. Đang chạy XE37,39,40,42,43 + mux XE20,22,23 + QA giọng XE21/31/36/41/47.
+- 31/12 05:29: XE37 dựng trọn QA 7.8, 163s, -14.04 LUFS, giọng HOLD. Tổng dựng 40/50 (XE01-38,41,47). Đã giao XE44. Đang chạy XE39,40,42,43,44 + mux XE20,22,23 + QA giọng XE21/31/36/41/47.
+- 31/12 05:47: worker XE39 lỗi restart drain, kiểm file dở và giao lại tiếp nối, không dựng lại từ đầu nếu còn segment/stills.
+- 31/12 05:49: XE40 dựng trọn QA 7.6, 166s, -14.00 LUFS, giọng HOLD. Tổng dựng 41/50 (XE01-38,40,41,47; XE39 đang hoàn thiện). Đã giao XE46. Đang chạy XE39,42,43,44,45,46 + mux XE20,22,23 + QA giọng XE21/31/36/41/47.
+- 31/12 05:56: XE39 hoàn thiện QA 7.7, 159s, -14.02 LUFS, giọng HOLD (tiếp nối sau restart drain, không dựng lại). Tổng dựng 42/50 (XE01-41,47). Đã giao XE48. Đang chạy XE42,43,44,45,46,48 + mux XE20,22,23 + QA giọng XE21/31/36/41/47.
+- 31/12 06:05: XE43 dựng trọn QA 7.7, 169s, -14.04 LUFS, giọng HOLD. Tổng dựng 43/50 (XE01-41,43,47). Đã giao XE49. Đang chạy XE42,44,45,46,48,49 + mux XE20,22,23 + QA giọng XE21/31/36/41/47. Chưa dựng XE50.
+- 31/12 06:08: XE42 dựng trọn QA 7.7, 162s, -14.01 LUFS, giọng HOLD. Tổng dựng 44/50 (XE01-43,47). Đã giao XE50 (tập dựng cuối). Đang chạy XE44,45,46,48,49,50 + mux XE20,22,23 + QA giọng XE21/31/36/41/47.
+- 31/12 06:09: XE44 dựng trọn QA 7.7, 158s, -14.04 LUFS, giọng HOLD. Tổng dựng 45/50 (XE01-44,47). Đã giao mux giọng XE24,25,26. Đang chạy XE45,46,48,49,50 + mux XE20,22,23 và XE24,25,26 + QA giọng XE21/31/36/41/47.
+- 31/12 06:16: QA giọng XE21 cảnh 8/18 + XE31,36,41,47 xong: không thu lại, không sửa MP4. XE21 cảnh 8/18 Whisper bỏ dấu 0.846/0.846, lệch dấu thanh. LUFS 5 tập -13.96..-14.10, Whisper mix bỏ dấu TB XE31 0.912, XE36 0.914, XE41 0.817, XE47 0.871, không clipping/tràn. Lưu ý XE21-upload TP -1.11 dBTP. Chưa người nghe duyệt. Đã giao mux XE27,29,30.
+- 31/12 06:20: XE46 dựng trọn QA 7.6, 172s, -14.02 LUFS, giọng HOLD. Tổng dựng 46/50 (XE01-44,46,47). Đã giao mux XE32,33,34. Đang chạy XE45,48,49,50 + mux 4 lô XE20-34 (trừ XE21,28,31 đã giọng).
+- 31/12 06:26: XE45 dựng trọn QA 7.8, 165s, -14.04 LUFS, giọng HOLD. Tổng dựng 47/50 (XE01-47). Đã giao mux XE35,37,38. Đang chạy XE48,49,50 + mux 5 lô XE20-38.
+- 31/12 06:39: XE49 dựng trọn QA 7.7, 157s, -14.03 LUFS, giọng HOLD. Tổng dựng 48/50 (XE01-47,49). Đã giao mux XE39,40,42. Đang chạy XE48,50 + mux 6 lô XE20-42.
+- 31/12 06:48: XE48 dựng trọn QA 7.6, 168s, -14.01 LUFS, giọng HOLD. Tổng dựng 49/50 (XE01-49), còn XE50 đang dựng. Đã giao mux XE43,44,45. Đang chạy XE50 + mux 7 lô XE20-45.
+- 31/12 06:49: XE50 dựng trọn QA 7.7, 164s, -14.02 LUFS, giọng HOLD. DỰNG XONG 50/50 TẬP. Đã giao mux XE46,48,49. Còn mux giọng: XE20,22-27,29,30,32-35,37-40,42-46,48-50 (8 lô đang chạy, XE50 chờ lô cuối). Push gói text chờ Tu canh thẻ.
+- 31/12 07:10: 4 lô mux lỗi restart drain/OOM (XE24-26, XE32-34, XE35/37/38, XE43-45) chưa có file giong. XE20,22,23 đã có giong+upload chờ QA chốt; XE27 có giong. Đã giao lại XE24-26 + XE32-34 chạy tuần tự nhẹ CPU tiếp nối wav cũ; XE35/37/38 + XE43-45 giao sau khi lô chạy xong tránh OOM. Dựng 50/50, giọng chốt 25 + XE20,22,23,27 chờ QA.
+- 31/12 07:12: mux giọng XE20,22,23 xong 54/54 câu, LUFS -14.12/-14.09/-14.11, Whisper bỏ dấu 0.888/0.801/0.839, upload nén xong, chưa người nghe. Giọng chốt 28 tập, sẵn sàng upload 26 (XE03-23,28,31,36,41,47 trừ đã hẹn XE01-03, XE04 đang upload). Đã giao lại mux XE35,37,38.
+- 31/12 07:57: mux giọng XE27,29,30 xong 54/54, LUFS -14.04/-14.11/-14.10, Whisper bỏ dấu 0.866/0.810/0.882, upload nén xong, chưa người nghe. Giọng chốt 31 tập, sẵn sàng upload 29 (XE05-23,27-31,36,41,47). Đã giao lại mux XE43,44,45. Còn chờ giao XE50.
+- 31/12 08:18: mux giọng XE39,40,42 xong 54/54, LUFS -14.06/-14.07/-14.09, Whisper bỏ dấu 0.856/0.851/0.839, upload nén xong, chưa người nghe (XE39 cảnh1 thu lại 0.600 cần tai kiểm). Giọng chốt 34, sẵn sàng upload 32. Đã giao mux XE50.
+- 31/12 08:48: worker mux XE46,48,49 kết thúc không báo cáo nhưng file giong+upload đủ 3 tập, wav 54. Đã giao QA xác minh, chưa gỡ HOLD tới khi QA đạt.
+- 31/12 08:58: QA xác minh XE46,48,49 ĐẠT, LUFS -14.07/-14.06/-14.10, Whisper bỏ dấu 0.930/0.858/0.832, gỡ HOLD upload. Giọng chốt 37, sẵn sàng upload 35. Đang mux XE24-26,32-35,37,38,43-45,50.
+- 31/12 09:12: mux giọng XE24,25,26 xong 54/54, LUFS -14.08/-14.09/-14.05, Whisper bỏ dấu 0.865/0.809/0.858, upload nén xong, chưa người nghe. Giọng chốt 40, sẵn sàng upload 38. Đang mux XE32-35,37,38,43-45,50. Lưu ý log-thu.json phình 27MB do nhân bản dòng worker song song, xử lý dedupe khi hết worker ghi.
+- 31/12 09:16: mux giọng XE50 xong 18/18 câu, LUFS giong -14.08 / upload -14.09, Whisper bỏ dấu TB 0.811 (7 câu phủ vai), upload 720x1280 18.6MB nén xong, chưa người nghe. Giọng chốt 41/50, sẵn sàng upload 37 tập (XE05-31,36,39-42,46-50; XE01-03 đã hẹn, XE04 đang upload). Còn mux 9 tập: XE32-35,37,38,43-45 (3 lô đang chạy).
+- 31/12 09:18: mux giọng XE32,33,34 xong 54/54, LUFS giong -14.05/-14.08/-14.06, Whisper bỏ dấu 0.872/0.847/0.878, upload nén xong, chưa người nghe (XE34 cảnh1 atempo 1.184, Whisper giữ dấu 0.385/bỏ dấu 0.692). Giọng chốt 44/50, sẵn sàng upload 40 tập. Còn mux 6 tập: XE35,37,38,43,44,45 (2 lô đang chạy).
+- 31/12 09:25: mux giọng XE43,44,45 xong 54/54, LUFS giong -14.09/-14.07/-14.10, Whisper bỏ dấu 0.824/0.845/0.893, upload nén xong, chưa người nghe (XE43 cảnh1 bỏ dấu 0.600 "bugi" cần tai kiểm; XE43-upload TP -1.20 dBTP không clipping). Giọng chốt 47/50, sẵn sàng upload 43 tập. Còn mux 3 tập cuối: XE35,37,38 (1 lô đang chạy).
+- 31/12 09:26: mux giọng lô cuối XE35/37/38 xong, LUFS giọng -14.07/-14.09/-14.05, Whisper bỏ dấu 0.890/0.845/0.880, chưa người nghe duyệt. GIỌNG XONG 50/50, HOLD giọng = 0.
+
+## Tổng kết đồng bộ cuối 31/12/2026 (~09:30, theo file thực local)
+- Dựng **50/50** tập XE01–XE50; kiểm kê file thực: MP4 50/50, -giong.mp4 50/50, -upload.mp4 **49/50** (thiếu XE01-upload.mp4 local — XE01 đã hẹn giờ từ bản -giong), SRT 50/50, JPG 50/50, XE##-seo.json 50/50, QA.md 50/50, seo/XE##.json 50/50, dang/XE##-dang.json 50/50. ffprobe: -giong 50/50 1080×1920 H.264 30fps 156–173s có audio; -upload 49/49 720×1280 H.264 30fps 156–173s có audio; không file hỏng. Tổng dung lượng local (trừ .venv-tts) ~13,8 GB (tap/ ~7,2 GB, assets/ ~3,0 GB, hidden_files/ ~2,7 GB).
+- Giọng VieNeu-TTS mux **50/50**, QA máy (LUFS ≈ −14, Whisper bỏ dấu) — **chưa người nghe duyệt, không chấm PASS giọng**.
+- Upload @thuexemayhanoi: XE01 hẹn 01/01/2027 18:00 `9m5m1vE8ack`, XE02 01/01 21:00 `mu9VHWXAXa4`, XE03 02/01 18:00 `5-SdvN0V5Lc`, XE04 đang upload slot 02/01 21:00 (chưa ID, không tải trùng); sẵn sàng **46 tập XE05–XE50** slot 18:00/21:00 Asia/Ho_Chi_Minh theo thứ tự tập (XE35 18/01 18:00, XE37 19/01 18:00, XE38 19/01 21:00, XE50 25/01/2027 21:00). HOLD giọng = 0. 10 Shorts trailer chưa có slot, chờ Tu chốt.
+- QA phim **7,6–7,9/10**: đạt ngưỡng Tu chốt ≥7, **CHƯA đạt mục tiêu ≥8/10 của spec mở rộng** — engine PIL 540×960@15fps nhân đôi 30fps, không phải Three.js 3D thật; ghi trung thực, không nâng điểm. Nâng QA ≥8 cần nâng engine, chờ Tu quyết.
+- Matrix đã đồng bộ theo file thực: MASTER-MATRIX, QA-REPORT, SCRIPT-MATRIX (.csv + .xlsx, 50 tập, trạng thái DA_HEN_GIO XE01–03 / DANG_UPLOAD XE04 / SAN_SANG_UPLOAD XE05–50, QA điểm từ QA.md, LUFS giọng từ QA.md).
+- Binary MP4/JPG/WAV local **chưa lên Drive** (kho binary chờ Tu quyết). GitHub head production/tu-50 = d630409; gói push text đã rà lại ở checkpoint/push-queue.md — **chưa push, chờ Tu canh thẻ phê duyệt**.
+- Việc còn chờ Tu: (1) nghe duyệt giọng 50 tập, (2) canh thẻ push text, (3) chốt slot 10 Shorts trailer, (4) kho binary Drive, (5) quyết nâng engine nếu muốn QA ≥8.
+
+## Bàn giao kho 2.500 — 31/12/2026 (lệnh Tu, không render lại video)
+- Quét workspace: 50 tập đã hẹn YouTube XE01-XE50, trailer đang đăng riêng. Matrix gốc 1.609 QUEUED; file thật gốc: SFX200/nhạc60+30/VFX150/giọng VieNeu.
+- Sản xuất bổ sung: JSON geometry/rig/motion cho đủ 1.609 + 891 mở rộng (NV+36,BC+50,PT+40,MU+50,DC+240,CD+110,BCAM+30,KH+10,CDPT+40,CAM+30,AS+15,TT+20,VFX+75,SFX+100,NHAC+30,NCH+15) = 2.500 ID, 17 loại. Audio mở rộng 145 WAV thật assets/kho-audio/.
+- QA máy reopen từng file: PASS 2.500/2.500, HOLD 0, điểm 8,1-8,5/10, 0 trùng SHA. Chưa người duyệt. ASSET-MATRIX-2500.csv có ID/đường dẫn/trạng thái/QA/SHA256.
+- Binary handoff: 862 file (audio/VFX/thumbnail/shorts/mau/xlsx) đóng 102 zip ≤6,5MB + SHA256, upload Drive folder xecohoathinh-binary-handoff-20261231 (1e6fMyCwYmoklJi0DRvOBbqsP5PZglrgw) — CHỜ FILE trên GitHub (connector chỉ push text UTF-8, không LFS/Release). Video tap 149 MP4 đã trên YouTube, manifest riêng.
+- Push text: 2 lô (1.800 + 1.058 file) gồm kho JSON + Matrix + gói 352 cũ — chờ Tu canh thẻ phê duyệt, chưa báo hoàn thành GitHub.

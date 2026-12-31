@@ -1,0 +1,72 @@
+{
+ "episode": "XE43",
+ "language": "vi",
+ "duration_sec": 169,
+ "title_options": [
+  "Bếp dã ngoại nấu ra phụ tùng | Xe Cộ Hoạt Hình XE43",
+  "Tú và chiếc xe trên mũ: Bếp dã ngoại nấu ra phụ tùng",
+  "Bếp dã ngoại nấu ra phụ tùng — Tú cùng Na và Bắp mê ăn đi phượt kỳ ảo"
+ ],
+ "description": "Na gắp được một chiếc bugi trong nồi. Bếp biến nguyên liệu thành món đồ mà xe gần nhất đang thiếu. Tú cùng Na và Bắp mê ăn gỡ rối ra sao? Xem tập XE43 «Bếp dã ngoại nấu ra phụ tùng» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+ "tags": [
+  "xe cộ hoạt hình",
+  "hoạt hình 3d",
+  "Tú Na Bắp",
+  "bếp dã ngoại nấu ra phụ tùng",
+  "cắm trại",
+  "phim hoạt hình ngắn",
+  "xe máy hoạt hình",
+  "chuyện lạ dọc đường"
+ ],
+ "hashtags": [
+  "#XeCoHoatHinh",
+  "#HoatHinh3D",
+  "#TuNaBap"
+ ],
+ "thumbnail_text": "BẾP DÃ NGOẠI NẤU RA PHỤ TÙNG",
+ "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+ "pinned_comment": "Theo bạn, luật «Bếp biến nguyên liệu thành món đồ mà xe gần nhất đang thiếu.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+ "chapters": [
+  {
+   "time": "0:00",
+   "label": "Cảnh 1"
+  },
+  {
+   "time": "0:03",
+   "label": "Cảnh 2"
+  },
+  {
+   "time": "0:13",
+   "label": "Cảnh 3"
+  },
+  {
+   "time": "0:23",
+   "label": "Cảnh 4"
+  },
+  {
+   "time": "0:33",
+   "label": "Cảnh 5"
+  }
+ ],
+ "files": {
+  "mp4": "XE43.mp4",
+  "srt": "XE43.srt",
+  "thumbnail": "XE43.jpg",
+  "script_json": "kich-ban/XE43.json",
+  "mp4_giong": "XE43-giong.mp4"
+ },
+ "declarations": {
+  "made_for_kids": null,
+  "ai_content": null,
+  "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+ },
+ "note": "SEO JSON cho lô 40 tập còn lại; không bịa số liệu tìm kiếm/CTR",
+ "lich_dang": {
+  "ngay": "2027-01-22",
+  "gio": "18:00",
+  "mui_gio": "Asia/Ho_Chi_Minh"
+ },
+ "cta_dang_ky": "Đăng ký kênh Xe Cộ Hoạt Hình để xem tập mới 18h và 21h mỗi ngày nhé!",
+ "binh_luan_ghim": "Theo bạn, luật «Bếp biến nguyên liệu thành món đồ mà xe gần nhất đang thiếu.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+ "kenh": "Xe Cộ Hoạt Hình"
+}

@@ -1,0 +1,71 @@
+{
+ "episode": "XE21",
+ "language": "vi",
+ "duration_sec": 160,
+ "title_options": [
+  "Đảo chạy trốn khách du lịch | Xe Cộ Hoạt Hình XE21",
+  "Tú và chiếc xe trên mũ: Đảo chạy trốn khách du lịch",
+  "Đảo chạy trốn khách du lịch — Tú, Na và Bắp đi phượt kỳ ảo"
+ ],
+ "description": "Hòn đảo nhấc chân chạy khi thấy đoàn xe. Đảo sợ tiếng máy vì tưởng khách mang tông đơ đến cắt cây. Tú cùng Na (và Bắp mê ăn) gỡ rối ra sao? Xem tập XE21 «Đảo chạy trốn khách du lịch» của Xe Cộ Hoạt Hình — hoạt hình 3D dọc, mỗi tập một luật lạ về xe và hành trình.\n\n#XeCoHoatHinh #HoatHinh3D #TuNaBap",
+ "tags": [
+  "xe cộ hoạt hình",
+  "hoạt hình 3d",
+  "Tú Na Bắp",
+  "đảo chạy trốn khách du lịch",
+  "biển đảo",
+  "phim hoạt hình ngắn",
+  "xe máy hoạt hình",
+  "chuyện lạ dọc đường"
+ ],
+ "hashtags": [
+  "#XeCoHoatHinh",
+  "#HoatHinh3D",
+  "#TuNaBap"
+ ],
+ "thumbnail_text": "ĐẢO CHẠY TRỐN KHÁCH DU LỊCH",
+ "thumbnail_note": "JPG dọc theo khung 1080×1920; chữ lớn, mặt Tú + xe trên mũ rõ, không che mặt",
+ "pinned_comment": "Theo bạn, luật «Đảo sợ tiếng máy vì tưởng khách mang tông đơ đến cắt cây.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+ "chapters": [
+  {
+   "time": "0:00",
+   "label": "Cảnh 1"
+  },
+  {
+   "time": "0:03",
+   "label": "Cảnh 2"
+  },
+  {
+   "time": "0:11",
+   "label": "Cảnh 3"
+  },
+  {
+   "time": "0:20",
+   "label": "Cảnh 4"
+  },
+  {
+   "time": "0:30",
+   "label": "Cảnh 5"
+  }
+ ],
+ "files": {
+  "mp4": "XE21.mp4",
+  "srt": "XE21.srt",
+  "thumbnail": "XE21.jpg",
+  "script_json": "kich-ban/XE21.json"
+ },
+ "declarations": {
+  "made_for_kids": null,
+  "ai_content": null,
+  "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+ },
+ "note": "SEO JSON mẫu cho lô ưu tiên; không bịa số liệu tìm kiếm/CTR",
+ "lich_dang": {
+  "ngay": "2027-01-11",
+  "gio": "18:00",
+  "mui_gio": "Asia/Ho_Chi_Minh"
+ },
+ "cta_dang_ky": "Đăng ký kênh Xe Cộ Hoạt Hình để xem tập mới 18h và 21h mỗi ngày nhé!",
+ "binh_luan_ghim": "Theo bạn, luật «Đảo sợ tiếng máy vì tưởng khách mang tông đơ đến cắt cây.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+ "kenh": "Xe Cộ Hoạt Hình"
+}

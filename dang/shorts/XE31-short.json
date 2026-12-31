@@ -1,0 +1,91 @@
+{
+ "episode": "XE31",
+ "type": "shorts_trailer",
+ "language": "vi",
+ "title": "Vá lốp trên Mặt Trăng | Xe Cộ Hoạt Hình #Shorts",
+ "description": "Vá lốp trên Mặt Trăng — đoạn hài nhất của tập XE31! Xem trọn tập XE31 trên kênh Xe Cộ Hoạt Hình và đăng ký kênh để không lỡ tập mới nhé!\n\n#Shorts #XeCoHoatHinh #HoatHinh3D #TuNaBap",
+ "hashtags": [
+  "#Shorts",
+  "#XeCoHoatHinh",
+  "#HoatHinh3D",
+  "#TuNaBap"
+ ],
+ "tags": [
+  "xe cộ hoạt hình",
+  "hoạt hình 3d",
+  "Tú Na Bắp",
+  "vá lốp trên mặt trăng",
+  "phượt vũ trụ",
+  "phim hoạt hình ngắn",
+  "xe máy hoạt hình",
+  "chuyện lạ dọc đường",
+  "shorts",
+  "trailer"
+ ],
+ "related_tap_dai": {
+  "episode": "XE31",
+  "title": "Vá lốp trên Mặt Trăng | Xe Cộ Hoạt Hình XE31",
+  "file": "tap/XE31/XE31-giong.mp4",
+  "note": "Gắn video liên quan (related video) tới tập dài này khi đăng Short"
+ },
+ "pinned_comment": "Theo bạn, luật «Ở đây lỗ thủng có thể bóc ra như miếng dán.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+ "cta": "Xem trọn tập trên kênh Xe Cộ Hoạt Hình — đăng ký nhé!",
+ "declarations": {
+  "made_for_kids": null,
+  "ai_content": null,
+  "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+ },
+ "segments": [
+  {
+   "role": "hook",
+   "cues": [
+    1,
+    2
+   ],
+   "source_start": 0.0,
+   "source_end": 11.0
+  },
+  {
+   "role": "hai1",
+   "cues": [
+    6,
+    6
+   ],
+   "source_start": 39.0,
+   "source_end": 49.0
+  },
+  {
+   "role": "hai2",
+   "cues": [
+    10,
+    10
+   ],
+   "source_start": 78.0,
+   "source_end": 87.0
+  },
+  {
+   "role": "chot",
+   "cues": [
+    12,
+    12
+   ],
+   "source_start": 97.0,
+   "source_end": 106.0
+  },
+  {
+   "role": "the_cuoi",
+   "duration": 3.0,
+   "text": "Xem trọn tập trên kênh Xe Cộ Hoạt Hình — đăng ký nhé!"
+  }
+ ],
+ "duration_sec": 42.0,
+ "loudness_lufs": -14.3,
+ "true_peak_dbtp": -1.46,
+ "files": {
+  "mp4": "XE31-short.mp4",
+  "srt": "XE31-short.srt",
+  "thumbnail": "XE31-short.jpg",
+  "json": "XE31-short.json"
+ },
+ "source": "tap/XE31/XE31-giong.mp4"
+}

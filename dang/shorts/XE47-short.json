@@ -1,0 +1,91 @@
+{
+ "episode": "XE47",
+ "type": "shorts_trailer",
+ "language": "vi",
+ "title": "Hộ chiếu cho bánh trước | Xe Cộ Hoạt Hình #Shorts",
+ "description": "Hộ chiếu cho bánh trước — đoạn hài nhất của tập XE47! Xem trọn tập XE47 trên kênh Xe Cộ Hoạt Hình và đăng ký kênh để không lỡ tập mới nhé!\n\n#Shorts #XeCoHoatHinh #HoatHinh3D #TuNaBap",
+ "hashtags": [
+  "#Shorts",
+  "#XeCoHoatHinh",
+  "#HoatHinh3D",
+  "#TuNaBap"
+ ],
+ "tags": [
+  "xe cộ hoạt hình",
+  "hoạt hình 3d",
+  "Tú Na Bắp",
+  "hộ chiếu cho bánh trước",
+  "du lịch kỳ ảo",
+  "phim hoạt hình ngắn",
+  "xe máy hoạt hình",
+  "chuyện lạ dọc đường",
+  "shorts",
+  "trailer"
+ ],
+ "related_tap_dai": {
+  "episode": "XE47",
+  "title": "Hộ chiếu cho bánh trước | Xe Cộ Hoạt Hình XE47",
+  "file": "tap/XE47/XE47-giong.mp4",
+  "note": "Gắn video liên quan (related video) tới tập dài này khi đăng Short"
+ },
+ "pinned_comment": "Theo bạn, luật «Mỗi bánh phải có ảnh chân dung trùng từng rãnh lốp.» còn gây rắc rối gì nữa? Kể Tú nghe với!",
+ "cta": "Xem trọn tập trên kênh Xe Cộ Hoạt Hình — đăng ký nhé!",
+ "declarations": {
+  "made_for_kids": null,
+  "ai_content": null,
+  "note": "Chưa tự khai — chờ quyết định của Tu khi đăng"
+ },
+ "segments": [
+  {
+   "role": "hook",
+   "cues": [
+    1,
+    2
+   ],
+   "source_start": 0.0,
+   "source_end": 11.0
+  },
+  {
+   "role": "hai1",
+   "cues": [
+    6,
+    6
+   ],
+   "source_start": 39.0,
+   "source_end": 49.0
+  },
+  {
+   "role": "hai2",
+   "cues": [
+    8,
+    8
+   ],
+   "source_start": 58.0,
+   "source_end": 68.0
+  },
+  {
+   "role": "chot",
+   "cues": [
+    14,
+    14
+   ],
+   "source_start": 115.0,
+   "source_end": 125.0
+  },
+  {
+   "role": "the_cuoi",
+   "duration": 3.0,
+   "text": "Xem trọn tập trên kênh Xe Cộ Hoạt Hình — đăng ký nhé!"
+  }
+ ],
+ "duration_sec": 44.0,
+ "loudness_lufs": -14.54,
+ "true_peak_dbtp": -1.49,
+ "files": {
+  "mp4": "XE47-short.mp4",
+  "srt": "XE47-short.srt",
+  "thumbnail": "XE47-short.jpg",
+  "json": "XE47-short.json"
+ },
+ "source": "tap/XE47/XE47-giong.mp4"
+}

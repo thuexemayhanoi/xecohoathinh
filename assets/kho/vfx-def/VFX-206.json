@@ -1,0 +1,347 @@
+{
+ "animation": {
+  "duration_s": 2.1,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.304,
+     0.179,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.42
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.203,
+     0.227,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.84
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.117,
+     0.12,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 1.26
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.313,
+     0.087,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.68
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 2.1
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 53,
+  "shot": "trung"
+ },
+ "category": "VFX",
+ "description": "Tài sản mở rộng cho tập tương lai chủ đề ga tàu: tuyết giấy kích hoạt luật, phong cách Blocky 3D bo góc, dùng lại được nhiều tập, không trùng 1.609 gốc",
+ "episode": "CHUNG",
+ "id": "VFX-206",
+ "license": "Tự tạo nội bộ dự án",
+ "lighting": {
+  "fill_ratio": 0.3,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Tuyết giấy kích hoạt luật — ga tàu (mở rộng 56)",
+ "palette": [
+  "#2EC4B6",
+  "#FFBF69",
+  "#FFFFFF",
+  "#011627",
+  "#E71D36"
+ ],
+ "parts": [
+  {
+   "color": "#2EC4B6",
+   "corner_radius": 0.084,
+   "material": "fabric",
+   "name": "phan-1",
+   "pos": [
+    0.012,
+    0.766,
+    -0.017
+   ],
+   "rot_deg": [
+    0,
+    -13.5,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.994,
+    1.215,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFBF69",
+   "corner_radius": 0.125,
+   "material": "glossy",
+   "name": "phan-2",
+   "pos": [
+    -0.557,
+    0.414,
+    -0.024
+   ],
+   "rot_deg": [
+    0,
+    -2.3,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.38,
+    0.76,
+    0.4
+   ]
+  },
+  {
+   "color": "#FFFFFF",
+   "corner_radius": 0.103,
+   "material": "matte",
+   "name": "phan-3",
+   "pos": [
+    0.542,
+    0.424,
+    -0.022
+   ],
+   "rot_deg": [
+    0,
+    -14.8,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.315,
+    0.631,
+    0.4
+   ]
+  },
+  {
+   "color": "#011627",
+   "corner_radius": 0.043,
+   "material": "fabric",
+   "name": "phan-4",
+   "pos": [
+    -0.056,
+    1.532,
+    -0.008
+   ],
+   "rot_deg": [
+    0,
+    11.5,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.623,
+    0.311,
+    0.5
+   ]
+  },
+  {
+   "color": "#E71D36",
+   "corner_radius": 0.137,
+   "material": "wood",
+   "name": "phan-5",
+   "pos": [
+    -0.022,
+    0.17,
+    0.026
+   ],
+   "rot_deg": [
+    0,
+    4.6,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.302,
+    0.217,
+    0.8
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới code CPU 31/12/2026",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

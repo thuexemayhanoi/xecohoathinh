@@ -1,0 +1,353 @@
+{
+ "animation": {
+  "duration_s": 0.87,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.238,
+     0.13,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.174
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.177,
+     0.175,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.348
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.286,
+     0.043,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.522
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.449,
+     0.125,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 0.696
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 0.87
+   }
+  ],
+  "loop": false
+ },
+ "binary_file": "assets/vfx/VFX-134_vfx-hieu-ung-rac-roi-tang-cap-quanh-so-8-do-ruc-tren-bien-xe.png",
+ "binary_files": [
+  "assets/vfx/VFX-134_vfx-hieu-ung-rac-roi-tang-cap-quanh-so-8-do-ruc-tren-bien-xe.png",
+  "assets/vfx/VFX-134_vfx-hieu-ung-rac-roi-tang-cap-quanh-so-8-do-ruc-tren-bien-xe.webm",
+  "assets/vfx/VFX-134_vfx-hieu-ung-rac-roi-tang-cap-quanh-so-8-do-ruc-tren-bien-xe.json"
+ ],
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 61,
+  "shot": "orbit"
+ },
+ "category": "VFX",
+ "description": "«Đốt lửa bằng biển số»: phóng to/nhân bản/rung lắc đẩy cao trào; phong cách blocky tươi sáng, không che mặt Tú/phụ đề",
+ "episode": "XE45",
+ "id": "VFX-134",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.38,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "VFX hiệu ứng rắc rối tăng cấp quanh số 8 đỏ rực trên biển xe (XE45)",
+ "palette": [
+  "#A8DADC",
+  "#457B9D",
+  "#F1FAEE",
+  "#1D3557",
+  "#E63946"
+ ],
+ "parts": [
+  {
+   "color": "#A8DADC",
+   "corner_radius": 0.096,
+   "material": "fabric",
+   "name": "phan-1",
+   "pos": [
+    -0.007,
+    0.756,
+    0.047
+   ],
+   "rot_deg": [
+    0,
+    3.6,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.958,
+    1.17,
+    0.6
+   ]
+  },
+  {
+   "color": "#457B9D",
+   "corner_radius": 0.114,
+   "material": "glossy",
+   "name": "phan-2",
+   "pos": [
+    -0.588,
+    0.427,
+    -0.029
+   ],
+   "rot_deg": [
+    0,
+    8.2,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.337,
+    0.674,
+    0.4
+   ]
+  },
+  {
+   "color": "#F1FAEE",
+   "corner_radius": 0.06,
+   "material": "glossy",
+   "name": "phan-3",
+   "pos": [
+    0.577,
+    0.456,
+    -0.019
+   ],
+   "rot_deg": [
+    0,
+    3.3,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.358,
+    0.715,
+    0.4
+   ]
+  },
+  {
+   "color": "#1D3557",
+   "corner_radius": 0.097,
+   "material": "matte",
+   "name": "phan-4",
+   "pos": [
+    -0.045,
+    1.512,
+    0.05
+   ],
+   "rot_deg": [
+    0,
+    4.5,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.634,
+    0.317,
+    0.5
+   ]
+  },
+  {
+   "color": "#E63946",
+   "corner_radius": 0.045,
+   "material": "glossy",
+   "name": "phan-5",
+   "pos": [
+    -0.02,
+    0.215,
+    -0.017
+   ],
+   "rot_deg": [
+    0,
+    -10.9,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.14,
+    0.19,
+    0.8
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Kế thừa kỹ thuật VFX xalo2097 (chỉ đọc nguồn, sao chép sang) + tạo mới theo tập",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

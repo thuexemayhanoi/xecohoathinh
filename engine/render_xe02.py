@@ -546,9 +546,9 @@ class Stage:
             self.poly([(x0, top + 62), (x0 + (w + 68) / 7, top + 62),
                        (x0 + (w + 68) / 7 - 16, top), (x0 + 16, top)], col)
             self.el(x0 + 6, top + 52, x0 + (w + 68) / 7 - 6, top + 86, col)
-        self.rr(cx - 118, top - 64, cx + 118, top - 6, 16,
+        self.rr(cx - 102, top - 64, cx + 102, top - 6, 16,
                 (232, 64, 120, 255), (255, 255, 255, 255), 4)
-        self.text(cx, top - 35, "QUÁN BÁNH", 36)
+        self.text(cx, top - 35, "QUÁN BÁNH", 32)
         # khay banh tren quay
         for i in range(4):
             bx = cx - w * 0.36 + i * w * 0.24
@@ -558,9 +558,9 @@ class Stage:
             self.el(bx - 10, by - 38, bx + 10, by - 16,
                     [(232, 64, 64), (255, 110, 160), (120, 200, 90),
                      (255, 176, 0)][i] + (255,), OUTLINE, 2)
-        self.rr(cx - 92, gy - 140, cx + 92, gy - 84, 10,
+        self.rr(cx - 80, gy - 140, cx + 80, gy - 84, 10,
                 (255, 240, 205, 255), OUTLINE, 3)
-        self.text(cx, gy - 112, "BÁNH NÓNG", 28, (160, 84, 30, 255))
+        self.text(cx, gy - 112, "BÁNH NÓNG", 24, (160, 84, 30, 255))
 
     def sign_post(self, cx, gy, left_txt="NHÀ", right_txt="QUÁN BÁNH"):
         self.rr(cx - 12, gy - 300, cx + 12, gy, 7, (120, 78, 52, 255), OUTLINE, 3)
@@ -689,8 +689,8 @@ def draw_frame(t, overlay=True):
         st.tu(360, gy, 470, expr="tit", pose="plead", blink=0, look=0.0,
               squash=1.0 - 0.02 * math.sin(t * 6))
         st.ear_lamps(360, gy, 470, t, left=1, right=1, rate=1.9)
-        st.thought(168, 540, "NHÀ NHÀ NHÀ!", 29, tail_to=(286, 640))
-        st.thought(562, 540, "BÁNH…", 34, tail_to=(440, 640))
+        st.thought(192, 540, "NHÀ NHÀ NHÀ!", 28, tail_to=(286, 640))
+        st.thought(540, 540, "BÁNH…", 34, tail_to=(440, 640))
         # bung reo
         for i in range(3):
             k = (t * 1.8 + i / 3) % 1.0
@@ -732,14 +732,12 @@ def draw_frame(t, overlay=True):
         st.badge(360, 414, "MỘT BÊN NHÀ, MỘT BÊN BÁNH!", 39, (232, 64, 64, 255),
                  pop=abs(math.sin(t * 3.8)) * 0.7)
     elif sn == 9:
-        st.stall(556, gy, 288, t)
-        st.co(556, gy - 188, 312, expr="ngac", pose="point_l",
+        st.stall(592, gy, 232, t)
+        st.co(428, gy, 404, expr="ngac", pose="point_l",
               blink=blink_at(t, 0.3), look=-1.0)
-        st.tu(238, gy, 452, expr="lo", pose="plead", blink=blink_at(t), look=1.0)
-        st.ear_lamps(238, gy, 452, t, left=1, right=1, rate=2.0)
-        st.person("na", 88, gy, 368, expr="ngac", pose="hold",
-                  blink=blink_at(t, 0.2), look=1.0)
-        st.bubble(430, 470, "MUỐN MUA CHỊU NỮA HẢ?", 26, tail=(512, 548))
+        st.tu(226, gy, 452, expr="lo", pose="plead", blink=blink_at(t), look=1.0)
+        st.ear_lamps(226, gy, 452, t, left=1, right=1, rate=2.0)
+        st.bubble(430, 470, "MUỐN MUA CHỊU NỮA HẢ?", 26, tail=(438, 560))
         st.badge(360, 414, "CẢ NGÕ NHÌN TAI TÚ!", 40, (232, 96, 140, 255),
                  pop=abs(math.sin(t * 3.4)) * 0.6)
     elif sn == 10:
@@ -807,8 +805,8 @@ def draw_frame(t, overlay=True):
         st.music_notes(560, 640, t, n=3)
     elif sn == 15:
         # doan ba nguoi di thang, xi nhan deu nhu nhac
-        trio = [("na", 150, 404, "point"), ("tu", 360, 442, "run"),
-                ("bap", 566, 412, "hug")]
+        trio = [("na", 142, 396, "point"), ("tu", 352, 434, "run"),
+                ("bap", 554, 404, "hug")]
         for kind, gx, hh, pose in trio:
             bob = abs(math.sin(t * 7 + gx * 0.02)) * 12
             leg = math.sin(t * 8 + gx * 0.02) * 0.9
@@ -1249,16 +1247,15 @@ def write_srt(path):
 
 
 def make_thumbnail(path):
-    st = Stage(_bg("ngaba", 0))
+    st = Stage(_bg("ngo", 0))
     st.clouds(1.6)
     st.tu(336, 1052, 452, expr="ngac", pose="wide", blink=0, look=0.0)
     st.ear_lamps(336, 1052, 452, 1.6, left=1, right=1, rate=1.5)
     st.person("na", 122, 1052, 362, expr="ngac", pose="point", blink=0, look=1.0)
-    st.stall(612, 1056, 204, 1.6)
+    st.stall(594, 1056, 200, 1.6)
     st.glow_arrow(204, 652, 132, 652, 1.6, col=(13, 178, 160, 255))
     st.glow_arrow(472, 652, 536, 652, 1.6, col=(232, 130, 30, 255))
     st.badge(168, 588, "NHÀ", 30, (13, 148, 138, 255))
-    st.badge(548, 588, "BÁNH", 30, (232, 130, 30, 255))
     img = st.img.convert("RGB").resize((1080, 1920), Image.LANCZOS)
     d = ImageDraw.Draw(img, "RGBA")
     d.rounded_rectangle([36, 40, 1044, 420], radius=44, fill=(16, 20, 34, 255),
