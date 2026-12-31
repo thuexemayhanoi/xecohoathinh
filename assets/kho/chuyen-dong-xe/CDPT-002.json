@@ -1,0 +1,392 @@
+{
+ "animation": {
+  "duration_s": 1.43,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.436,
+     0.116,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.286
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.202,
+     0.271,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.572
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.229,
+     0.12,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.858
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.462,
+     0.096,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.144
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.43
+   }
+  ],
+  "loop": true
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 54,
+  "shot": "pov"
+ },
+ "category": "Chuyển động phương tiện",
+ "description": "Chuyển động tăng ga vọt lên cho xe thật của Tú trong «Xi nhan mọc trên tai», gắn quán bánh đầu ngõ; bánh quay đúng chiều, điểm tiếp đất không trượt",
+ "episode": "XE02",
+ "id": "CDPT-002",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.36,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Xe thật của tú tăng ga vọt lên tại ngõ nhỏ phố cổ (XE02)",
+ "palette": [
+  "#FFC8DD",
+  "#FFAFCC",
+  "#BDE0FE",
+  "#A2D2FF",
+  "#6D6875"
+ ],
+ "parts": [
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.132,
+   "material": "glass",
+   "name": "phan-1",
+   "pos": [
+    0.049,
+    0.765,
+    0.025
+   ],
+   "rot_deg": [
+    0,
+    3.1,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.847,
+    1.035,
+    0.6
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.081,
+   "material": "metal",
+   "name": "phan-2",
+   "pos": [
+    -0.518,
+    0.453,
+    0.042
+   ],
+   "rot_deg": [
+    0,
+    10.7,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.317,
+    0.634,
+    0.4
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.128,
+   "material": "wood",
+   "name": "phan-3",
+   "pos": [
+    0.586,
+    0.468,
+    -0.023
+   ],
+   "rot_deg": [
+    0,
+    7.8,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.368,
+    0.736,
+    0.4
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.075,
+   "material": "wood",
+   "name": "phan-4",
+   "pos": [
+    -0.031,
+    1.451,
+    -0.011
+   ],
+   "rot_deg": [
+    0,
+    -17.5,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.784,
+    0.392,
+    0.5
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.136,
+   "material": "matte",
+   "name": "phan-5",
+   "pos": [
+    0.032,
+    0.133,
+    -0.034
+   ],
+   "rot_deg": [
+    0,
+    13.8,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.075,
+    0.179,
+    0.8
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "body",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "wheel.F",
+    "parent": "body",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "wheel.R",
+    "parent": "wheel.F",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "steer",
+    "parent": "wheel.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "suspension.F",
+    "parent": "steer",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "suspension.R",
+    "parent": "suspension.F",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "mirror.L",
+    "parent": "suspension.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "mirror.R",
+    "parent": "mirror.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "seat",
+    "parent": "mirror.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới; nguyên lý rig xe tham khảo bi-video (chỉ đọc)",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

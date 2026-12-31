@@ -1,0 +1,457 @@
+{
+ "animation": {
+  "duration_s": 0.71,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.451,
+     0.024,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.142
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.129,
+     0.201,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.284
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.097,
+     0.092,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.426
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.472,
+     0.094,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 0.568
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 0.71
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 42,
+  "shot": "trung"
+ },
+ "category": "Bối cảnh",
+ "description": "Khu vực phụ của Cửa khẩu tí hon dùng cho đoạn gỡ rối và cú hài cuối «Hộ chiếu cho bánh trước», chi tiết khác góc mở màn để tránh lặp hình",
+ "episode": "XE47",
+ "id": "BC-094",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.33,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Bàn mực lăn bánh chụp vân — góc gỡ/chốt XE47",
+ "palette": [
+  "#2EC4B6",
+  "#FFBF69",
+  "#FFFFFF",
+  "#011627",
+  "#E71D36"
+ ],
+ "parts": [
+  {
+   "color": "#2EC4B6",
+   "corner_radius": 0.111,
+   "material": "matte",
+   "name": "nen-dat",
+   "pos": [
+    0.053,
+    0.068,
+    -0.024
+   ],
+   "rot_deg": [
+    0,
+    3.2,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    2.53,
+    0.156,
+    1.6
+   ]
+  },
+  {
+   "color": "#FFBF69",
+   "corner_radius": 0.136,
+   "material": "metal",
+   "name": "tuong/nen",
+   "pos": [
+    -0.046,
+    1.266,
+    -0.668
+   ],
+   "rot_deg": [
+    0,
+    -6.2,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    2.528,
+    2.236,
+    0.18
+   ]
+  },
+  {
+   "color": "#FFFFFF",
+   "corner_radius": 0.128,
+   "material": "wood",
+   "name": "mai",
+   "pos": [
+    -0.021,
+    2.493,
+    -0.578
+   ],
+   "rot_deg": [
+    0,
+    10.8,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    3.001,
+    0.322,
+    0.9
+   ]
+  },
+  {
+   "color": "#011627",
+   "corner_radius": 0.053,
+   "material": "fabric",
+   "name": "cua",
+   "pos": [
+    -0.677,
+    0.834,
+    -0.535
+   ],
+   "rot_deg": [
+    0,
+    -5.7,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.514,
+    1.402,
+    0.1
+   ]
+  },
+  {
+   "color": "#E71D36",
+   "corner_radius": 0.088,
+   "material": "glossy",
+   "name": "cua-so",
+   "pos": [
+    0.701,
+    1.457,
+    -0.566
+   ],
+   "rot_deg": [
+    0,
+    13.7,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.73,
+    0.73,
+    0.1
+   ]
+  },
+  {
+   "color": "#2EC4B6",
+   "corner_radius": 0.096,
+   "material": "matte",
+   "name": "cay/cot",
+   "pos": [
+    1.048,
+    0.728,
+    -0.182
+   ],
+   "rot_deg": [
+    0,
+    -5.6,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.193,
+    1.605,
+    0.18
+   ]
+  },
+  {
+   "color": "#FFBF69",
+   "corner_radius": 0.131,
+   "material": "fabric",
+   "name": "den",
+   "pos": [
+    -1.003,
+    2.02,
+    -0.275
+   ],
+   "rot_deg": [
+    0,
+    -14.6,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.215,
+    0.215,
+    0.24
+   ]
+  },
+  {
+   "color": "#FFFFFF",
+   "corner_radius": 0.054,
+   "material": "glossy",
+   "name": "bien",
+   "pos": [
+    -0.029,
+    2.014,
+    -0.472
+   ],
+   "rot_deg": [
+    0,
+    11.2,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    1.302,
+    0.347,
+    0.08
+   ]
+  },
+  {
+   "color": "#011627",
+   "corner_radius": 0.046,
+   "material": "metal",
+   "name": "vat-the-chinh",
+   "pos": [
+    0.015,
+    0.774,
+    0.067
+   ],
+   "rot_deg": [
+    0,
+    -15.7,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.824,
+    0.927,
+    0.6
+   ]
+  },
+  {
+   "color": "#E71D36",
+   "corner_radius": 0.099,
+   "material": "fabric",
+   "name": "lop-truoc",
+   "pos": [
+    0.017,
+    0.285,
+    0.749
+   ],
+   "rot_deg": [
+    0,
+    -11.5,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    2.749,
+    0.529,
+    0.15
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới theo đề cương XE47",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

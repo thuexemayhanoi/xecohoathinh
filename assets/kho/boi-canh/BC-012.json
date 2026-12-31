@@ -1,0 +1,457 @@
+{
+ "animation": {
+  "duration_s": 1.49,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.331,
+     0.125,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.298
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.171,
+     0.047,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.596
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.164,
+     0.331,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.894
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.352,
+     0.025,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.192
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.49
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 50,
+  "shot": "pov"
+ },
+ "category": "Bối cảnh",
+ "description": "Khu vực phụ của Quầy thuê xe Nguyễn Tú dùng cho đoạn gỡ rối và cú hài cuối «Khách thuê xe là một cái bóng», chi tiết khác góc mở màn để tránh lặp hình",
+ "episode": "XE06",
+ "id": "BC-012",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.39,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Vùng bóng gà giữa phố nắng — góc gỡ/chốt XE06",
+ "palette": [
+  "#FFC8DD",
+  "#FFAFCC",
+  "#BDE0FE",
+  "#A2D2FF",
+  "#6D6875"
+ ],
+ "parts": [
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.096,
+   "material": "glossy",
+   "name": "nen-dat",
+   "pos": [
+    0.02,
+    0.084,
+    0.001
+   ],
+   "rot_deg": [
+    0,
+    7.3,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    2.824,
+    0.174,
+    1.6
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.138,
+   "material": "glossy",
+   "name": "tuong/nen",
+   "pos": [
+    0.035,
+    1.298,
+    -0.721
+   ],
+   "rot_deg": [
+    0,
+    9.2,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    2.83,
+    2.504,
+    0.18
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.079,
+   "material": "metal",
+   "name": "mai",
+   "pos": [
+    0.031,
+    2.508,
+    -0.546
+   ],
+   "rot_deg": [
+    0,
+    -12.3,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    2.571,
+    0.275,
+    0.9
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.066,
+   "material": "matte",
+   "name": "cua",
+   "pos": [
+    -0.741,
+    0.811,
+    -0.577
+   ],
+   "rot_deg": [
+    0,
+    -14.2,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.533,
+    1.454,
+    0.1
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.065,
+   "material": "glossy",
+   "name": "cua-so",
+   "pos": [
+    0.636,
+    1.422,
+    -0.597
+   ],
+   "rot_deg": [
+    0,
+    -3.9,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.719,
+    0.719,
+    0.1
+   ]
+  },
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.046,
+   "material": "fabric",
+   "name": "cay/cot",
+   "pos": [
+    1.02,
+    0.754,
+    -0.189
+   ],
+   "rot_deg": [
+    0,
+    -16.8,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.174,
+    1.447,
+    0.18
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.087,
+   "material": "metal",
+   "name": "den",
+   "pos": [
+    -1.046,
+    2.013,
+    -0.324
+   ],
+   "rot_deg": [
+    0,
+    -9.3,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.228,
+    0.228,
+    0.24
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.118,
+   "material": "metal",
+   "name": "bien",
+   "pos": [
+    -0.028,
+    2.078,
+    -0.456
+   ],
+   "rot_deg": [
+    0,
+    -2.6,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    1.222,
+    0.326,
+    0.08
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.069,
+   "material": "glass",
+   "name": "vat-the-chinh",
+   "pos": [
+    0.055,
+    0.745,
+    0.096
+   ],
+   "rot_deg": [
+    0,
+    0.3,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.758,
+    0.853,
+    0.6
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.048,
+   "material": "glass",
+   "name": "lop-truoc",
+   "pos": [
+    -0.036,
+    0.258,
+    0.799
+   ],
+   "rot_deg": [
+    0,
+    -16.0,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    2.724,
+    0.524,
+    0.15
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới theo đề cương XE06",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}
