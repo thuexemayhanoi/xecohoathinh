@@ -1,0 +1,640 @@
+{
+ "animation": {
+  "duration_s": 0.6,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.179,
+     0.131,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.12
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.257,
+     0.125,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.24
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.282,
+     0.174,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.36
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.44,
+     0.174,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 0.48
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 0.6
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 52,
+  "shot": "pov"
+ },
+ "category": "Nhân vật",
+ "description": "Thiết kế riêng tập XE31 «Vá lốp trên Mặt Trăng» tại Trạm mặt trăng; gắn với lỗ thủng bóc như miếng dán; không dùng lại nguyên hình ở tập khác",
+ "episode": "XE31",
+ "id": "NV-049",
+ "license": "Tự tạo nội bộ dự án; kiểm tra quyền trước khi xuất bản",
+ "lighting": {
+  "fill_ratio": 0.3,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Chủ trạm mặt trăng thu tiền cửa sổ (XE31)",
+ "palette": [
+  "#FFC8DD",
+  "#FFAFCC",
+  "#BDE0FE",
+  "#A2D2FF",
+  "#6D6875"
+ ],
+ "parts": [
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.076,
+   "material": "glossy",
+   "name": "than",
+   "pos": [
+    -0.023,
+    1.086,
+    0.045
+   ],
+   "rot_deg": [
+    0,
+    0.9,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.694,
+    0.839,
+    0.4
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.074,
+   "material": "glass",
+   "name": "dau",
+   "pos": [
+    0.008,
+    1.712,
+    -0.023
+   ],
+   "rot_deg": [
+    0,
+    0.9,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.469,
+    0.469,
+    0.48
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.119,
+   "material": "fabric",
+   "name": "tay-trai",
+   "pos": [
+    -0.477,
+    1.152,
+    -0.038
+   ],
+   "rot_deg": [
+    0,
+    -0.3,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    0.2,
+    0.619,
+    0.22
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.051,
+   "material": "metal",
+   "name": "tay-phai",
+   "pos": [
+    0.538,
+    1.145,
+    0.042
+   ],
+   "rot_deg": [
+    0,
+    9.0,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    0.208,
+    0.646,
+    0.22
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.12,
+   "material": "metal",
+   "name": "chan-trai",
+   "pos": [
+    -0.143,
+    0.429,
+    -0.038
+   ],
+   "rot_deg": [
+    0,
+    10.5,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    0.245,
+    0.734,
+    0.26
+   ]
+  },
+  {
+   "color": "#FFC8DD",
+   "corner_radius": 0.067,
+   "material": "matte",
+   "name": "chan-phai",
+   "pos": [
+    0.216,
+    0.355,
+    0.008
+   ],
+   "rot_deg": [
+    0,
+    -13.7,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    0.254,
+    0.762,
+    0.26
+   ]
+  },
+  {
+   "color": "#FFAFCC",
+   "corner_radius": 0.123,
+   "material": "fabric",
+   "name": "mat-trai",
+   "pos": [
+    -0.15,
+    1.793,
+    0.273
+   ],
+   "rot_deg": [
+    0,
+    4.7,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.091,
+    0.091,
+    0.05
+   ]
+  },
+  {
+   "color": "#BDE0FE",
+   "corner_radius": 0.105,
+   "material": "matte",
+   "name": "mat-phai",
+   "pos": [
+    0.178,
+    1.775,
+    0.243
+   ],
+   "rot_deg": [
+    0,
+    -8.5,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.092,
+    0.092,
+    0.05
+   ]
+  },
+  {
+   "color": "#A2D2FF",
+   "corner_radius": 0.093,
+   "material": "glass",
+   "name": "toc/mu",
+   "pos": [
+    0.016,
+    2.059,
+    0.001
+   ],
+   "rot_deg": [
+    0,
+    -11.8,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    0.577,
+    0.206,
+    0.5
+   ]
+  },
+  {
+   "color": "#6D6875",
+   "corner_radius": 0.069,
+   "material": "fabric",
+   "name": "khan/phu-kien",
+   "pos": [
+    -0.028,
+    1.36,
+    0.206
+   ],
+   "rot_deg": [
+    0,
+    8.0,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    0.463,
+    0.167,
+    0.08
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "hips",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "spine",
+    "parent": "hips",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "chest",
+    "parent": "spine",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "neck",
+    "parent": "chest",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "head",
+    "parent": "neck",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "shoulder.L",
+    "parent": "head",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "elbow.L",
+    "parent": "shoulder.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "wrist.L",
+    "parent": "elbow.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "shoulder.R",
+    "parent": "wrist.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "elbow.R",
+    "parent": "shoulder.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "wrist.R",
+    "parent": "elbow.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "hip.L",
+    "parent": "wrist.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "knee.L",
+    "parent": "hip.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "ankle.L",
+    "parent": "knee.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "hip.R",
+    "parent": "ankle.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "knee.R",
+    "parent": "hip.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "ankle.R",
+    "parent": "knee.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "jaw",
+    "parent": "ankle.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "brow.L",
+    "parent": "jaw",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "brow.R",
+    "parent": "brow.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "lid.L",
+    "parent": "brow.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "lid.R",
+    "parent": "lid.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": [
+   [
+    "shoulder.L",
+    "elbow.L",
+    "wrist.L"
+   ],
+   [
+    "shoulder.R",
+    "elbow.R",
+    "wrist.R"
+   ],
+   [
+    "hip.L",
+    "knee.L",
+    "ankle.L"
+   ],
+   [
+    "hip.R",
+    "knee.R",
+    "ankle.R"
+   ]
+  ]
+ },
+ "source": "Tạo mới theo đề cương XE31",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

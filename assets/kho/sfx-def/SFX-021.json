@@ -1,0 +1,363 @@
+{
+ "animation": {
+  "duration_s": 1.63,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.397,
+     0.141,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.326
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.091,
+     0.225,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.652
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.193,
+     0.087,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.978
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.242,
+     0.025,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.304
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.63
+   }
+  ],
+  "loop": false
+ },
+ "binary_file": "assets/sfx/SFX-021_sfx-tieng-mo-man-chuyen-la-day-o-che-nang-xe06.wav",
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 46,
+  "shot": "tracking"
+ },
+ "category": "SFX",
+ "description": "«Khách thuê xe là một cái bóng»: âm thanh gây tò mò 0–3 giây gắn dãy ô che nắng; tổng âm lượng tập mục tiêu −14 LUFS",
+ "episode": "XE06",
+ "id": "SFX-021",
+ "license": "Kế thừa xalo2097: kiểm tra giấy phép nguồn trước khi xuất bản; bản tổng hợp mới là nội bộ",
+ "lighting": {
+  "fill_ratio": 0.29,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "SFX tiếng mở màn chuyện lạ — dãy ô che nắng (XE06)",
+ "palette": [
+  "#F4A261",
+  "#2A9D8F",
+  "#E9C46A",
+  "#264653",
+  "#E76F51"
+ ],
+ "parts": [
+  {
+   "color": "#F4A261",
+   "corner_radius": 0.108,
+   "material": "matte",
+   "name": "phan-1",
+   "pos": [
+    0.038,
+    0.723,
+    0.012
+   ],
+   "rot_deg": [
+    0,
+    7.4,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.889,
+    1.086,
+    0.6
+   ]
+  },
+  {
+   "color": "#2A9D8F",
+   "corner_radius": 0.133,
+   "material": "fabric",
+   "name": "phan-2",
+   "pos": [
+    -0.548,
+    0.445,
+    0.046
+   ],
+   "rot_deg": [
+    0,
+    9.6,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.363,
+    0.725,
+    0.4
+   ]
+  },
+  {
+   "color": "#E9C46A",
+   "corner_radius": 0.117,
+   "material": "glass",
+   "name": "phan-3",
+   "pos": [
+    0.582,
+    0.498,
+    0.04
+   ],
+   "rot_deg": [
+    0,
+    -5.1,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.338,
+    0.676,
+    0.4
+   ]
+  },
+  {
+   "color": "#264653",
+   "corner_radius": 0.077,
+   "material": "matte",
+   "name": "phan-4",
+   "pos": [
+    0.007,
+    1.515,
+    -0.043
+   ],
+   "rot_deg": [
+    0,
+    5.2,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.694,
+    0.347,
+    0.5
+   ]
+  },
+  {
+   "color": "#E76F51",
+   "corner_radius": 0.079,
+   "material": "wood",
+   "name": "phan-5",
+   "pos": [
+    0.002,
+    0.224,
+    -0.044
+   ],
+   "rot_deg": [
+    0,
+    9.7,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.271,
+    0.212,
+    0.8
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Kế thừa SFX xalo2097 (chỉ đọc nguồn, sao chép sang) + tổng hợp mới",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": {
+  "dur_s": 1.25,
+  "envelope": [
+   0.01,
+   0.08,
+   0.25,
+   0.4
+  ],
+  "freq_hz": [
+   1991,
+   513
+  ],
+  "sample_rate": 48000,
+  "type": "sfx",
+  "wave": "fm"
+ }
+}

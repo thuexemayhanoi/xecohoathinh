@@ -1,0 +1,502 @@
+{
+ "animation": {
+  "duration_s": 0.88,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.095,
+     0.013,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.176
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.223,
+     0.152,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.352
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.155,
+     0.044,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 0.528
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.1,
+     0.143,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 0.704
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 0.88
+   }
+  ],
+  "loop": false
+ },
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 56,
+  "shot": "tracking"
+ },
+ "category": "Phương tiện",
+ "description": "Tài sản mở rộng cho tập tương lai chủ đề biển đảo: xe điện vàng kem, phong cách Blocky 3D bo góc, dùng lại được nhiều tập, không trùng 1.609 gốc",
+ "episode": "CHUNG",
+ "id": "PT-083",
+ "license": "Tự tạo nội bộ dự án",
+ "lighting": {
+  "fill_ratio": 0.36,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Xe điện vàng kem — biển đảo (mở rộng 3)",
+ "palette": [
+  "#F4A261",
+  "#2A9D8F",
+  "#E9C46A",
+  "#264653",
+  "#E76F51"
+ ],
+ "parts": [
+  {
+   "color": "#F4A261",
+   "corner_radius": 0.126,
+   "material": "glass",
+   "name": "than-xe",
+   "pos": [
+    -0.047,
+    0.643,
+    -0.002
+   ],
+   "rot_deg": [
+    0,
+    17.6,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    1.371,
+    0.503,
+    0.55
+   ]
+  },
+  {
+   "color": "#2A9D8F",
+   "corner_radius": 0.104,
+   "material": "wood",
+   "name": "banh-truoc",
+   "pos": [
+    -0.551,
+    0.238,
+    -0.027
+   ],
+   "rot_deg": [
+    0,
+    -14.8,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.549,
+    0.549,
+    0.18
+   ]
+  },
+  {
+   "color": "#E9C46A",
+   "corner_radius": 0.072,
+   "material": "matte",
+   "name": "banh-sau",
+   "pos": [
+    0.531,
+    0.277,
+    -0.044
+   ],
+   "rot_deg": [
+    0,
+    14.5,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.57,
+    0.57,
+    0.18
+   ]
+  },
+  {
+   "color": "#264653",
+   "corner_radius": 0.072,
+   "material": "wood",
+   "name": "yen",
+   "pos": [
+    -0.082,
+    0.939,
+    -0.02
+   ],
+   "rot_deg": [
+    0,
+    -14.9,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.698,
+    0.174,
+    0.5
+   ]
+  },
+  {
+   "color": "#E76F51",
+   "corner_radius": 0.049,
+   "material": "metal",
+   "name": "tay-lai",
+   "pos": [
+    0.567,
+    1.044,
+    -0.028
+   ],
+   "rot_deg": [
+    0,
+    -6.6,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.147,
+    0.459,
+    0.16
+   ]
+  },
+  {
+   "color": "#F4A261",
+   "corner_radius": 0.102,
+   "material": "metal",
+   "name": "guong-trai",
+   "pos": [
+    0.731,
+    1.28,
+    0.216
+   ],
+   "rot_deg": [
+    0,
+    -10.3,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.197,
+    0.143,
+    0.05
+   ]
+  },
+  {
+   "color": "#2A9D8F",
+   "corner_radius": 0.068,
+   "material": "glass",
+   "name": "guong-phai",
+   "pos": [
+    0.779,
+    1.366,
+    -0.254
+   ],
+   "rot_deg": [
+    0,
+    -8.6,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.213,
+    0.155,
+    0.05
+   ]
+  },
+  {
+   "color": "#E9C46A",
+   "corner_radius": 0.115,
+   "material": "matte",
+   "name": "den",
+   "pos": [
+    0.845,
+    0.745,
+    -0.012
+   ],
+   "rot_deg": [
+    0,
+    -11.9,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.182,
+    0.243,
+    0.3
+   ]
+  },
+  {
+   "color": "#264653",
+   "corner_radius": 0.077,
+   "material": "wood",
+   "name": "ong-po",
+   "pos": [
+    -0.665,
+    0.447,
+    0.215
+   ],
+   "rot_deg": [
+    0,
+    0.7,
+    0
+   ],
+   "shape": "torus",
+   "size": [
+    0.602,
+    0.153,
+    0.14
+   ]
+  },
+  {
+   "color": "#E76F51",
+   "corner_radius": 0.103,
+   "material": "glass",
+   "name": "cop",
+   "pos": [
+    -0.496,
+    0.955,
+    0.0
+   ],
+   "rot_deg": [
+    0,
+    14.2,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.463,
+    0.309,
+    0.48
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "body",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "wheel.F",
+    "parent": "body",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "wheel.R",
+    "parent": "wheel.F",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "steer",
+    "parent": "wheel.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "suspension.F",
+    "parent": "steer",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "suspension.R",
+    "parent": "suspension.F",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "mirror.L",
+    "parent": "suspension.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "mirror.R",
+    "parent": "mirror.L",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "seat",
+    "parent": "mirror.R",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới code CPU 31/12/2026",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": null
+}

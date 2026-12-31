@@ -1,0 +1,399 @@
+{
+ "animation": {
+  "duration_s": 1.72,
+  "fps": 30,
+  "keyframes": [
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": 0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": 0.0
+    },
+    "root_pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     0.0,
+     14.0,
+     0.0
+    ],
+    "squash": 1.0,
+    "t": 0.0
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": 26.63,
+     "hip.R": -26.63,
+     "jaw": 10.58,
+     "shoulder.L": 27.09,
+     "shoulder.R": 8.88,
+     "spine": 9.51
+    },
+    "root_pos": [
+     0.067,
+     0.106,
+     0
+    ],
+    "root_rot_deg": [
+     7.61,
+     4.33,
+     2.94
+    ],
+    "squash": 1.035,
+    "t": 0.344
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": 16.46,
+     "hip.R": -16.46,
+     "jaw": 17.12,
+     "shoulder.L": -12.71,
+     "shoulder.R": 34.94,
+     "spine": 5.88
+    },
+    "root_pos": [
+     0.288,
+     0.086,
+     0
+    ],
+    "root_rot_deg": [
+     4.7,
+     -11.33,
+     -4.76
+    ],
+    "squash": 0.943,
+    "t": 0.688
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": -9.71,
+     "hip.L": -16.46,
+     "hip.R": 16.46,
+     "jaw": 17.12,
+     "shoulder.L": -34.94,
+     "shoulder.R": 12.71,
+     "spine": -5.88
+    },
+    "root_pos": [
+     -0.201,
+     0.319,
+     0
+    ],
+    "root_rot_deg": [
+     -4.7,
+     -11.33,
+     4.76
+    ],
+    "squash": 1.057,
+    "t": 1.032
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 3.71,
+     "hip.L": -26.63,
+     "hip.R": 26.63,
+     "jaw": 10.58,
+     "shoulder.L": -8.88,
+     "shoulder.R": -27.09,
+     "spine": -9.51
+    },
+    "root_pos": [
+     -0.344,
+     0.097,
+     0
+    ],
+    "root_rot_deg": [
+     -7.61,
+     4.33,
+     -2.94
+    ],
+    "squash": 0.965,
+    "t": 1.376
+   },
+   {
+    "ease": "easeInOutSine",
+    "joint_rot_deg": {
+     "head": 12.0,
+     "hip.L": -0.0,
+     "hip.R": 0.0,
+     "jaw": 0.0,
+     "shoulder.L": 29.45,
+     "shoulder.R": -29.45,
+     "spine": -0.0
+    },
+    "root_pos": [
+     -0.0,
+     0.0,
+     0
+    ],
+    "root_rot_deg": [
+     -0.0,
+     14.0,
+     -0.0
+    ],
+    "squash": 1.0,
+    "t": 1.72
+   }
+  ],
+  "loop": false
+ },
+ "binary_file": "assets/kho-audio/NHAC-066.wav",
+ "camera": {
+  "aspect": [
+   "9:16",
+   "16:9"
+  ],
+  "fov_deg": 61,
+  "shot": "tracking"
+ },
+ "category": "Nhạc nền",
+ "description": "Tài sản mở rộng cho tập tương lai chủ đề du lịch kỳ ảo: chợ đêm marimba, phong cách Blocky 3D bo góc, dùng lại được nhiều tập, không trùng 1.609 gốc",
+ "episode": "CHUNG",
+ "id": "NHAC-066",
+ "license": "Tự tạo nội bộ dự án",
+ "lighting": {
+  "fill_ratio": 0.59,
+  "key": "warm 3200-4500K",
+  "rim": true
+ },
+ "name": "Chợ đêm marimba — du lịch kỳ ảo (mở rộng 6)",
+ "palette": [
+  "#F4A261",
+  "#2A9D8F",
+  "#E9C46A",
+  "#264653",
+  "#E76F51"
+ ],
+ "parts": [
+  {
+   "color": "#F4A261",
+   "corner_radius": 0.137,
+   "material": "glass",
+   "name": "phan-1",
+   "pos": [
+    -0.054,
+    0.798,
+    0.015
+   ],
+   "rot_deg": [
+    0,
+    -11.5,
+    0
+   ],
+   "shape": "rounded_box",
+   "size": [
+    0.88,
+    1.076,
+    0.6
+   ]
+  },
+  {
+   "color": "#2A9D8F",
+   "corner_radius": 0.129,
+   "material": "glass",
+   "name": "phan-2",
+   "pos": [
+    -0.564,
+    0.472,
+    -0.023
+   ],
+   "rot_deg": [
+    0,
+    -4.6,
+    0
+   ],
+   "shape": "cylinder",
+   "size": [
+    0.344,
+    0.688,
+    0.4
+   ]
+  },
+  {
+   "color": "#E9C46A",
+   "corner_radius": 0.064,
+   "material": "fabric",
+   "name": "phan-3",
+   "pos": [
+    0.535,
+    0.455,
+    0.043
+   ],
+   "rot_deg": [
+    0,
+    -8.0,
+    0
+   ],
+   "shape": "sphere",
+   "size": [
+    0.331,
+    0.663,
+    0.4
+   ]
+  },
+  {
+   "color": "#264653",
+   "corner_radius": 0.111,
+   "material": "glossy",
+   "name": "phan-4",
+   "pos": [
+    0.051,
+    1.528,
+    -0.045
+   ],
+   "rot_deg": [
+    0,
+    10.0,
+    0
+   ],
+   "shape": "cone",
+   "size": [
+    0.635,
+    0.318,
+    0.5
+   ]
+  },
+  {
+   "color": "#E76F51",
+   "corner_radius": 0.119,
+   "material": "fabric",
+   "name": "phan-5",
+   "pos": [
+    0.049,
+    0.191,
+    0.018
+   ],
+   "rot_deg": [
+    0,
+    -9.5,
+    0
+   ],
+   "shape": "capsule",
+   "size": [
+    1.145,
+    0.191,
+    0.8
+   ]
+  }
+ ],
+ "reuse": "loader.py render(asset) / Three.js: dung parts+rig+animation; PIL engine: ve rounded shapes theo pos/size/color",
+ "rig": {
+  "anti_foot_slide": true,
+  "bones": [
+   {
+    "name": "root",
+    "parent": null,
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "main",
+    "parent": "root",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.1",
+    "parent": "main",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "detail.2",
+    "parent": "detail.1",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "pivot",
+    "parent": "detail.2",
+    "rest_rot_deg": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collision_capsule_radius": 0.32,
+  "ik_chains": []
+ },
+ "source": "Tạo mới code CPU 31/12/2026",
+ "style": "Stylized Blocky 3D bo góc, màu tươi sáng, ánh sáng điện ảnh",
+ "synth": {
+  "bpm": 93,
+  "chords": [
+   [
+    0,
+    4,
+    7
+   ],
+   [
+    5,
+    9,
+    12
+   ],
+   [
+    7,
+    11,
+    14
+   ],
+   [
+    4,
+    7,
+    11
+   ]
+  ],
+  "dur_s": 16,
+  "instruments": [
+   "marimba",
+   "pluck-bass",
+   "soft-kick",
+   "shaker"
+  ],
+  "key_hz": 261.63,
+  "melody_hz": [
+   440.01,
+   329.63,
+   261.63,
+   329.63,
+   261.63,
+   261.63,
+   440.01,
+   392.0,
+   523.26,
+   880.01,
+   659.27,
+   880.01,
+   784.0,
+   587.34,
+   523.26,
+   523.26
+  ],
+  "type": "music"
+ }
+}
